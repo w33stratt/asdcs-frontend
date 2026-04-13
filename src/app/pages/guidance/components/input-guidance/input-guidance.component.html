@@ -1,0 +1,44 @@
+<app-card-guidance title="Title">
+  <div class="grid grid-cols-1 gap-3 p-4">
+    <div>
+      <app-input-text
+        id="title"
+        title="Title"
+        placeholder="Input title"
+        [control]="guidanceForm.controls.title"
+        [isRequired]="true"
+        [isEnable]="isEnable"
+      >
+      </app-input-text>
+
+      <span
+        [ngClass]="guidanceForm.controls.title.errors?.['required'] && guidanceForm.controls.title.touched ? '' : 'hidden'"
+        class="ml-1 text-sm font-bold text-red-500"
+        >Title is required</span
+      >
+    </div>
+  </div>
+</app-card-guidance>
+
+<app-card-guidance title="Description">
+  <div class="p-4 rounded-xl">
+    <app-editor-custom
+      title="Description"
+      [isRequired]="true"
+      [isEditable]="isEnable"
+      [contentForm]="guidanceForm.controls.description"
+    >
+    </app-editor-custom>
+
+    <span
+      [ngClass]="
+        guidanceForm.controls.description.value[0] === '' &&
+        guidanceForm.controls.description.touched
+          ? ''
+          : 'hidden'
+      "
+      class="ml-1 text-sm font-bold text-red-500"
+      >Description is required</span
+    >
+  </div>
+</app-card-guidance>

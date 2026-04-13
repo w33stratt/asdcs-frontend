@@ -1,0 +1,17 @@
+<div>
+  <label [for]="id" class="block mb-2 text-sm font-medium"
+    >{{ title }} <span *ngIf="isRequired" class="text-red-500">*</span></label
+  >
+  <input
+    type="text"
+    #input
+    (keyup)="onChangeReferenceApplication(input.value)"
+    class="border h-11 text-sm rounded-lg focus:ring-primary-main focus:border-primary-focus block w-full p-2.5"
+    [ngClass]="isEnable ? 'bg-neutral-50' : 'bg-neutral-30'"
+    [id]="id"
+    [value]="value"
+    [formControl]="control"
+    [placeholder]="placeholder"
+    [readonly]="!isEnable"
+  />
+</div>

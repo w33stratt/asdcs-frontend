@@ -1,0 +1,857 @@
+<!doctype html>
+<html class="no-js" lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>tms-frontend</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+	   <link rel="stylesheet" href="../styles/style.css">
+        <link rel="stylesheet" href="../styles/dark.css">
+    </head>
+    <body>
+
+        <div class="navbar navbar-default navbar-fixed-top d-block d-sm-none">
+            <a href="../" class="navbar-brand">tms-frontend</a>
+            <button type="button" class="btn btn-default btn-menu ion-ios-menu" id="btn-menu"></button>
+        </div>
+
+        <div class="xs-menu menu" id="mobile-menu">
+                <div id="book-search-input" role="search"><input type="text" placeholder="Type to search"></div>            <compodoc-menu></compodoc-menu>
+        </div>
+
+        <div class="container-fluid main">
+           <div class="row main">
+               <div class="hidden-xs menu">
+                   <compodoc-menu mode="normal"></compodoc-menu>
+               </div>
+               <!-- START CONTENT -->
+               <div class="content interface">
+                   <div class="content-data">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item">Interfaces</li>
+  <li class="breadcrumb-item"
+  >
+  TagInputDTO</li>
+</ol>
+
+<ul class="nav nav-tabs" role="tablist">
+        <li class="nav-item">
+            <a href="#info" 
+                class="nav-link"
+                class="nav-link active"
+                role="tab" id="info-tab" data-bs-toggle="tab" data-link="info">Info</a>
+        </li>
+        <li class="nav-item">
+            <a href="#source" 
+                class="nav-link"
+                
+                role="tab" id="source-tab" data-bs-toggle="tab" data-link="source">Source</a>
+        </li>
+</ul>
+
+<div class="tab-content">
+    <div class="tab-pane fade active in" id="info">
+        <p class="comment">
+            <h3>File</h3>
+        </p>
+        <p class="comment">
+            <code>src/app/pages/home/sub-pages/tools-data/components/checkout-modal/checkout-modal.component.ts</code>
+        </p>
+
+
+
+
+        <section data-compodoc="block-index">
+            <h3 id="index">Index</h3>
+            <table class="table table-sm table-bordered index-table">
+                <tbody>
+                    <tr>
+                        <td class="col-md-4">
+                            <h6><b>Properties</b></h6>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="col-md-4">
+                            <ul class="index-list">
+                                <li>
+                                        <a href="#id" 
+>
+                                            id
+                                        </a>
+                                </li>
+                                <li>
+                                        <a href="#name" 
+>
+                                            name
+                                        </a>
+                                </li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+
+
+            <section data-compodoc="block-properties">
+                <h3 id="inputs">Properties</h3>
+                    <table class="table table-sm table-bordered">
+                        <tbody>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <a name="id"></a>
+                                        <span class="name "><b>id</b>
+                                            <a href="#id">
+                                                <span class="icon ion-ios-link"></span>
+                                            </a>
+                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <code>id:         <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+</code>
+                                    </td>
+                                </tr>
+
+
+                                    <tr>
+                                        <td class="col-md-4">
+                                            <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+
+                                        </td>
+                                    </tr>
+
+
+
+
+
+                        </tbody>
+                    </table>
+                    <table class="table table-sm table-bordered">
+                        <tbody>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <a name="name"></a>
+                                        <span class="name "><b>name</b>
+                                            <a href="#name">
+                                                <span class="icon ion-ios-link"></span>
+                                            </a>
+                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <code>name:         <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+</code>
+                                    </td>
+                                </tr>
+
+
+                                    <tr>
+                                        <td class="col-md-4">
+                                            <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+
+                                        </td>
+                                    </tr>
+
+
+
+
+
+                        </tbody>
+                    </table>
+            </section>
+    </div>
+
+
+    <div class="tab-pane fade  tab-source-code" id="source">
+        <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import { AfterViewInit, Component, EventEmitter, OnDestroy, OnInit, Output } from &#x27;@angular/core&#x27;;
+import { FormControl, FormGroup, Validators } from &#x27;@angular/forms&#x27;;
+import { Router } from &#x27;@angular/router&#x27;;
+import { Store } from &#x27;@ngrx/store&#x27;;
+import { Modal } from &#x27;flowbite&#x27;;
+import { ToastrService } from &#x27;ngx-toastr&#x27;;
+import { Observable, Subject, debounceTime, takeUntil, tap } from &#x27;rxjs&#x27;;
+import { Confirmable } from &#x27;src/app/core/decorators/confirmable.decorator&#x27;;
+import { SAPOrderDTO } from &#x27;src/app/core/dto/sap-order.dto&#x27;;
+import { LocalStorageServiceInterface } from &#x27;src/app/core/interfaces/localstorage.service.interface&#x27;;
+import { BorrowingListCartService } from &#x27;src/app/core/services/borrowing-list-cart.service&#x27;;
+import { LocalstorageService } from &#x27;src/app/core/services/localstorage.service&#x27;;
+import { LoggerService } from &#x27;src/app/core/services/logger.service&#x27;;
+import { SAPService } from &#x27;src/app/core/services/sap.service&#x27;;
+import { UserSoeService } from &#x27;src/app/core/services/user.soe.service&#x27;;
+import { generateBppNumber } from &#x27;src/app/core/utils/bpp-number.util&#x27;;
+import { DateUtil } from &#x27;src/app/core/utils/date.util&#x27;;
+import { MasterDataManagementService } from &#x27;src/app/pages/master-data-management/master-data-management.service&#x27;;
+import * as MasterDataManagementAction from &#x27;src/app/pages/master-data-management/states/master-data-management.action&#x27;;
+import { MasterDataManagementFeatureState } from &#x27;src/app/pages/master-data-management/states/master-data-management.feature&#x27;;
+import { MasterDataManagementState } from &#x27;src/app/pages/master-data-management/states/master-data-management.selector&#x27;;
+import { PersonalInformation } from &#x27;src/app/shared/layout/sidebar/interfaces/sidebar.interface&#x27;;
+import { SelectionDTO } from &#x27;src/app/shared/reuseable-ui-components/dropdown/interface/selection.dto&#x27;;
+import Swal from &#x27;sweetalert2&#x27;;
+import { BorrowingListService } from &#x27;../../../borrowing-list/borrowing-list.service&#x27;;
+import { BorrowingListInsertDTO } from &#x27;../../../borrowing-list/dto/borrowing-list-insert.dto&#x27;;
+import { BorrowingListItemCartDTO } from &#x27;../../../borrowing-list/dto/borrowing-list-item.dto&#x27;;
+import { UtilityDTO } from &#x27;../../dto/checkout-borrowing.dto&#x27;;
+import { ToolDataDTO } from &#x27;../../dto/tool-data.dto&#x27;;
+import * as ToolsDataAction from &#x27;../../states/tools-data.action&#x27;;
+import { ToolsDataFeatureState } from &#x27;../../states/tools-data.feature&#x27;;
+import { ToolsDataState } from &#x27;../../states/tools-data.selector&#x27;;
+import { ToolDataService } from &#x27;../../tool-data.service&#x27;;
+
+interface TagInputDTO {
+  id: string;
+  name: string;
+}
+
+@Component({
+  selector: &#x27;app-checkout-modal&#x27;,
+  templateUrl: &#x27;./checkout-modal.component.html&#x27;,
+  styleUrls: [&#x27;./checkout-modal.component.css&#x27;],
+})
+export class CheckoutModalComponent
+  implements OnInit, OnDestroy, AfterViewInit {
+  private readonly unsubscribe$ &#x3D; new Subject();
+
+  @Output() transitApproved: EventEmitter&lt;string&gt; &#x3D;
+    new EventEmitter&lt;string&gt;();
+
+  logger: LoggerService;
+  localService: LocalStorageServiceInterface;
+  isAdvance: boolean &#x3D; false;
+  isVerified: boolean | undefined &#x3D; undefined;
+  managerApproval: boolean &#x3D; false;
+  personalInformation: PersonalInformation;
+
+  jobcardData: SelectionDTO[] &#x3D; [];
+
+  storeOption: SelectionDTO[] &#x3D; [];
+
+  jobcardApproved: number &#x3D; 0;
+
+  utilityPassword: &#x27;personnel&#x27; | &#x27;manager&#x27; | undefined &#x3D; undefined;
+
+  toolsDataState$: Observable&lt;ToolsDataFeatureState&gt;;
+  masterDataManagementState$: Observable&lt;MasterDataManagementFeatureState&gt;;
+
+  //Modal Setting
+  checkoutBorrowingToolsModal?: Modal;
+  inputPasswordModal?: Modal;
+  confirmationModal?: Modal;
+
+  formGroup &#x3D; new FormGroup({
+    aircraftData: new FormControl&lt;SAPOrderDTO&gt;(undefined, [
+      Validators.required,
+    ]),
+    personalNumber: new FormControl&lt;string&gt;(&#x27;&#x27;),
+    jobcard: new FormControl&lt;string[]&gt;([], [Validators.required]),
+    borrowingDate: new FormControl&lt;string&gt;(this.dateUtil.addDateByDay(0), [
+      Validators.required,
+    ]),
+    estReturnDate: new FormControl&lt;string&gt;(this.dateUtil.addDateByDay(1), [
+      Validators.required,
+    ]),
+    store: new FormControl&lt;string&gt;(null, [Validators.required]),
+    personalInformation: new FormControl&lt;PersonalInformation&gt;(undefined, [
+      Validators.required,
+    ]),
+  });
+
+  formBarcode &#x3D; new FormGroup({
+    barcode: new FormControl&lt;string&gt;(&#x27;&#x27;, [Validators.required]),
+  });
+
+  constructor(
+    private router: Router,
+    private readonly store: Store,
+    private readonly soeService: UserSoeService,
+    private readonly dateUtil: DateUtil,
+    private readonly toastr: ToastrService,
+    private readonly sapService: SAPService,
+    private readonly toolsDataService: ToolDataService,
+    private readonly borrowingListService: BorrowingListService,
+    private readonly borrowingCartService: BorrowingListCartService,
+    private readonly masterDataManagementService: MasterDataManagementService,
+  ) {
+    this.logger &#x3D; new LoggerService(CheckoutModalComponent.name);
+    this.localService &#x3D; new LocalstorageService();
+    this.toolsDataState$ &#x3D; this.store.select(ToolsDataState);
+    this.masterDataManagementState$ &#x3D; this.store.select(MasterDataManagementState);
+    this.personalInformation &#x3D;
+      this.soeService.getPersonalInformationFromCache();
+    this.formGroup.controls.personalNumber.valueChanges
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe((val) &#x3D;&gt; {
+        if (this.formGroup.controls.personalNumber.valid) {
+          // this.openPersonnelPasswordModal();
+        }
+      });
+
+    this.formBarcode.valueChanges
+      .pipe(debounceTime(150))
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe((val) &#x3D;&gt; {
+        console.log(&#x27;barcode &#x3D;&gt;&#x27;, val);
+        if (this.formBarcode.valid) {
+          this.onSearchBarcode(val.barcode)
+        }
+      });
+
+
+  }
+
+  /**
+   * on destroy
+   */
+  ngOnDestroy(): void {
+    this.store.dispatch(ToolsDataAction.clearBorrowingCartList());
+    this.store.dispatch(ToolsDataAction.clearSelectedBorrower());
+    this.unsubscribe$.unsubscribe();
+  }
+
+  resetForm() {
+    this.store.dispatch(ToolsDataAction.clearSelectedBorrower());
+    this.checkoutBorrowingToolsModal?.hide();
+    this.isAdvance &#x3D; false;
+    this.isVerified &#x3D; undefined;
+    this.jobcardData &#x3D; [];
+    this.formGroup.controls.personalNumber.patchValue(&#x27;&#x27;);
+    this.formGroup.controls.personalNumber.markAsPristine();
+    this.formGroup.controls.jobcard.patchValue([]);
+    this.formGroup.controls.borrowingDate.patchValue(this.dateUtil.addDateByDay(0));
+    this.formGroup.controls.estReturnDate.patchValue(this.dateUtil.addDateByDay(1));
+  }
+
+  /**
+   * fetch data on init
+   */
+  ngOnInit(): void {
+    this.fetchUnitManager(this.personalInformation);
+    this.fetchStoreData();
+  }
+
+  /**
+   * fetch store data
+   */
+  fetchStoreData(): void {
+    this.store.dispatch(MasterDataManagementAction.onClearStore());
+    this.masterDataManagementService
+      .getAllStore()
+      .pipe(
+        tap({
+          next: (val) &#x3D;&gt; {
+            val.forEach((item) &#x3D;&gt;
+              this.store.dispatch(MasterDataManagementAction.onLoadStore(item))
+            );
+            val.filter((f) &#x3D;&gt;
+              f.unit.includes(this.personalInformation.personalUnit))
+              .map((store, i) &#x3D;&gt; {
+                const option: SelectionDTO &#x3D; {
+                  id: i,
+                  name: store.store
+                }
+                this.storeOption.push(option!)
+              })
+            this.formGroup.controls.store.patchValue(this.storeOption[0].name)
+            // console.log(&quot;store after map &#x3D;&gt;&quot;, this.storeOption)
+          },
+          error: (err) &#x3D;&gt; {
+            Swal.fire(
+              {
+                title: &#x27;Something went wrong&#x27;,
+                html: &quot;Can&#x27;t fetch store data&quot;,
+                confirmButtonColor: &quot;#1F569D&quot;,
+              })
+          },
+        })
+      )
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe();
+  }
+
+  /**
+   * fetch unit manager of user
+   * @param personalInformation 
+   */
+  async fetchUnitManager(
+    personalInformation: PersonalInformation
+  ): Promise&lt;void&gt; {
+    const manager &#x3D; await this.soeService.getManagerByService(
+      personalInformation.personalUnit
+    );
+
+    this.store.dispatch(ToolsDataAction.onSelectUnitManager(manager));
+  }
+
+  /**
+   * fetch personal info
+   */
+  formPersonalNumberUpdate(e: any): void {
+    this.fetchPersonalInformation(this.formGroup.controls.personalNumber.value);
+    this.isVerified &#x3D; false;
+  }
+
+  /**
+   * fetch personal info
+   * @param personalNumber 
+   */
+  async fetchPersonalInformation(personalNumber: string): Promise&lt;void&gt; {
+    this.store.dispatch(ToolsDataAction.clearSelectedBorrower());
+
+    this.soeService
+      .getUserInfo(personalNumber)
+      .then((res) &#x3D;&gt; {
+        this.store.dispatch(ToolsDataAction.onSelectedBorrower(res));
+        this.formGroup.controls.personalInformation.patchValue(res);
+        this.openPersonnelPasswordModal();
+
+      })
+      .catch((err) &#x3D;&gt; {
+        Swal.fire(
+          {
+            title: &#x27;Employee Not Found&#x27;,
+            html: &quot;Please try another Personal Number&quot;,
+            // icon: &#x27;error&#x27;,
+            confirmButtonColor: &quot;#1F569D&quot;,
+          })
+        this.store.dispatch(ToolsDataAction.clearSelectedBorrower());
+        this.isVerified &#x3D;&#x3D;&#x3D; undefined;
+      });
+  }
+
+  /**
+   * on jobcard added
+   * @param data 
+   */
+  onTagAdded(data: any): void {
+    const dataTagInput: TagInputDTO[] &#x3D; data as TagInputDTO[];
+
+    console.log(&#x27;Jobcard data &#x3D;&gt;&#x27;, data);
+    console.log(&#x27;all Jobcard data &#x3D;&gt;&#x27;, this.jobcardData);
+
+    // this.jobcardData &#x3D; [];
+    this.sapService.getOrderInfo(data.name)
+      .then((res) &#x3D;&gt; {
+        console.log(res);
+        const edittedJobcard: SAPOrderDTO &#x3D; {
+          ...res, functionLoc: res.functionLoc.substring(0,
+            res.functionLoc.indexOf(&#x27;.&#x27;) !&#x3D;&#x3D; -1 ? res.functionLoc.indexOf(&#x27;.&#x27;) :
+              res.functionLoc.indexOf(&#x27; &#x27;) !&#x3D;&#x3D; -1 ? res.functionLoc.indexOf(&#x27; &#x27;) :
+                res.functionLoc.indexOf(&#x27;/&#x27;) !&#x3D;&#x3D; -1 ? res.functionLoc.indexOf(&#x27;/&#x27;) :
+                  res.functionLoc.length
+          )
+        }
+        console.log(&#x27;editted Jobcard data &#x3D;&gt;&#x27;, edittedJobcard);
+        if (this.jobcardData.length &#x3D;&#x3D;&#x3D; 1) {
+          this.formGroup.controls.aircraftData.patchValue(edittedJobcard);
+          this.store.dispatch(ToolsDataAction.onSelectedAircraft(edittedJobcard));
+          this.formGroup.controls.jobcard.patchValue(this.jobcardData.map((r) &#x3D;&gt; r.name));
+        } else if (this.jobcardData.length !&#x3D;&#x3D; 1 &amp;&amp; this.formGroup.controls.aircraftData.value.functionLoc &#x3D;&#x3D;&#x3D; edittedJobcard.functionLoc) {
+          this.formGroup.controls.jobcard.patchValue(this.jobcardData.map((r) &#x3D;&gt; r.name));
+        } else {
+          this.jobcardData.pop();
+          Swal.fire(
+            {
+              title: &#x27;Alert!&#x27;,
+              html: &quot;Jobcard number is from different aircraft, please input another jobcard from &quot; + this.formGroup.controls.aircraftData.value.functionLoc,
+              confirmButtonColor: &quot;#1F569D&quot;,
+            })
+        }
+      }
+      ).catch((error) &#x3D;&gt; {
+        this.logger.log(&#x27;error &#x3D;&gt;&#x27;, error.message)
+        this.jobcardData.pop();
+        Swal.fire(
+          {
+            title: &#x27;Not Valid&#x27;,
+            html: &quot;Jobcard is not valid, please input a valid jobcard&quot;,
+            confirmButtonColor: &quot;#1F569D&quot;,
+          })
+      })
+  }
+
+  onTagRemoved(event: any) {
+    this.formGroup.controls.jobcard.patchValue(this.jobcardData.map((r) &#x3D;&gt; r.name));
+  }
+
+  /**
+   * modals settings
+   */
+  ngAfterViewInit(): void {
+    this.checkoutBorrowingToolsModal &#x3D; new Modal(
+      document.getElementById(&#x27;checkoutBorrowingTools&#x27;),
+      {}
+    );
+    this.inputPasswordModal &#x3D; new Modal(
+      document.getElementById(&#x27;inputPassword&#x27;),
+      {}
+    );
+    this.confirmationModal &#x3D; new Modal(
+      document.getElementById(&#x27;confirmation&#x27;),
+      {}
+    );
+
+  }
+
+  /**
+   * submit transaction
+   */
+  // @Confirmable({
+  //   title: &#x27;Are you Sure?&#x27;,
+  //   html: &#x27;You are going to Store Tools into a Transaction&#x27;,
+  // })
+  onSubmit(toolKeeperData: PersonalInformation) {
+    // TODO: Set BorrowingListItemDTO[] for send to Backend
+    let borrowingListData: BorrowingListInsertDTO[] &#x3D; [];
+
+    const borrowingListCart: BorrowingListItemCartDTO[] &#x3D;
+      this.borrowingCartService.getBorrowingListCart();
+
+    const bppNumber &#x3D; generateBppNumber();
+
+    borrowingListCart.forEach((cart) &#x3D;&gt; {
+      const borrowingInsertTemp: BorrowingListInsertDTO &#x3D; {
+        createdAt: new Date(),
+        updatedAt: new Date(),
+        updatedBy: toolKeeperData?.personalNumber,
+        createdBy: toolKeeperData?.personalNumber + &#x27;/&#x27; + toolKeeperData?.personalName,
+        borrowDate: this.formGroup.controls.borrowingDate.value,
+        bppNumber: bppNumber,
+        estReturn: this.formGroup.controls.estReturnDate.value,
+        keyNumber: cart.keyNumber,
+        partNumber: cart.partNumber,
+        personalName: this.formGroup.controls.personalInformation.value.personalName,
+        personalNumber: this.formGroup.controls.personalInformation.value.personalNumber,
+        personalUnit: this.formGroup.controls.personalInformation.value.personalUnit,
+        personalEmail: this.formGroup.controls.personalInformation.value.personalEmail,
+        pickupMethod: &#x27;take_in&#x27;,
+        serialNumber: cart.serialNumber,
+        status: &#x27;borrowed&#x27;,
+        toolDescription: cart.toolDescription,
+        toolNumber: cart.toolNumber,
+        acReg: this.formGroup.controls.aircraftData.value.functionLoc,
+        store: cart.store,
+        transactionStore: this.formGroup.controls.store.value,
+        jobcard: this.formGroup.controls.jobcard.value.join(&#x27;,&#x27;),
+      };
+      borrowingListData.push(borrowingInsertTemp);
+    });
+
+    console.log(&#x27;borrowingListData &#x3D;&gt; &#x27;, borrowingListData);
+
+    this.borrowingListService
+      .storeBorrowingAllList(borrowingListData)
+      .pipe(
+        tap({
+          next: (_) &#x3D;&gt; {
+            this.borrowingCartService.clearBorrowingListCart();
+            this.store.dispatch(ToolsDataAction.clearBorrowingCartList());
+            this.store.dispatch(ToolsDataAction.clearSelectedBorrower());
+
+            this.checkoutBorrowingToolsModal?.hide();
+            this.isAdvance &#x3D; false;
+            this.isVerified &#x3D; false;
+            this.jobcardData &#x3D; [];
+            this.formGroup.controls.personalNumber.patchValue(&#x27;&#x27;);
+            this.formGroup.controls.personalNumber.markAsPristine();
+            this.formGroup.controls.jobcard.patchValue([]);
+            this.formGroup.controls.borrowingDate.patchValue(this.dateUtil.addDateByDay(0));
+            this.formGroup.controls.estReturnDate.patchValue(this.dateUtil.addDateByDay(1));
+
+            Swal.fire(
+              {
+                title: &#x27;Success&#x27;,
+                html: &quot;Tool Borrowed Successfully&quot;,
+                icon: &#x27;success&#x27;,
+                confirmButtonColor: &quot;#1F569D&quot;,
+              })
+
+            this.router.navigate([&#x27;/home/home/borrowing-list&#x27;]);
+          },
+          error: (err) &#x3D;&gt; {
+            Swal.fire(
+              {
+                title: &#x27;Something went wrong&#x27;,
+                html: &quot;transaction failed&quot;,
+                confirmButtonColor: &quot;#1F569D&quot;,
+              })
+          },
+        })
+      )
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe();
+
+    // console.log(&#x27;borrowingListData &#x3D;&gt;&#x27;, borrowingListData);
+  }
+
+  /**
+   * show password modal
+   */
+  openPersonnelPasswordModal() {
+    // if (this.formGroup.valid) {
+    console.log(&#x27;form&#x27;, this.formGroup);
+    this.utilityPassword &#x3D; &#x27;personnel&#x27;;
+
+    const utility: UtilityDTO &#x3D; { utility: &#x27;personnel&#x27; }
+    this.store.dispatch(ToolsDataAction.onSelectUtilityPasword(utility));
+    this.inputPasswordModal?.show();
+    const focusUniversalPassword &#x3D; document.getElementById(&#x27;universalPassword&#x27;);
+    focusUniversalPassword?.focus();
+    // } else {
+    //   Swal.fire(
+    //     {
+    //       title: &#x27;Cant Continue&#x27;,
+    //       html: &quot;Please complete all form to continue&quot;,
+    //       // icon: &#x27;error&#x27;,
+    //       confirmButtonColor: &quot;#1F569D&quot;,
+    //     })
+    // }
+  }
+
+  openToolKeeperPasswordModal() {
+    this.confirmationModal?.show();
+    const focusPersonalNumber &#x3D; document.getElementById(&#x27;toolKeeperPersonalNumber&#x27;);
+    focusPersonalNumber.focus();
+  }
+
+  /**
+   * on advance date
+   */
+  toggleAdvance() {
+    this.utilityPassword &#x3D; &#x27;manager&#x27;;
+
+    const utility: UtilityDTO &#x3D; { utility: &#x27;manager&#x27; }
+    this.store.dispatch(ToolsDataAction.onSelectUtilityPasword(utility));
+    this.inputPasswordModal?.show();
+  }
+
+  // /**
+  //  *change advance on submit 
+  //  */
+  // @Confirmable()
+  // submitToggleAdvance(): void {
+  //   this.isAdvance &#x3D; false;
+  // }
+
+  /**
+   *cancel advance 
+   */
+  @Confirmable()
+  cancelToggleAdvance(): void {
+    this.formGroup.controls.borrowingDate.patchValue(this.dateUtil.addDateByDay(0))
+    this.formGroup.controls.estReturnDate.patchValue(this.dateUtil.addDateByDay(1))
+    this.isAdvance &#x3D; false;
+  }
+
+  /**
+   *change advance status 
+   */
+  changeAdvanceStatus(status: boolean) {
+    this.isAdvance &#x3D; status;
+  }
+
+  changeVerifiedStatus() {
+    const inputJobcard &#x3D; document.getElementById(&#x27;inputJobcard&#x27;);
+    inputJobcard.focus();
+
+    this.isVerified &#x3D; true;
+  }
+
+  /**
+   * emit on transit approved
+   * @param store 
+   */
+  onTransitApproved(store: string) {
+    this.transitApproved.emit(store);
+  }
+
+  /**
+   * remove tool on list
+   * @param tool 
+   */
+  onRemoveTool(tool: BorrowingListItemCartDTO) {
+    this.borrowingCartService.removeBorrowingListCart(tool);
+    this.store.dispatch(ToolsDataAction.onRemoveBorrowingCartList(tool));
+  }
+
+  /**
+   * remove all tools on list
+   */
+  onRemoveAllTool() {
+    this.borrowingCartService.clearBorrowingListCart();
+    this.store.dispatch(ToolsDataAction.clearBorrowingCartList());
+    this.checkoutBorrowingToolsModal?.hide();
+  }
+
+  /**
+   * search barcode (toolNumber)
+   * if tool found put it in list
+   * @param barcode 
+   */
+  onSearchBarcode(barcode: string) {
+
+    this.toolsDataService
+      .searchBarcode(barcode)
+      .pipe(
+        tap({
+          next: (_) &#x3D;&gt; {
+            this.logger.log(&#x27;input tool via barcode &#x3D;&gt;&#x27;, _)
+            if (this.isInBorrowingCart(_)) {
+              this.onAddCart(_)
+              this.toastr.success(&#x27;tool added in cart successfully&#x27;, &#x27;Success&#x27;);
+            }
+          },
+          error: (err) &#x3D;&gt; {
+            Swal.fire(
+              {
+                title: &#x27;Something went wrong&#x27;,
+                html: &quot;Can&#x27;t find barcode data&quot;,
+                confirmButtonColor: &quot;#1F569D&quot;,
+              })
+          },
+        })
+      )
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe();
+
+    this.formBarcode.reset();
+    const focusBarcode &#x3D; document.getElementById(&#x27;barcode&#x27;);
+    focusBarcode.focus()
+  }
+
+  /**
+   * add tool on cart
+   */
+  onAddCart(item: ToolDataDTO) {
+    const borrowingCartList: BorrowingListItemCartDTO &#x3D; {
+      partNumber: item.partNumber,
+      serialNumber: item.serialNumber,
+      createdBy: this.personalInformation.personalName,
+      toolNumber: item.toolNumber,
+      keyNumber: item.keyNumber,
+      toolDescription: item.toolDescription,
+      store: item.store,
+      personalNumber: this.personalInformation.personalNumber,
+      pickupMethod: &#x27;delivery&#x27;,
+      status: &#x27;borrowed&#x27;,
+      idTool: item.idTool,
+      transactionStore: &#x27;&#x27;
+    };
+
+    this.borrowingCartService.addItemBorrowingListCart(borrowingCartList);
+    this.store.dispatch(
+      ToolsDataAction.onAddBorrowingCartList(borrowingCartList)
+    );
+  }
+
+  /**
+   * check if tools already on the list
+   * @param tool 
+   * @returns 
+   */
+  isInBorrowingCart(tool: ToolDataDTO): boolean {
+    const result &#x3D; this.borrowingCartService
+      .getBorrowingListCart()
+      .find((el) &#x3D;&gt; el.idTool &#x3D;&#x3D; tool.idTool);
+
+    if (result) {
+      Swal.fire({
+        icon: &#x27;warning&#x27;,
+        text: &#x27;The tools has been added to the list. See borrowing cart for details&#x27;,
+        showConfirmButton: false,
+        timer: 2000,
+      });
+      return false;
+    } else {
+      return true;
+    }
+  }
+}
+</code></pre>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+                   </div><div class="search-results">
+    <div class="has-results">
+        <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+        <ul class="search-results-list"></ul>
+    </div>
+    <div class="no-results">
+        <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+    </div>
+</div>
+</div>
+               <!-- END CONTENT -->
+           </div>
+       </div>
+
+          <label class="dark-mode-switch">
+               <input type="checkbox">
+               <span class="slider">
+                    <svg class="slider-icon" viewBox="0 0 24 24" fill="none" height="20" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="20" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+                    </svg>
+               </span>
+          </label>
+
+       <script>
+            var COMPODOC_CURRENT_PAGE_DEPTH = 1;
+            var COMPODOC_CURRENT_PAGE_CONTEXT = 'interface';
+            var COMPODOC_CURRENT_PAGE_URL = 'TagInputDTO.html';
+            var MAX_SEARCH_RESULTS = 15;
+       </script>
+
+       <script src="../js/libs/custom-elements.min.js"></script>
+       <script src="../js/libs/lit-html.js"></script>
+
+       <script src="../js/menu-wc.js" defer></script>
+       <script nomodule src="../js/menu-wc_es5.js" defer></script>
+
+       <script src="../js/libs/bootstrap-native.js"></script>
+
+       <script src="../js/libs/es6-shim.min.js"></script>
+       <script src="../js/libs/EventDispatcher.js"></script>
+       <script src="../js/libs/promise.min.js"></script>
+       <script src="../js/libs/zepto.min.js"></script>
+
+       <script src="../js/compodoc.js"></script>
+
+       <script src="../js/tabs.js"></script>
+       <script src="../js/menu.js"></script>
+       <script src="../js/libs/clipboard.min.js"></script>
+       <script src="../js/libs/prism.js"></script>
+       <script src="../js/sourceCode.js"></script>
+          <script src="../js/search/search.js"></script>
+          <script src="../js/search/lunr.min.js"></script>
+          <script src="../js/search/search-lunr.js"></script>
+          <script src="../js/search/search_index.js"></script>
+       <script src="../js/lazy-load-graphs.js"></script>
+
+
+    </body>
+</html>

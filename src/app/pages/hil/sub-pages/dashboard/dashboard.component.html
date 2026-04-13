@@ -1,0 +1,31 @@
+<ng-container *ngIf="hilState$ | async as hilState">
+  <div class="w-full h-full p-4 rounded-xl bg-gray-50">
+    <div class="flex justify-between items-center w-full mb-4">
+      <span class="max-sm:text-sm md:text-base lg:text-lg">Dashboard</span>
+      <ng-select
+        class="w-1/2"
+        [items]="years"
+        bindLabel="year"
+        bindValue="year"
+        [(ngModel)]="selectedYear.year"
+        placeholder="Please select year"
+        (change)="onUpdateYear($event)"
+      >
+      </ng-select>
+    </div>
+
+    <div>
+      <app-chartVertical
+        [hilByAircraftTypePerWeek]="hilState.hilByAircraftTypePerWeek"
+      ></app-chartVertical>
+    </div>
+    <div class="grid gap-2 mt-4 lg:grid-cols-2 max-lg:grid-cols-1">
+      <app-chartHorizontal
+        [hilByOptionPerType]="hilState.hilByOptionPerType"
+      ></app-chartHorizontal>
+      <app-chartHorizontal2
+        [hilWithoutFollowOn]="hilState.hilWithoutFollowOn"
+      ></app-chartHorizontal2>
+    </div>
+  </div>
+</ng-container>

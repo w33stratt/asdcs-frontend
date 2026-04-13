@@ -1,0 +1,1771 @@
+<!doctype html>
+<html class="no-js" lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>tms-frontend</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+	   <link rel="stylesheet" href="../styles/style.css">
+        <link rel="stylesheet" href="../styles/dark.css">
+    </head>
+    <body>
+
+        <div class="navbar navbar-default navbar-fixed-top d-block d-sm-none">
+            <a href="../" class="navbar-brand">tms-frontend</a>
+            <button type="button" class="btn btn-default btn-menu ion-ios-menu" id="btn-menu"></button>
+        </div>
+
+        <div class="xs-menu menu" id="mobile-menu">
+                <div id="book-search-input" role="search"><input type="text" placeholder="Type to search"></div>            <compodoc-menu></compodoc-menu>
+        </div>
+
+        <div class="container-fluid main">
+           <div class="row main">
+               <div class="hidden-xs menu">
+                   <compodoc-menu mode="normal"></compodoc-menu>
+               </div>
+               <!-- START CONTENT -->
+               <div class="content component">
+                   <div class="content-data">
+
+
+
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item">Components</li>
+  <li class="breadcrumb-item"
+  >
+  MasterDataManagementComponent</li>
+</ol>
+
+<ul class="nav nav-tabs" role="tablist">
+        <li class="nav-item">
+            <a href="#info" class="nav-link active"
+                role="tab" id="info-tab" data-bs-toggle="tab" data-link="info">Info</a>
+        </li>
+        <li class="nav-item">
+            <a href="#source" class="nav-link"
+                role="tab" id="source-tab" data-bs-toggle="tab" data-link="source">Source</a>
+        </li>
+        <li class="nav-item">
+            <a href="#templateData" class="nav-link"
+                role="tab" id="templateData-tab" data-bs-toggle="tab" data-link="template">Template</a>
+        </li>
+        <li class="nav-item">
+            <a href="#styleData" class="nav-link"
+                role="tab" id="styleData-tab" data-bs-toggle="tab" data-link="style">Styles</a>
+        </li>
+        <li class="nav-item">
+            <a href="#tree" class="nav-link"
+                role="tab" id="tree-tab" data-bs-toggle="tab" data-link="dom-tree">DOM Tree</a>
+        </li>
+</ul>
+
+<div class="tab-content">
+    <div class="tab-pane fade active in" id="info"><p class="comment">
+    <h3>File</h3>
+</p>
+<p class="comment">
+    <code>src/app/pages/master-data-management/master-data-management.component.ts</code>
+</p>
+
+
+
+
+    <p class="comment">
+        <h3>Implements</h3>
+    </p>
+    <p class="comment">
+                <code>OnInit</code>
+                <code>AfterViewInit</code>
+                <code>OnDestroy</code>
+    </p>
+
+
+<section data-compodoc="block-metadata">
+    <h3>Metadata</h3>
+    <table class="table table-sm table-hover metadata">
+        <tbody>
+
+
+
+
+
+
+
+
+
+
+
+
+            <tr>
+                <td class="col-md-3">selector</td>
+                <td class="col-md-9"><code>app-master-data-management</code></td>
+            </tr>
+
+
+
+            <tr>
+                <td class="col-md-3">styleUrls</td>
+                <td class="col-md-9"><code>./master-data-management.component.css</code></td>
+            </tr>
+
+
+
+            <tr>
+                <td class="col-md-3">templateUrl</td>
+                <td class="col-md-9"><code>./master-data-management.component.html</code></td>
+            </tr>
+
+
+
+
+
+
+
+
+        </tbody>
+    </table>
+</section>
+
+    <section data-compodoc="block-index">
+    <h3 id="index">Index</h3>
+    <table class="table table-sm table-bordered index-table">
+        <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Properties</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                    <span class="modifier">Optional</span>
+                                <a href="#addStoreModal" >addStoreModal</a>
+                            </li>
+                            <li>
+                                    <span class="modifier">Optional</span>
+                                <a href="#editStoreModal" >editStoreModal</a>
+                            </li>
+                            <li>
+                                <a href="#formGroup" >formGroup</a>
+                            </li>
+                            <li>
+                                <a href="#localservice" >localservice</a>
+                            </li>
+                            <li>
+                                <a href="#logger" >logger</a>
+                            </li>
+                            <li>
+                                <a href="#masterDataManagementState$" >masterDataManagementState$</a>
+                            </li>
+                            <li>
+                                <a href="#tour" >tour</a>
+                            </li>
+                            <li>
+                                <a href="#unitData" >unitData</a>
+                            </li>
+                            <li>
+                                    <span class="modifier">Private</span>
+                                    <span class="modifier">Readonly</span>
+                                <a href="#unsubscribe$" >unsubscribe$</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Methods</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                <a href="#fetchAllData" >fetchAllData</a>
+                            </li>
+                            <li>
+                                <a href="#fetchStoreData" >fetchStoreData</a>
+                            </li>
+                            <li>
+                                    <span class="modifier">Async</span>
+                                <a href="#fetchUnitData" >fetchUnitData</a>
+                            </li>
+                            <li>
+                                <a href="#ngAfterViewInit" >ngAfterViewInit</a>
+                            </li>
+                            <li>
+                                <a href="#ngOnDestroy" >ngOnDestroy</a>
+                            </li>
+                            <li>
+                                <a href="#ngOnInit" >ngOnInit</a>
+                            </li>
+                            <li>
+                                <a href="#onCancelTour" >onCancelTour</a>
+                            </li>
+                            <li>
+                                    <span class="modifier"></span>
+                                <a href="#onRemoveStore" >onRemoveStore</a>
+                            </li>
+                            <li>
+                                <a href="#onStartTour" >onStartTour</a>
+                            </li>
+                            <li>
+                                <a href="#showAddStore" >showAddStore</a>
+                            </li>
+                            <li>
+                                <a href="#showEditStore" >showEditStore</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+
+
+
+
+        </tbody>
+    </table>
+</section>
+
+    <section data-compodoc="block-constructor">
+    <h3 id="constructor">Constructor</h3>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+<code>constructor(store: Store, masterDataManagementService: <a href="../injectables/MasterDataManagementService.html" target="_self">MasterDataManagementService</a>, soeService: <a href="../injectables/UserSoeService.html" target="_self">UserSoeService</a>, route: <a href="../injectables/RouteHelperService.html" target="_self">RouteHelperService</a>)</code>
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="49" class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:49</a></div>
+                            </td>
+                        </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                            <div>
+                                    <b>Parameters :</b>
+                                    <table class="params">
+                                        <thead>
+                                            <tr>
+                                                <td>Name</td>
+                                                    <td>Type</td>
+                                                <td>Optional</td>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                        <td>store</td>
+                                                  
+                                                        <td>
+                                                                    <code>Store</code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>masterDataManagementService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/MasterDataManagementService.html" target="_self" >MasterDataManagementService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>soeService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/UserSoeService.html" target="_self" >UserSoeService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>route</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/RouteHelperService.html" target="_self" >RouteHelperService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                            </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+</section>
+
+
+
+
+
+    <section data-compodoc="block-methods">
+    
+    <h3 id="methods">
+        Methods
+    </h3>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="fetchAllData"></a>
+                    <span class="name">
+                        <span ><b>fetchAllData</b></span>
+                        <a href="#fetchAllData"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>fetchAllData()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="211"
+                            class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:211</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>fetch data unit and store</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="fetchStoreData"></a>
+                    <span class="name">
+                        <span ><b>fetchStoreData</b></span>
+                        <a href="#fetchStoreData"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>fetchStoreData()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="252"
+                            class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:252</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>fetch all store data</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="fetchUnitData"></a>
+                    <span class="name">
+                        <span class="modifier">Async</span>
+                        <span ><b>fetchUnitData</b></span>
+                        <a href="#fetchUnitData"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+                    <span class="modifier-icon icon ion-ios-reset"></span>
+                    <code>fetchUnitData()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="223"
+                            class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:223</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>fetch all unit data</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>    <code>Promise&lt;void&gt;</code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngAfterViewInit"></a>
+                    <span class="name">
+                        <span ><b>ngAfterViewInit</b></span>
+                        <a href="#ngAfterViewInit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngAfterViewInit()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="203"
+                            class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:203</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>modals settings</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngOnDestroy"></a>
+                    <span class="name">
+                        <span ><b>ngOnDestroy</b></span>
+                        <a href="#ngOnDestroy"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngOnDestroy()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="64"
+                            class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:64</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngOnInit"></a>
+                    <span class="name">
+                        <span ><b>ngOnInit</b></span>
+                        <a href="#ngOnInit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngOnInit()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="71"
+                            class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:71</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>routing settings</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="onCancelTour"></a>
+                    <span class="name">
+                        <span ><b>onCancelTour</b></span>
+                        <a href="#onCancelTour"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>onCancelTour()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="187"
+                            class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:187</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="onRemoveStore"></a>
+                    <span class="name">
+                        <span class="modifier"></span>
+                        <span ><b>onRemoveStore</b></span>
+                        <a href="#onRemoveStore"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+                    <span class="modifier-icon icon ion-ios-reset"></span>
+                    <code>onRemoveStore(store: <a href="../interfaces/StoreDTO.html" target="_self">StoreDTO</a>)</code>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="col-md-4">
+                    <b>Decorators : </b>
+                    <br />
+                    <code>@Confirmable({title: &#x27;Remove Store&#x27;, html: Are you sure to remove store? make sure store is not related to existed tools and units, confirmButtonText: &#x27;Yes, remove store&#x27;, denyButtonText: &#x27;No, i&#x27;m not sure&#x27;})<br /></code>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="305"
+                            class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:305</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>delete store</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>store</td>
+                                    <td>
+                                                <code><a href="../interfaces/StoreDTO.html" target="_self" >StoreDTO</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="onStartTour"></a>
+                    <span class="name">
+                        <span ><b>onStartTour</b></span>
+                        <a href="#onStartTour"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>onStartTour()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="196"
+                            class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:196</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="showAddStore"></a>
+                    <span class="name">
+                        <span ><b>showAddStore</b></span>
+                        <a href="#showAddStore"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>showAddStore()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="280"
+                            class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:280</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>show add store modal</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="showEditStore"></a>
+                    <span class="name">
+                        <span ><b>showEditStore</b></span>
+                        <a href="#showEditStore"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>showEditStore(store: <a href="../interfaces/StoreDTO.html" target="_self">StoreDTO</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="288"
+                            class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:288</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                    <td>Description</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>store</td>
+                                    <td>
+                                                <code><a href="../interfaces/StoreDTO.html" target="_self" >StoreDTO</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                    <td>
+                                        <p>show selected edit store modal</p>
+
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+    <section data-compodoc="block-properties">
+    
+    <h3 id="inputs">
+        Properties
+    </h3>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="addStoreModal"></a>
+                    <span class="name">
+                            <span class="modifier">Optional</span>
+                        <span ><b>addStoreModal</b></span>
+                        <a href="#addStoreModal"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>Modal</code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="32" class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:32</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="editStoreModal"></a>
+                    <span class="name">
+                            <span class="modifier">Optional</span>
+                        <span ><b>editStoreModal</b></span>
+                        <a href="#editStoreModal"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>Modal</code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="33" class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:33</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="formGroup"></a>
+                    <span class="name">
+                        <span ><b>formGroup</b></span>
+                        <a href="#formGroup"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>new FormGroup({
+    unit: new FormControl&lt;string&gt;(&#x27;&#x27;, Validators.required),
+    store: new FormControl&lt;string&gt;(&#x27;&#x27;, Validators.required),
+    status: new FormControl&lt;string&gt;(&#x27;&#x27;, Validators.required),
+  })</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="45" class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:45</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="localservice"></a>
+                    <span class="name">
+                        <span ><b>localservice</b></span>
+                        <a href="#localservice"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/LocalStorageServiceInterface.html" target="_self" >LocalStorageServiceInterface</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="34" class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:34</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="logger"></a>
+                    <span class="name">
+                        <span ><b>logger</b></span>
+                        <a href="#logger"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../classes/LoggerService.html" target="_self" >LoggerService</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="28" class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:28</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="masterDataManagementState$"></a>
+                    <span class="name">
+                        <span ><b>masterDataManagementState$</b></span>
+                        <a href="#masterDataManagementState$"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/MasterDataManagementFeatureState.html" target="_self" >Observable&lt;MasterDataManagementFeatureState&gt;</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="30" class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:30</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="tour"></a>
+                    <span class="name">
+                        <span ><b>tour</b></span>
+                        <a href="#tour"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>new Shepherd.Tour({
+    useModalOverlay: true,
+    defaultStepOptions: {
+      scrollTo: true,
+    }
+  })</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="38" class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:38</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="unitData"></a>
+                    <span class="name">
+                        <span ><b>unitData</b></span>
+                        <a href="#unitData"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/UnitDTO.html" target="_self" >UnitDTO[]</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>[]</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="36" class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:36</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="unsubscribe$"></a>
+                    <span class="name">
+                            <span class="modifier">Private</span>
+                            <span class="modifier">Readonly</span>
+                        <span ><b>unsubscribe$</b></span>
+                        <a href="#unsubscribe$"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>new Subject()</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="29" class="link-to-prism">src/app/pages/master-data-management/master-data-management.component.ts:29</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+</section>
+
+</div>
+
+
+    <div class="tab-pane fade  tab-source-code" id="source">
+        <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import { AfterViewInit, Component, OnDestroy, OnInit } from &#x27;@angular/core&#x27;;
+import { FormControl, FormGroup, Validators } from &#x27;@angular/forms&#x27;;
+import { Store } from &#x27;@ngrx/store&#x27;;
+import { Modal } from &#x27;flowbite&#x27;;
+import { Observable, Subject, catchError, of, takeUntil, tap } from &#x27;rxjs&#x27;;
+import { Confirmable } from &#x27;src/app/core/decorators/confirmable.decorator&#x27;;
+import { LocalStorageServiceInterface } from &#x27;src/app/core/interfaces/localstorage.service.interface&#x27;;
+import { LocalstorageService } from &#x27;src/app/core/services/localstorage.service&#x27;;
+import { LoggerService } from &#x27;src/app/core/services/logger.service&#x27;;
+import { RouteHelperService } from &#x27;src/app/core/services/route-helper.service&#x27;;
+import { UserSoeService } from &#x27;src/app/core/services/user.soe.service&#x27;;
+import { TourGuideConst } from &#x27;src/app/shared/const/tour-guide.const&#x27;;
+import Swal from &#x27;sweetalert2&#x27;;
+import { StoreDTO, UnitDTO } from &#x27;./dto/master-data-manaement.dto&#x27;;
+import { MasterDataManagementService } from &#x27;./master-data-management.service&#x27;;
+import * as MasterDataManagementAction from &#x27;./states/master-data-management.action&#x27;;
+import { MasterDataManagementFeatureState } from &#x27;./states/master-data-management.feature&#x27;;
+import { MasterDataManagementState } from &#x27;./states/master-data-management.selector&#x27;;
+import Shepherd from &#x27;shepherd.js&#x27;;
+
+@Component({
+  selector: &#x27;app-master-data-management&#x27;,
+  templateUrl: &#x27;./master-data-management.component.html&#x27;,
+  styleUrls: [&#x27;./master-data-management.component.css&#x27;],
+})
+export class MasterDataManagementComponent
+  implements OnInit, AfterViewInit, OnDestroy {
+  logger: LoggerService;
+  private readonly unsubscribe$ &#x3D; new Subject();
+  masterDataManagementState$: Observable&lt;MasterDataManagementFeatureState&gt;;
+
+  addStoreModal?: Modal;
+  editStoreModal?: Modal;
+  localservice: LocalStorageServiceInterface;
+
+  unitData: UnitDTO[] &#x3D; [];
+
+  tour &#x3D; new Shepherd.Tour({
+    useModalOverlay: true,
+    defaultStepOptions: {
+      scrollTo: true,
+    }
+  });
+
+  formGroup &#x3D; new FormGroup({
+    unit: new FormControl&lt;string&gt;(&#x27;&#x27;, Validators.required),
+    store: new FormControl&lt;string&gt;(&#x27;&#x27;, Validators.required),
+    status: new FormControl&lt;string&gt;(&#x27;&#x27;, Validators.required),
+  });
+
+  constructor(
+    private readonly store: Store,
+    private readonly masterDataManagementService: MasterDataManagementService,
+    private readonly soeService: UserSoeService,
+    private route: RouteHelperService
+  ) {
+    this.localservice &#x3D; new LocalstorageService();
+    this.masterDataManagementState$ &#x3D; this.store.select(
+      MasterDataManagementState
+    );
+    this.logger &#x3D; new LoggerService(MasterDataManagementComponent.name);
+  }
+
+  ngOnDestroy(): void {
+    this.unsubscribe$.unsubscribe();
+  }
+
+  /**
+   * routing settings
+   */
+  ngOnInit(): void {
+    RouteHelperService.createRouteGroup(&#x27;Master Management&#x27;, {
+      basePath: this.route.getBasePath(),
+      groupIcon: &#x27;database&#x27;,
+      path: &#x27;master-management&#x27;,
+      route: this.route.getLoadedRoutes(),
+    });
+
+    this.fetchAllData();
+
+    this.tour.addStep({
+      id: &#x27;master-data-management-step-1&#x27;,
+      title: &#x27;Welcome to Master Data Management&#x27;,
+      text: &#x27;in this sub-menu you can manage store and unit relation&#x27;,
+      arrow: true,
+      buttons: [
+        {
+          text: &#x27;SKIP&#x27;,
+          action: this.tour.cancel,
+          secondary: true
+        },
+        {
+          text: &#x27;NEXT&#x27;,
+          action: this.tour.next,
+        },
+      ]
+    });
+    this.tour.addStep({
+      id: &#x27;master-data-management-step-2&#x27;,
+      title: &#x27;Add New Store&#x27;,
+      text: &#x27;you can add new store by clicking the plus icon&#x27;,
+      arrow: true,
+      attachTo: {
+        element: &#x27;.add-store&#x27;,
+        on: &#x27;bottom&#x27;
+      },
+      buttons: [
+        {
+          text: &#x27;SKIP&#x27;,
+          action: this.tour.cancel,
+          secondary: true
+        },
+        {
+          text: &#x27;BACK&#x27;,
+          action: this.tour.back,
+          secondary: true
+        },
+        {
+          text: &#x27;NEXT&#x27;,
+          action() {
+            this.next();
+          },
+        },
+      ]
+    });
+    this.tour.addStep({
+      id: &#x27;master-data-management-step-3&#x27;,
+      title: &#x27;Edit Store&#x27;,
+      text: &#x27;you can edit store by clicking the pencil icon&#x27;,
+      arrow: true,
+      attachTo: {
+        element: &#x27;.edit-store&#x27;,
+        on: &#x27;bottom&#x27;
+      },
+      buttons: [
+        {
+          text: &#x27;SKIP&#x27;,
+          action: this.tour.cancel,
+          secondary: true
+        },
+        {
+          text: &#x27;BACK&#x27;,
+          action: this.tour.back,
+          secondary: true
+        },
+        {
+          text: &#x27;NEXT&#x27;,
+          action() {
+            this.next();
+          },
+        },
+      ]
+    });
+    this.tour.addStep({
+      id: &#x27;master-data-management-step-4&#x27;,
+      title: &#x27;Delete Store&#x27;,
+      text: &#x27;you can delete store by clicking the trash icon. remember that you have to make sure the store has no tool or unit related to it, you can delete tools and units of the store first&#x27;,
+      arrow: true,
+      attachTo: {
+        element: &#x27;.delete-store&#x27;,
+        on: &#x27;bottom&#x27;
+      },
+      buttons: [
+        {
+          text: &#x27;BACK&#x27;,
+          action: this.tour.back,
+          secondary: true
+        },
+        {
+          text: &#x27;FINISH TOUR&#x27;,
+          action() {
+            this.cancel();
+          },
+        },
+      ]
+    });
+
+    this.tour.on(&#x27;cancel&#x27;, this.onCancelTour.bind(this))
+
+    if (localStorage.getItem(TourGuideConst.MASTER_DATA_MANAGEMENT)) {
+      // this.logger.log(&#x27;no tour&#x27;);
+    } else {
+      this.tour.start();
+    }
+  }
+
+  onCancelTour() {
+    // this.logger.log(&#x27;cancel tour tool data&#x27;);
+    this.localservice.saveData(
+      TourGuideConst.MASTER_DATA_MANAGEMENT,
+      JSON.stringify(true)
+    );
+    // this.logger.log(localStorage.getItem(TourGuideConst.TOOL_DATA));
+  }
+
+  onStartTour() {
+    this.tour.start();
+  }
+
+  /**
+   * modals settings
+   */
+  ngAfterViewInit(): void {
+    this.addStoreModal &#x3D; new Modal(document.getElementById(&#x27;addStore&#x27;), {});
+    this.editStoreModal &#x3D; new Modal(document.getElementById(&#x27;editStore&#x27;), {});
+  }
+
+  /**
+   * fetch data unit and store
+   */
+  fetchAllData() {
+
+    this.fetchUnitData();
+
+    this.fetchStoreData();
+
+    // this.fetchStatusData();
+  }
+
+  /**
+   * fetch all unit data
+   */
+  async fetchUnitData(): Promise&lt;void&gt; {
+    this.store.dispatch(MasterDataManagementAction.onClearUnit());
+    this.soeService
+      .getAllUnit()
+      .then((units) &#x3D;&gt; {
+        this.logger.log(&#x27;store unit&#x27;, units);
+        units.forEach((unit, i) &#x3D;&gt; {
+          const unitList: UnitDTO &#x3D; {
+            id: i,
+            unit: unit.unit,
+          };
+          // this.unitData.push(unitList) //backup store error
+          this.store.dispatch(MasterDataManagementAction.onLoadUnit(unitList));
+        });
+      })
+      .catch((_err) &#x3D;&gt; {
+        Swal.fire(
+          {
+            confirmButtonColor: &quot;#1F569D&quot;,
+            title: &#x27;Something went wrong&#x27;,
+            html: &quot;Error while fetching all units data&quot;,
+            // icon: &#x27;error&#x27;,
+          })
+      });
+  }
+
+  /**
+   * fetch all store data
+   */
+  fetchStoreData(): void {
+    this.store.dispatch(MasterDataManagementAction.onClearStore());
+    this.masterDataManagementService
+      .getAllStore()
+      .pipe(
+        tap({
+          next: (val) &#x3D;&gt; {
+            val.forEach((item) &#x3D;&gt;
+              this.store.dispatch(MasterDataManagementAction.onLoadStore(item))
+            );
+          },
+          error: (_err) &#x3D;&gt; {
+            Swal.fire(
+              {
+                title: &#x27;Something went wrong&#x27;,
+                html: &quot;Can&#x27;t fetch store data&quot;,
+                confirmButtonColor: &quot;#1F569D&quot;,
+              })
+          },
+        })
+      )
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe();
+  }
+
+  /**
+   * show add store modal
+   */
+  showAddStore() {
+    this.addStoreModal?.show();
+  }
+
+  /**
+   * 
+   * @param store show selected edit store modal
+   */
+  showEditStore(store: StoreDTO) {
+    this.logger.log(&#x27;selected store&#x3D;&gt;&#x27;, store)
+    this.store.dispatch(MasterDataManagementAction.onSelectStore(store));
+    this.editStoreModal?.show();
+  }
+
+  /**
+   * delete store
+   * @param store
+   */
+  @Confirmable({
+    title: &#x27;Remove Store&#x27;,
+    html: &#x60;Are you sure to remove store? make sure store is not related to existed tools and units&#x60;,
+    // icon: &#x27;warning&#x27;,
+    confirmButtonText: &#x27;Yes, remove store&#x27;,
+    denyButtonText: &quot;No, i&#x27;m not sure&quot;,
+  })
+  onRemoveStore(store: StoreDTO) {
+    this.masterDataManagementService
+      .deleteStore(store)
+      .pipe(
+        tap((_) &#x3D;&gt; {
+          console.log(&#x27;Deleting store success&#x27;, _);
+          this.fetchStoreData();
+          Swal.fire(
+            {
+              confirmButtonColor: &quot;#1F569D&quot;,
+              title: &#x27;Success&#x27;,
+              html: &quot;store has been deleted&quot;,
+              icon: &#x27;success&#x27;,
+            })
+        }
+        ),
+        catchError((error) &#x3D;&gt; {
+          if (error.status &#x3D;&#x3D;&#x3D; 400) {
+            Swal.fire(
+              {
+                confirmButtonColor: &quot;#1F569D&quot;,
+                title: &#x27;Something went wrong&#x27;,
+                html: &quot;The store you want to delete still has data related to it. please check tools or unit data!&quot;,
+              })
+          } else if (error.status &#x3D;&#x3D;&#x3D; 409) {
+            Swal.fire(
+              {
+                confirmButtonColor: &quot;#1F569D&quot;,
+                title: &#x27;Error 409&#x27;,
+                html: &quot;The store you want to delete still has data related to it. please check tools or unit data!&quot;,
+              })
+          }
+          return of(
+            console.log(&#x27;err &#x3D;&gt; &#x27;, error)
+          );
+        })
+      )
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe();
+  }
+
+  // fetchStatusData(): void {
+  //   this.masterDataManagementService
+  //     .getAllStatus()
+  //     .pipe(
+  //       tap({
+  //         next: (val) &#x3D;&gt; {
+  //           val.forEach((item) &#x3D;&gt;
+  //             this.store.dispatch(MasterDataManagementAction.onLoadStatus(item))
+  //           );
+  //         },
+  //         error: (err) &#x3D;&gt; {
+  //           Swal.fire(
+  //             &#x27;Something went wrong&#x27;,
+  //             &quot;Can&#x27;t fetch status data&quot;,
+  //             &#x27;error&#x27;
+  //           );
+  //         },
+  //       })
+  //     )
+  //     .pipe(takeUntil(this.unsubscribe$))
+  //     .subscribe();
+  // }
+
+}
+</code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="templateData">
+        <pre class="line-numbers"><code class="language-html">&lt;ng-container
+  *ngrxLet&#x3D;&quot;
+    this.masterDataManagementState$ | ngrxPush as _masterDataManagementState
+  &quot;
+&gt;
+  &lt;!--start of header--&gt;
+  &lt;app-headerbar
+    [title]&#x3D;&quot;&#x27;Tools Management Web&#x27;&quot;
+    [subTitle]&#x3D;&quot;&#x27;Master Data Management&#x27;&quot;
+    class&#x3D;&quot;fixed w-full mb-16 z-20&quot;
+    bgcolor&#x3D;&quot;bg-white dark:bg-dbx-blue-700 transition-all duration-300&quot;
+    title-color&#x3D;&quot;text-black dark:text-white&quot;
+    subtitle-color&#x3D;&quot;text-black dark:text-dbx-neutral-400&quot;
+  &gt;
+    &lt;div
+      (click)&#x3D;&quot;onStartTour()&quot;
+      data-hover&#x3D;&quot;Start tour&quot;
+      class&#x3D;&quot;flex mx-1 pr-[4px] my-auto group hovertext justify-end duration-300 bg-transparent rounded-full border-0 p-1 font-bold&quot;
+    &gt;
+      &lt;hero-icon
+        name&#x3D;&quot;cursor-click&quot;
+        type&#x3D;&quot;solid&quot;
+        class&#x3D;&quot;h-4 w-4 cursor-pointer text-transparent group-hover:fill-tms-warning-600 fill-tms-neutral-600 duration-200&quot;
+      &gt;&lt;/hero-icon&gt;
+    &lt;/div&gt;
+  &lt;/app-headerbar&gt;
+  &lt;!--end of header--&gt;
+
+  &lt;!--start of content--&gt;
+  &lt;div class&#x3D;&quot;flex flex-row w-full items-center&quot;&gt;
+    &lt;div
+      class&#x3D;&quot;grid grid-cols-3 gap-4 mt-[70px] mx-4 rounded-md bg-white shadow-right-dark w-full&quot;
+    &gt;
+    &lt;div
+        class&#x3D;&quot;col-start-1 col-end-3 rounded-sm  bg-tms-blue-50 my-4 ml-4 flex flex-col&quot;
+      &gt;
+        &lt;!--start of store header--&gt;
+        &lt;div class&#x3D;&quot;flex flex-row justify-between&quot;&gt;
+          &lt;span class&#x3D;&quot;font-semibold text-lg pl-2 text-tms-neutral-900&quot;
+            &gt;Stores&lt;/span
+          &gt;
+          &lt;div
+            class&#x3D;&quot;flex flex-row items-center gap-2 rounded-r-md pr-2 pl-2 justify-end border-l-2 border-tms-neutral-200 hover:bg-tms-neutral-50&quot;
+          &gt;
+            &lt;div
+              data-hover&#x3D;&quot;Add Store&quot;
+              (click)&#x3D;&quot;showAddStore()&quot;
+              class&#x3D;&quot;add-store flex hovertext cursor-pointer w-6 items-center justify-center&quot;
+            &gt;
+              &lt;hero-icon
+                name&#x3D;&quot;plus&quot;
+                class&#x3D;&quot;h-5 w-5 text-tms-green-600 duration-200 hover:text-tms-green-500 hover:h-[22px] hover:w-[22px]&quot;
+              &gt;&lt;/hero-icon&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;!--end of store header--&gt;
+
+        &lt;!--start of store list --&gt;
+        &lt;div
+          class&#x3D;&quot;flex flex-col h-[294px] bg-slate-100 overflow-y-auto pl-2 pt-1 overflow-x-hidden&quot;
+        &gt;
+          &lt;div
+            *ngFor&#x3D;&quot;let store of _masterDataManagementState.stores&quot;
+            class&#x3D;&quot;flex flex-row justify-between hover:bg-tms-blue-50 border-b-[1px] border-tms-neutral-200&quot;
+          &gt;
+            &lt;div class&#x3D;&quot;flex flex-row justify-start gap-2&quot;&gt;
+              &lt;span class&#x3D;&quot;text-tms-blue-700 font-semibold w-6&quot;&gt;{{ store.store }}&lt;/span&gt;
+              &lt;span class&#x3D;&quot;text-tms-neutral-700 pl-2 w-56&quot;&gt;address : {{ store.address }}&lt;/span&gt;
+              &lt;span class&#x3D;&quot;text-tms-blue-500 pl-2&quot;&gt;{{ store.unit }}&lt;/span&gt;
+            &lt;/div&gt;
+
+            &lt;!--start of store edit button--&gt;
+            &lt;div class&#x3D;&quot;flex flex-row&quot;&gt;
+              &lt;div
+                (click)&#x3D;&quot;showEditStore(store)&quot;
+                data-hover&#x3D;&quot;Edit&quot;
+                class&#x3D;&quot;edit-store flex mr-1 hovertext cursor-pointer w-6 items-center&quot;
+              &gt;
+                &lt;hero-icon
+                  name&#x3D;&quot;pencil&quot;
+                  class&#x3D;&quot;edit-store h-4 w-4 text-tms-warning-600 duration-200 hover:text-tms-warning-500 hover:h-[18px] hover:w-[18px]&quot;
+                &gt;&lt;/hero-icon&gt;
+              &lt;/div&gt;
+              &lt;div
+                (click)&#x3D;&quot;onRemoveStore(store)&quot;
+                data-hover&#x3D;&quot;Delete&quot;
+                class&#x3D;&quot;delete-store flex mr-1 hovertext cursor-pointer w-6 items-center&quot;
+              &gt;
+                &lt;hero-icon
+                  name&#x3D;&quot;trash&quot;
+                  class&#x3D;&quot;delete-store h-4 w-4 text-tms-error-600 duration-200 hover:text-tms-error-500 hover:h-[18px] hover:w-[18px]&quot;
+                &gt;&lt;/hero-icon&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;!--end of store edit button--&gt;
+            
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;!--end of store list --&gt;
+      &lt;/div&gt;
+
+      &lt;div
+        class&#x3D;&quot;col-start-3 col-end-4 rounded-sm bg-tms-blue-50 my-4 mr-4 flex flex-col&quot;
+      &gt;
+        &lt;!--start of unit header--&gt;
+        &lt;div class&#x3D;&quot;flex flex-row justify-between&quot;&gt;
+          &lt;span class&#x3D;&quot;font-semibold text-lg pl-2 text-tms-neutral-900&quot;
+            &gt;Units&lt;/span
+          &gt;
+          
+        &lt;/div&gt;
+        &lt;!--end of unit header--&gt;
+
+        &lt;!--start of unit list--&gt;
+        &lt;div
+          class&#x3D;&quot;grid grid-cols-2 h-[294px] bg-slate-100 overflow-y-auto pt-1 overflow-x-hidden&quot;
+        &gt;
+          &lt;div
+            *ngFor&#x3D;&quot;let unit of _masterDataManagementState?.units!&quot;
+            class&#x3D;&quot;flex flex-row justify-between hover:bg-tms-blue-50 border-b-[1px] border-tms-neutral-200 ml-2 pl-2&quot;
+          &gt;
+            &lt;span class&#x3D;&quot;text-tms-blue-700&quot;&gt;{{ unit?.unit }}&lt;/span&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;!--end of unit list--&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;!--end of content--&gt;
+
+  &lt;!--start of modals--&gt;
+  &lt;app-add-store-modal&gt;&lt;/app-add-store-modal&gt;
+  &lt;app-edit-store-modal [storeData]&#x3D;&quot;_masterDataManagementState?.selectedStore&quot;&gt;&lt;/app-edit-store-modal&gt;
+  &lt;!--end of modals--&gt;
+&lt;/ng-container&gt;
+</code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="styleData">
+                <p class="comment">
+                    <code>./master-data-management.component.css</code>
+                </p>
+                <pre class="line-numbers"><code class="language-scss">@import &quot;//netdna.bootstrapcdn.com/font-awesome/3.0/css/font-awesome.css&quot;;
+
+.h-400px {
+    height: 25rem;
+  }
+  
+  
+  .fadeIn {
+    animation: fadeInAnimation ease 0.2s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+    }
+    
+    @keyframes fadeInAnimation {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+        }
+    }
+    
+    .hovertext {
+        position: relative;
+    }
+    
+    .hovertext:before {
+        content: attr(data-hover);
+        visibility: hidden;
+        opacity: 0;
+        width: max-content;
+        background-color: #5E5E5E;
+        color: #FFFFFF;
+        text-align: center;
+        border-radius: 5px;
+        padding: 5px 5px;
+        transition: opacity 0.3s ease-in-out;
+    
+        position: absolute;
+        z-index: 10;
+        left: -25px;
+        top:40px;
+        /* font-family: &quot;Plus Jakarta Sans&quot;, &quot;sans-serif&quot;; */
+        font-size:small;
+    }
+    
+    .hovertext:hover:before {
+    opacity: 1;
+    visibility: visible;
+    }
+
+    .mainLoginInput::-webkit-input-placeholder { 
+        font-family: FontAwesome;
+    }
+</code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="tree">
+        <div id="tree-container"></div>
+        <div class="tree-legend">
+            <div class="title">
+                <b>Legend</b>
+            </div>
+            <div>
+                <div class="color htmlelement"></div><span>Html element</span>
+            </div>
+            <div>
+                <div class="color component"></div><span>Component</span>
+            </div>
+            <div>
+                <div class="color directive"></div><span>Html element with directive</span>
+            </div>
+        </div>
+    </div>
+
+    
+</div>
+
+<script src="../js/libs/vis.min.js"></script>
+<script src="../js/libs/htmlparser.js"></script>
+<script src="../js/libs/deep-iterator.js"></script>
+<script>
+        var COMPONENT_TEMPLATE = '<div><ng-container  *ngrxLet="    this.masterDataManagementState$ | ngrxPush as _masterDataManagementState  ">  <!--start of header-->  <app-headerbar    [title]="\'Tools Management Web\'"    [subTitle]="\'Master Data Management\'"    class="fixed w-full mb-16 z-20"    bgcolor="bg-white dark:bg-dbx-blue-700 transition-all duration-300"    title-color="text-black dark:text-white"    subtitle-color="text-black dark:text-dbx-neutral-400"  >    <div      (click)="onStartTour()"      data-hover="Start tour"      class="flex mx-1 pr-[4px] my-auto group hovertext justify-end duration-300 bg-transparent rounded-full border-0 p-1 font-bold"    >      <hero-icon        name="cursor-click"        type="solid"        class="h-4 w-4 cursor-pointer text-transparent group-hover:fill-tms-warning-600 fill-tms-neutral-600 duration-200"      ></hero-icon>    </div>  </app-headerbar>  <!--end of header-->  <!--start of content-->  <div class="flex flex-row w-full items-center">    <div      class="grid grid-cols-3 gap-4 mt-[70px] mx-4 rounded-md bg-white shadow-right-dark w-full"    >    <div        class="col-start-1 col-end-3 rounded-sm  bg-tms-blue-50 my-4 ml-4 flex flex-col"      >        <!--start of store header-->        <div class="flex flex-row justify-between">          <span class="font-semibold text-lg pl-2 text-tms-neutral-900"            >Stores</span          >          <div            class="flex flex-row items-center gap-2 rounded-r-md pr-2 pl-2 justify-end border-l-2 border-tms-neutral-200 hover:bg-tms-neutral-50"          >            <div              data-hover="Add Store"              (click)="showAddStore()"              class="add-store flex hovertext cursor-pointer w-6 items-center justify-center"            >              <hero-icon                name="plus"                class="h-5 w-5 text-tms-green-600 duration-200 hover:text-tms-green-500 hover:h-[22px] hover:w-[22px]"              ></hero-icon>            </div>          </div>        </div>        <!--end of store header-->        <!--start of store list -->        <div          class="flex flex-col h-[294px] bg-slate-100 overflow-y-auto pl-2 pt-1 overflow-x-hidden"        >          <div            *ngFor="let store of _masterDataManagementState.stores"            class="flex flex-row justify-between hover:bg-tms-blue-50 border-b-[1px] border-tms-neutral-200"          >            <div class="flex flex-row justify-start gap-2">              <span class="text-tms-blue-700 font-semibold w-6">{{ store.store }}</span>              <span class="text-tms-neutral-700 pl-2 w-56">address : {{ store.address }}</span>              <span class="text-tms-blue-500 pl-2">{{ store.unit }}</span>            </div>            <!--start of store edit button-->            <div class="flex flex-row">              <div                (click)="showEditStore(store)"                data-hover="Edit"                class="edit-store flex mr-1 hovertext cursor-pointer w-6 items-center"              >                <hero-icon                  name="pencil"                  class="edit-store h-4 w-4 text-tms-warning-600 duration-200 hover:text-tms-warning-500 hover:h-[18px] hover:w-[18px]"                ></hero-icon>              </div>              <div                (click)="onRemoveStore(store)"                data-hover="Delete"                class="delete-store flex mr-1 hovertext cursor-pointer w-6 items-center"              >                <hero-icon                  name="trash"                  class="delete-store h-4 w-4 text-tms-error-600 duration-200 hover:text-tms-error-500 hover:h-[18px] hover:w-[18px]"                ></hero-icon>              </div>            </div>            <!--end of store edit button-->                      </div>        </div>        <!--end of store list -->      </div>      <div        class="col-start-3 col-end-4 rounded-sm bg-tms-blue-50 my-4 mr-4 flex flex-col"      >        <!--start of unit header-->        <div class="flex flex-row justify-between">          <span class="font-semibold text-lg pl-2 text-tms-neutral-900"            >Units</span          >                  </div>        <!--end of unit header-->        <!--start of unit list-->        <div          class="grid grid-cols-2 h-[294px] bg-slate-100 overflow-y-auto pt-1 overflow-x-hidden"        >          <div            *ngFor="let unit of _masterDataManagementState?.units!"            class="flex flex-row justify-between hover:bg-tms-blue-50 border-b-[1px] border-tms-neutral-200 ml-2 pl-2"          >            <span class="text-tms-blue-700">{{ unit?.unit }}</span>          </div>        </div>        <!--end of unit list-->      </div>    </div>  </div>  <!--end of content-->  <!--start of modals-->  <app-add-store-modal></app-add-store-modal>  <app-edit-store-modal [storeData]="_masterDataManagementState?.selectedStore"></app-edit-store-modal>  <!--end of modals--></ng-container></div>'
+    var COMPONENTS = [{'name': 'AccordionComponent', 'selector': 'app-accordion'},{'name': 'AccordionItemComponent', 'selector': 'app-accordion-item'},{'name': 'AddEffectivityModalComponent', 'selector': 'app-add-effectivity-modal'},{'name': 'AddEquipmentModalComponent', 'selector': 'app-add-equipment-modal'},{'name': 'AddStoreModalComponent', 'selector': 'app-add-store-modal'},{'name': 'AddToolMasterModalComponent', 'selector': 'app-add-tool-master-modal'},{'name': 'AddToolsByPnModalComponent', 'selector': 'app-add-tools-by-pn-modal'},{'name': 'AlertComponent', 'selector': 'app-alert'},{'name': 'AppComponent', 'selector': 'app-root'},{'name': 'BookingConfirmModalComponent', 'selector': 'app-booking-confirm-modal'},{'name': 'BookingListComponent', 'selector': 'app-booking-list'},{'name': 'BorrowingListComponent', 'selector': 'app-borrowing-list'},{'name': 'ButtonComponent', 'selector': 'app-button'},{'name': 'ButtonToggleComponent', 'selector': 'app-button-toggle'},{'name': 'CheckoutModalComponent', 'selector': 'app-checkout-modal'},{'name': 'ChipComponent', 'selector': 'app-chip[text]'},{'name': 'ConfirmationModalComponent', 'selector': 'app-confirmation-modal'},{'name': 'DashboardComponent', 'selector': 'app-dashboard'},{'name': 'DetailPmiModalComponent', 'selector': 'app-detail-pmi-modal'},{'name': 'DetailToolsSearchComponent', 'selector': 'app-detail-tools-search'},{'name': 'DropdownComponent', 'selector': 'app-dropdown'},{'name': 'EditEquipmentModalComponent', 'selector': 'app-edit-equipment-modal'},{'name': 'EditPmiModalComponent', 'selector': 'app-edit-pmi-modal'},{'name': 'EditStoreModalComponent', 'selector': 'app-edit-store-modal'},{'name': 'EditToolMasterModalComponent', 'selector': 'app-edit-tool-master-modal'},{'name': 'FooterPaginationComponent', 'selector': 'app-footer-pagination'},{'name': 'HeaderbarComponent', 'selector': 'app-headerbar'},{'name': 'HomeComponent', 'selector': 'app-home'},{'name': 'ImteComponent', 'selector': 'app-imte'},{'name': 'ImteDashboardComponent', 'selector': 'app-imte-dashboard'},{'name': 'ImteDataComponent', 'selector': 'app-imte-data'},{'name': 'ImteToolsSearchResultComponent', 'selector': 'app-imte-tools-search-result[tool]'},{'name': 'InputComponent', 'selector': 'app-input'},{'name': 'InputPasswordModalComponent', 'selector': 'app-input-password-modal'},{'name': 'InputTransitPasswordModalComponent', 'selector': 'app-input-transit-password-modal'},{'name': 'LoadingComponent', 'selector': 'app-loading'},{'name': 'MainComponent', 'selector': 'app-main'},{'name': 'MasterDataComponent', 'selector': 'app-master-data'},{'name': 'MasterDataManagementComponent', 'selector': 'app-master-data-management'},{'name': 'MasterDataManagementDashboardComponent', 'selector': 'app-master-data-management-dashboard'},{'name': 'MasterToolCardComponent', 'selector': 'app-master-tool-card'},{'name': 'ModalComponent', 'selector': 'app-modal[title][idSelector]'},{'name': 'NoDataComponent', 'selector': 'app-no-data'},{'name': 'NotAuthorizedTemplateGuard', 'selector': 'app-not-authorized'},{'name': 'PersonnelModalComponent', 'selector': 'app-personnel-modal'},{'name': 'PmiComponent', 'selector': 'app-pmi'},{'name': 'PmiDashboardComponent', 'selector': 'app-pmi-dashboard'},{'name': 'PmiDataComponent', 'selector': 'app-pmi-data'},{'name': 'PrintTransactionComponent', 'selector': 'app-print-transaction'},{'name': 'RadioButtonComponent', 'selector': 'app-radio-button'},{'name': 'SelectComponent', 'selector': 'app-select'},{'name': 'SidebarComponent', 'selector': 'app-sidebar'},{'name': 'StepperComponent', 'selector': 'app-stepper'},{'name': 'StepperContentComponent', 'selector': 'app-stepper-content[title][id][icon]'},{'name': 'TabComponent', 'selector': 'app-tab'},{'name': 'TabItemComponent', 'selector': 'app-tab-item'},{'name': 'TableComponent', 'selector': 'app-table'},{'name': 'ToolCardComponent', 'selector': 'app-tool-card'},{'name': 'ToolsCardBookingComponent', 'selector': 'app-tools-card-booking'},{'name': 'ToolsCardBorrowingComponent', 'selector': 'app-tools-card-borrowing'},{'name': 'ToolsDataComponent', 'selector': 'app-tools-data'},{'name': 'ToolsHangarSearchResultComponent', 'selector': 'app-tools-hangar-search-result[tool]'},{'name': 'TooltipComponent', 'selector': 'tooltip'},{'name': 'TzEquipmentSearchResultComponent', 'selector': 'app-tz-equipment-search-result[equipment]'},{'name': 'UploadDocumentModalComponent', 'selector': 'app-upload-document-modal'},{'name': 'WelcomeComponent', 'selector': 'app-welcome'}];
+    var DIRECTIVES = [{'name': 'DynamicAccordionsDirective', 'selector': '[dynamic-accordions]'},{'name': 'DynamicTabsDirective', 'selector': '[dynamic-tabs]'},{'name': 'StepperDirective', 'selector': '[dynamic-steppers]'},{'name': 'TooltipDirective', 'selector': '[tooltip]'}];
+    var ACTUAL_COMPONENT = {'name': 'MasterDataManagementComponent'};
+</script>
+<script src="../js/tree.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                   </div><div class="search-results">
+    <div class="has-results">
+        <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+        <ul class="search-results-list"></ul>
+    </div>
+    <div class="no-results">
+        <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+    </div>
+</div>
+</div>
+               <!-- END CONTENT -->
+           </div>
+       </div>
+
+          <label class="dark-mode-switch">
+               <input type="checkbox">
+               <span class="slider">
+                    <svg class="slider-icon" viewBox="0 0 24 24" fill="none" height="20" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="20" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+                    </svg>
+               </span>
+          </label>
+
+       <script>
+            var COMPODOC_CURRENT_PAGE_DEPTH = 1;
+            var COMPODOC_CURRENT_PAGE_CONTEXT = 'component';
+            var COMPODOC_CURRENT_PAGE_URL = 'MasterDataManagementComponent.html';
+            var MAX_SEARCH_RESULTS = 15;
+       </script>
+
+       <script src="../js/libs/custom-elements.min.js"></script>
+       <script src="../js/libs/lit-html.js"></script>
+
+       <script src="../js/menu-wc.js" defer></script>
+       <script nomodule src="../js/menu-wc_es5.js" defer></script>
+
+       <script src="../js/libs/bootstrap-native.js"></script>
+
+       <script src="../js/libs/es6-shim.min.js"></script>
+       <script src="../js/libs/EventDispatcher.js"></script>
+       <script src="../js/libs/promise.min.js"></script>
+       <script src="../js/libs/zepto.min.js"></script>
+
+       <script src="../js/compodoc.js"></script>
+
+       <script src="../js/tabs.js"></script>
+       <script src="../js/menu.js"></script>
+       <script src="../js/libs/clipboard.min.js"></script>
+       <script src="../js/libs/prism.js"></script>
+       <script src="../js/sourceCode.js"></script>
+          <script src="../js/search/search.js"></script>
+          <script src="../js/search/lunr.min.js"></script>
+          <script src="../js/search/search-lunr.js"></script>
+          <script src="../js/search/search_index.js"></script>
+       <script src="../js/lazy-load-graphs.js"></script>
+
+
+    </body>
+</html>

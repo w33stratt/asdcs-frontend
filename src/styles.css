@@ -1,0 +1,232 @@
+@import "~@ng-select/ng-select/themes/default.theme.css";
+
+.ng-select.custom .ng-select-container {
+  width: 100%;
+  border: 1px solid #c2c2c2;
+  border-radius: 0.75rem;
+  padding: 0.5rem;
+  /* padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem; */
+}
+
+.ng-select.custom-multiple .ng-select-container {
+  width: 100%;
+  border: 1px solid #c2c2c2;
+  border-radius: 0.75rem;
+  max-height: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .content-container {
+    @apply flex flex-col;
+  }
+
+  .spacer {
+    @apply mt-8;
+  }
+
+  .card {
+    @apply max-w-full p-2 mt-2 overflow-hidden bg-white rounded shadow-md;
+  }
+
+  .highlight-title {
+    @apply font-bold font-jakarta md:text-lg sm:text-2xl;
+  }
+
+  .highlight-subtitle {
+    @apply font-semibold font-jakarta md:text-sm;
+  }
+
+  .page-title {
+    @apply text-2xl font-bold font-jakarta;
+  }
+
+  .page-subtitle {
+    @apply text-lg font-jakarta;
+  }
+
+  .page-section-title {
+    @apply text-lg font-semibold font-jakarta;
+  }
+
+  /*------------------------------------
+    Badges
+
+    ------------------------------------
+  */
+  .badge {
+    @apply inline-block px-1 py-1 font-bold leading-none text-center align-baseline rounded whitespace-nowrap font-jakarta;
+  }
+
+  .badge-info {
+    @apply inline-block py-1.5 px-2.5 leading-none text-center whitespace-nowrap align-baseline font-bold bg-dbx-blue-500 font-jakarta text-white rounded;
+  }
+
+  .badge-info {
+    @apply inline-block py-1.5 px-2.5 leading-none text-center whitespace-nowrap align-baseline font-bold bg-dbx-blue-500 font-jakarta text-white rounded;
+  }
+
+  .badge-warning {
+    @apply inline-block py-1.5 px-2.5 leading-none text-center whitespace-nowrap align-baseline font-bold bg-dbx-warning-200 font-jakarta text-dbx-warning-800 rounded;
+  }
+
+  .badge-error {
+    @apply inline-block py-1.5 px-2.5 leading-none text-center whitespace-nowrap align-baseline font-bold bg-dbx-error-200 font-jakarta text-dbx-error-700 rounded;
+  }
+
+  .badge-success {
+    @apply inline-block py-1.5 px-2.5 leading-none text-center whitespace-nowrap align-baseline font-bold bg-dbx-green-200 font-jakarta text-dbx-green-700 rounded;
+  }
+
+  .chip {
+    @apply inline-block py-1 leading-none text-center align-baseline rounded whitespace-nowrap font-jakarta;
+  }
+}
+
+@layer utilities {
+  @variants responsive {
+    /* Hide scrollbar for Chrome, Safari and Opera */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* Hide scrollbar for IE, Edge and Firefox */
+    .no-scrollbar {
+      -ms-overflow-style: none; /* IE and Edge */
+      scrollbar-width: none; /* Firefox */
+    }
+  }
+}
+
+/* Sweetalert */
+
+.swal2-deny {
+  background-color: #f3f4f6;
+  border-radius: 0.25em;
+  font-size: 1em;
+  border: 2px solid #7f859f;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  margin-left: 4px;
+  font-family: sans-serif;
+  color: #202122;
+}
+
+.swal2-confirm {
+  background-color: #1f569d;
+  border-radius: 0.25em;
+  font-size: 1em;
+  border: 2px solid #1f569d;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  margin-right: 4px;
+  color: #fcfcfd;
+  font-family: sans-serif;
+}
+
+.swal2-confirm:hover {
+  background-color: #184177;
+  border: 2px solid #184177;
+}
+
+.swal2-deny:hover {
+  background-color: #fcfcfd;
+}
+
+.swal2-title {
+  font-family: Plus Jakarta Sans, sans-serif;
+  padding: 0.8em 0.7 0;
+}
+
+.swal2-html-container {
+  font-family: Plus Jakarta Sans, sans-serif;
+}
+
+.swal2-popup {
+  padding: 0 0 0 0 1.25em;
+}
+
+.toggle button {
+  background-color: #ffffff;
+  color: #1f569d;
+  transition: 300ms;
+}
+
+.toggle button:hover {
+  background-color: #505050;
+  color: white;
+  transition: 300ms;
+}
+
+.toggle button.selected {
+  background-color: #184177;
+  color: white;
+  transition: 300ms;
+}
+
+.swal2-cancel {
+  background-color: #51566c;
+  border-radius: 0.25em;
+  font-size: 1em;
+  border: 2px solid #7f859f;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  margin-left: 4px;
+  font-family: sans-serif;
+  color: #fcfcfd;
+}
+
+.swal2-cancel:hover {
+  background-color: #7f859f;
+}
+
+.ng2-tag-input__text-input {
+  display: inline;
+  vertical-align: middle;
+  border-radius: 2px;
+  padding: 0 0.5rem;
+  height: 38px;
+  margin-top: 4px;
+  font-size: small;
+  font-family: Plus Jakarta Sans, sans-serif;
+}
+
+.tag__text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 2px;
+  white-space: nowrap;
+  font-size: small;
+  font-family: Plus Jakarta Sans, sans-serif;
+}
+
+.ng2-tag-theme {
+  background-color: #1f569d;
+}
+
+/* SCROLLBAR */
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}

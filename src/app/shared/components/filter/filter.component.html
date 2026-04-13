@@ -1,0 +1,628 @@
+<ng-container *ngIf="appState$ | async as appState">
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <div
+      [ngClass]="advanceSearchOpen ? 'py-4' : 'py-2'"
+      [class.items-center]="selectedModule === hilEnum.MODULE"
+      class="max-md:flex-col flex justify-between gap-2 mb-5 border border-tms-blue-300 rounded-xl mx-4 text-xs md:text-sm lg:text-base xl:text-base"
+    >
+      <div class="flex-1 max-md:border-r-0 border-r-2 border-neutral-300">
+        <!-- Default Search -->
+        <div
+          class="grid max-md:grid-cols-2 gap-3 px-4"
+          [ngClass]="
+            selectedModule === hilEnum.MODULE
+              ? 'xl:grid-cols-7 md:grid-cols-3'
+              : 'xl:grid-cols-6 md:grid-cols-3'
+          "
+        >
+          <!-- Common Filter -->
+
+          <!-- Status -->
+          <div class="flex flex-col">
+            <label class="mb-2">{{ masterEnum.STATUS }}</label>
+            <ng-select
+              [class]="customClass"
+              [items]="status"
+              bindLabel="statusDesc"
+              bindValue="statusNo"
+              [placeholder]="placeholderText"
+              formControlName="status"
+              (change)="
+                selectedModule === hilEnum.MODULE
+                  ? onStatusGroupChange($event)
+                  : onSelect()
+              "
+              [loading]="statusesLoading"
+              [virtualScroll]="true"
+              [multiple]="selectedModule === hilEnum.MODULE"
+              [groupBy]="
+                selectedModule === hilEnum.MODULE ? 'selectedAllStatus' : null
+              "
+            >
+              <ng-template
+                *ngIf="selectedModule === hilEnum.MODULE"
+                ng-optgroup-tmp
+                let-item="item"
+                let-item$="item$"
+                let-index="index"
+              >
+                {{ isSelectAllStatus ? "Unselect All" : "Select All" }}
+              </ng-template>
+            </ng-select>
+          </div>
+          <!-- End of Status -->
+
+          <!-- Customer -->
+          <div class="flex flex-col">
+            <label class="mb-2">{{ masterEnum.CUSTOMER }}</label>
+            <ng-select
+              [class]="customClass"
+              [items]="customers"
+              bindLabel="customer"
+              bindValue="customer"
+              [placeholder]="
+                selectedModule === hilEnum.MODULE
+                  ? 'Select at least one'
+                  : role !== 'USER_GMF' && role !== 'ADMIN' && role
+                  ? role
+                  : 'Select one'
+              "
+              formControlName="customer"
+              (change)="onCustomerGroupChange($event)"
+              [loading]="customersLoading"
+              [virtualScroll]="true"
+              [multiple]="selectedModule === hilEnum.MODULE"
+              [groupBy]="
+                selectedModule === hilEnum.MODULE ? 'selectedAllCustomer' : null
+              "
+              [readonly]="role !== 'ADMIN' && role !== 'USER_GMF' && !!role"
+            >
+              <ng-template
+                *ngIf="selectedModule === hilEnum.MODULE"
+                ng-optgroup-tmp
+                let-item="item"
+                let-item$="item$"
+                let-index="index"
+              >
+                {{ isSelectAllCustomer ? "Unselect All" : "Select All" }}
+              </ng-template>
+            </ng-select>
+          </div>
+          <!-- End of Customer -->
+
+          <!-- A/C Type -->
+          <div class="flex flex-col">
+            <label class="mb-2">{{ masterEnum.AC_TYPE }}</label>
+            <ng-select
+              [class]="customClass"
+              [items]="acTypes"
+              formControlName="actype"
+              bindLabel="aircraftType"
+              bindValue="aircraftType"
+              [placeholder]="placeholderText"
+              (change)="onAcTypeGroupChange($event)"
+              [loading]="acTypesLoading"
+              [virtualScroll]="true"
+              [groupBy]="
+                selectedModule === hilEnum.MODULE ? 'selectedAllACTypes' : null
+              "
+            >
+              <ng-template
+                *ngIf="selectedModule === hilEnum.MODULE"
+                ng-optgroup-tmp
+                let-item="item"
+                let-item$="item$"
+                let-index="index"
+              >
+                {{ isSelectAllActype ? "Unselect All" : "Select All" }}
+              </ng-template>
+            </ng-select>
+          </div>
+          <!-- End of A/C Type -->
+
+          <!-- A/C Reg -->
+          <div class="flex flex-col">
+            <label class="mb-2">{{ masterEnum.AC_REG }}</label>
+            <ng-select
+              [class]="customClass"
+              [items]="acRegs"
+              formControlName="acreg"
+              bindLabel="aircraftRegistration"
+              bindValue="aircraftRegistration"
+              [placeholder]="placeholderText"
+              [loading]="acRegsLoading"
+              [virtualScroll]="true"
+              (change)="onAcRegGroupChange($event)"
+              [groupBy]="
+                selectedModule === hilEnum.MODULE ? 'selectedAllACRegs' : null
+              "
+              [readonly]="!acRegs.length"
+            >
+              <ng-template
+                *ngIf="selectedModule === hilEnum.MODULE"
+                ng-optgroup-tmp
+                let-item="item"
+                let-item$="item$"
+                let-index="index"
+              >
+                {{ isSelectAllAcReg ? "Unselect All" : "Select All" }}
+              </ng-template>
+            </ng-select>
+          </div>
+          <!-- End of A/C Reg -->
+
+          <!-- Notice of Status -->
+          <div class="flex flex-col">
+            <label class="mb-2">{{ masterEnum.NOTICE_OF_STATUS }}</label>
+            <ng-select
+              [class]="customClass"
+              [items]="noticeStatuses"
+              formControlName="noticeStatus"
+              bindLabel="noticeStatusDescription"
+              bindValue="noticeStatusDescription"
+              [placeholder]="placeholderText"
+              (change)="
+                selectedModule === hilEnum.MODULE
+                  ? onNoticeOfStatusGroupChange($event)
+                  : onSelect()
+              "
+              [loading]="noticeStatusesLoading"
+              [virtualScroll]="true"
+              [groupBy]="
+                selectedModule === hilEnum.MODULE
+                  ? 'selectedAllNoticeStatus'
+                  : null
+              "
+            >
+              <ng-template ng-option-tmp let-item="item" let-index="index">
+                <div [title]="item.noticeStatusDescription">
+                  {{ item.noticeStatusDescription }}
+                </div>
+              </ng-template>
+              <ng-template
+                *ngIf="selectedModule === hilEnum.MODULE"
+                ng-optgroup-tmp
+                let-item="item"
+                let-item$="item$"
+                let-index="index"
+              >
+                {{ isSelectAllNoticeStatus ? "Unselect All" : "Select All" }}
+              </ng-template>
+            </ng-select>
+          </div>
+          <!-- End of Notice of Status -->
+
+          <!-- End of Common Filter -->
+          <ng-container *ngIf="selectedModule === hilEnum.MODULE">
+            <!-- Priority -->
+            <div class="flex flex-col">
+              <label class="mb-2">{{ masterEnum.PRIORITY }}</label>
+              <ng-select
+                class="custom-multiple"
+                [items]="priorities"
+                formControlName="priorityId"
+                bindLabel="priority"
+                bindValue="idPriority"
+                [placeholder]="placeholderText"
+                (change)="onPriorityGroupChange($event)"
+                [loading]="prioritiesLoading"
+                [virtualScroll]="true"
+                [multiple]="true"
+                [selectableGroup]="true"
+                [selectableGroupAsModel]="false"
+                [closeOnSelect]="false"
+                groupBy="selectedAllPriority"
+              >
+                <ng-template
+                  ng-optgroup-tmp
+                  let-item="item"
+                  let-item$="item$"
+                  let-index="index"
+                >
+                  {{ isSelectAllPriority ? "Unselect All" : "Select All" }}
+                </ng-template>
+              </ng-select>
+            </div>
+            <!-- End of Priority -->
+
+            <!-- Category -->
+            <div
+              class="flex flex-col"
+              *ngIf="selectedModule === hilEnum.MODULE"
+            >
+              <label class="mb-2">{{ masterEnum.CATEGORY }}</label>
+              <ng-select
+                class="custom-multiple"
+                [items]="categories"
+                formControlName="categoryId"
+                bindLabel="category"
+                bindValue="categoryNo"
+                [placeholder]="placeholderText"
+                (change)="onCategoryGroupChange($event)"
+                [loading]="categoriesLoading"
+                [virtualScroll]="true"
+                [multiple]="true"
+                [selectableGroup]="true"
+                [selectableGroupAsModel]="false"
+                [closeOnSelect]="false"
+                groupBy="selectedAllCategory"
+              >
+                <ng-template
+                  ng-optgroup-tmp
+                  let-item="item"
+                  let-item$="item$"
+                  let-index="index"
+                >
+                  {{ isSelectAllCategory ? "Unselect All" : "Select All" }}
+                </ng-template>
+              </ng-select>
+            </div>
+            <!-- End of Category -->
+          </ng-container>
+
+          <ng-container *ngIf="selectedModule === asdcsEnum.MODULE">
+            <!-- Repetitive -->
+            <div class="flex flex-col">
+              <label class="mb-2">{{ masterEnum.REPETITIVE }}</label>
+              <ng-select
+                class="custom"
+                [items]="repetitive"
+                formControlName="repetitive"
+                bindLabel="label"
+                bindValue="value"
+                (change)="onRepetitiveGroupChange($event)"
+                [virtualScroll]="true"
+                [placeholder]="placeholderText"
+              >
+              </ng-select>
+            </div>
+            <!-- End of Repetitive -->
+
+            <!-- Reason -->
+            <!-- <div
+              class="flex flex-col"
+              *ngIf="selectedModule === asdcsEnum.MODULE"
+            >
+              <label class="mb-2">{{ masterEnum.REASON }}</label>
+              <ng-select
+                class="custom"
+                [items]="appState.reasons"
+                formControlName="reason"
+                bindLabel="reasonDescription"
+                bindValue="reasonDescription"
+                [placeholder]="placeholderText"
+                (change)="onSelect()"
+                [loading]="reasonsLoading"
+                [virtualScroll]="true"
+              >
+                <ng-template ng-option-tmp let-item="item" let-index="index">
+                  <div [title]="item.reasonDescription">
+                    {{ item.reasonDescription }}
+                  </div>
+                </ng-template>
+              </ng-select>
+            </div> -->
+            <!-- End of Reason -->
+          </ng-container>
+
+          <!-- Repetitive -->
+          <!-- <div class="flex flex-col">
+            <label class="mb-2">{{ masterEnum.REPETITIVE }}</label>
+            <ng-select
+              class="custom-multiple"
+              [items]="repetitive"
+              formControlName="repetitive"
+              bindLabel="label"
+              bindValue="value"
+              [placeholder]="placeholderText"
+              (change)="onRepetitiveGroupChange($event)"
+              [virtualScroll]="true"
+              [multiple]="selectedModule === hilEnum.MODULE ? true : false"
+              [selectableGroup]="
+                selectedModule === hilEnum.MODULE ? true : false
+              "
+              [selectableGroupAsModel]="
+                selectedModule !== hilEnum.MODULE ? true : false
+              "
+              [closeOnSelect]="selectedModule !== hilEnum.MODULE ? true : false"
+              [groupBy]="
+                selectedModule === hilEnum.MODULE ? 'selectedAllRepetitive' : ''
+              "
+            >
+              <ng-template
+                ng-optgroup-tmp
+                let-item="item"
+                let-item$="item$"
+                let-index="index"
+              >
+                {{ isSelectAllRepetitive ? "Unselect All" : "Select All" }}
+              </ng-template>
+            </ng-select>
+          </div> -->
+          <!-- End of Repetitive -->
+        </div>
+        <!-- End of Default Search -->
+
+        <!-- Advance Search -->
+        <ng-container
+          *ngIf="advanceSearchOpen && selectedModule === hilEnum.MODULE"
+        >
+          <p class="text-lg ml-4 mt-4">Advance Filter</p>
+          <div
+            [@slide]
+            class="grid max-md:grid-cols-1"
+            [ngClass]="
+              selectedModule === hilEnum.MODULE
+                ? 'xl:grid-cols-3 md:grid-cols-3'
+                : 'xl:grid-cols-6 md:grid-cols-3'
+            "
+          >
+            <div
+              class="grid max-md:grid-cols-2 gap-2 max-md:border-r-0 border-r-2 px-4 border-neutral-300"
+              [ngClass]="
+                selectedModule === hilEnum.MODULE
+                  ? 'xl:grid-cols-2 md:grid-cols-2'
+                  : 'xl:grid-cols-6 md:grid-cols-3'
+              "
+            >
+              <!-- ATA -->
+              <div class="flex flex-col">
+                <label class="mb-2">ATA</label>
+                <input
+                  type="text"
+                  formControlName="ataNumber"
+                  id="ataNumber"
+                  (input)="onAtaNumberChange($event)"
+                  class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2"
+                  placeholder="Please fill this"
+                />
+              </div>
+              <!-- End of ATA -->
+
+              <!-- Sub ATA -->
+              <div class="flex flex-col">
+                <label class="mb-2">Sub ATA</label>
+                <input
+                  type="text"
+                  id="subAtaNumber"
+                  formControlName="subAtaNumber"
+                  (input)="onSubAtaNumberChange($event)"
+                  class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2"
+                  placeholder="Please fill this"
+                />
+              </div>
+              <!-- End of Sub ATA -->
+
+              <!-- Date Occur From : keydown dan change dihilangkan dari code sebelumnya pada advanced search modal -->
+              <div class="flex flex-col">
+                <label class="mb-2">Date Occur From</label>
+                <input
+                  type="date"
+                  id="dateOccurFrom"
+                  formControlName="dateOccurFrom"
+                  (change)="onSelect()"
+                  class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2"
+                  placeholder="Please fill this"
+                />
+              </div>
+              <!-- End of Date Occur From -->
+
+              <!-- Date Occur From : keydown dan change dihilangkan dari code sebelumnya pada advanced search modal -->
+              <div class="flex flex-col">
+                <label class="mb-2">Date Occur To</label>
+                <input
+                  type="date"
+                  id="dateOccurTo"
+                  formControlName="dateOccurTo"
+                  (change)="onSelect()"
+                  class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2"
+                  placeholder="Please fill this"
+                />
+              </div>
+              <!-- End of Date Occur From -->
+            </div>
+
+            <div
+              class="grid max-md:grid-cols-2 gap-2 max-md:border-r-0 border-r-2 border-neutral-300 px-4 max-md:my-2"
+              [ngClass]="
+                selectedModule === hilEnum.MODULE
+                  ? 'xl:grid-cols-2 md:grid-cols-2'
+                  : 'xl:grid-cols-6 md:grid-cols-3'
+              "
+            >
+              <!-- Option -->
+              <div class="flex flex-col">
+                <label class="mb-2">{{ masterEnum.OPTION }}</label>
+                <ng-select
+                  class="custom-multiple"
+                  [items]="options"
+                  formControlName="optionId"
+                  bindLabel="longName"
+                  bindValue="optionId"
+                  [placeholder]="placeholderText"
+                  (change)="onOptionGroupChange($event)"
+                  [loading]="optionsLoading"
+                  [virtualScroll]="true"
+                  [multiple]="true"
+                  [selectableGroup]="true"
+                  [selectableGroupAsModel]="false"
+                  [closeOnSelect]="false"
+                  groupBy="selectedAllOptions"
+                >
+                  <ng-template
+                    ng-optgroup-tmp
+                    let-item="item"
+                    let-item$="item$"
+                    let-index="index"
+                  >
+                    {{ isSelectAllOption ? "Unselect All" : "Select All" }}
+                  </ng-template>
+                </ng-select>
+              </div>
+              <!-- End of Option -->
+
+              <!-- Reason -->
+              <div class="flex flex-col">
+                <label class="mb-2">{{ masterEnum.REASON }}</label>
+                <ng-select
+                  class="custom-multiple"
+                  [items]="reasons"
+                  formControlName="reason"
+                  bindLabel="reasonDescription"
+                  bindValue="reasonDescription"
+                  [placeholder]="placeholderText"
+                  (change)="onReasonGroupChange($event)"
+                  [loading]="reasonsLoading"
+                  [virtualScroll]="true"
+                  [multiple]="true"
+                  [selectableGroup]="true"
+                  [selectableGroupAsModel]="false"
+                  [closeOnSelect]="false"
+                  groupBy="selectedAllReasons"
+                >
+                  <ng-template
+                    ng-optgroup-tmp
+                    let-item="item"
+                    let-item$="item$"
+                    let-index="index"
+                  >
+                    {{ isSelectAllReason ? "Unselect All" : "Select All" }}
+                  </ng-template>
+                  <ng-template ng-option-tmp let-item="item" let-index="index">
+                    <div [title]="item.reasonDescription">
+                      {{ item.reasonDescription }}
+                    </div>
+                  </ng-template>
+                </ng-select>
+              </div>
+              <!-- End of Reason -->
+
+              <!-- Item ID -->
+              <div class="flex flex-col">
+                <label class="mb-2">Item ID</label>
+                <input
+                  type="text"
+                  formControlName="itemId"
+                  id="itemId"
+                  (input)="onItemIdChange($event)"
+                  class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2"
+                  placeholder="Please fill this"
+                />
+              </div>
+              <!-- End of Item ID -->
+
+              <!-- Subject-->
+              <div class="flex flex-col">
+                <label class="mb-2">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  formControlName="subject"
+                  (input)="onSubjectChange($event)"
+                  class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2"
+                  placeholder="Please fill this"
+                  required
+                />
+              </div>
+              <!-- End of Subject-->
+            </div>
+
+            <div
+              class="grid max-md:grid-cols-2 gap-2 px-4"
+              [ngClass]="
+                selectedModule === hilEnum.MODULE
+                  ? 'xl:grid-cols-2 md:grid-cols-2'
+                  : 'xl:grid-cols-6 md:grid-cols-3'
+              "
+            >
+              <!-- Due Date From: keydown dan change dihilangkan -->
+              <div class="flex flex-col">
+                <label class="mb-2">Due Date From</label>
+                <input
+                  type="date"
+                  id="dueDateFrom"
+                  formControlName="dueDateFrom"
+                  (change)="onSelect()"
+                  class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2"
+                  placeholder="Please fill this"
+                />
+              </div>
+              <!-- End of Due Date From -->
+
+              <!-- Due Date To: keydown dan change dihilangkan -->
+              <div class="flex flex-col">
+                <label class="mb-2">Due Date To</label>
+                <input
+                  type="date"
+                  id="dueDateTo"
+                  formControlName="dueDateTo"
+                  (change)="onSelect()"
+                  class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2"
+                  placeholder="Please fill this"
+                />
+              </div>
+              <!-- End of Due Date To -->
+
+              <!-- Due Date Closed From: keydown dan change dihilangkan -->
+              <div class="flex flex-col">
+                <label class="mb-2">Date Closed From</label>
+                <input
+                  type="date"
+                  id="dateCloseFrom"
+                  formControlName="dateCloseFrom"
+                  (change)="onSelect()"
+                  class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2"
+                  placeholder="Please fill this"
+                />
+              </div>
+              <!-- End of Due Date Closed From -->
+
+              <!-- Due Date Closed To: keydown dan change dihilangkan -->
+              <div class="flex flex-col">
+                <label class="mb-2">Date Closed To</label>
+                <input
+                  type="date"
+                  id="dateCloseTo"
+                  formControlName="dateCloseTo"
+                  (change)="onSelect()"
+                  class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2"
+                  placeholder="Please fill this"
+                />
+              </div>
+              <!-- End of Due Date Closed To -->
+            </div>
+          </div>
+        </ng-container>
+        <!-- End of Advance Search -->
+      </div>
+
+      <!-- Button -->
+      <div
+        class="space-y-2 text text-xs md:text-base lg:text-base xl:text-base p-4"
+      >
+        <button
+          [disabled]="isFilterButtonDisabled"
+          class="flex items-center px-3 py-2 mx-auto text-center transition-all duration-200 ease-in-out border-2 rounded-xl border-tms-error-700 text-tms-error-700 hover:bg-tms-error-300 hover:scale-105 disabled:bg-tms-neutral-100 disabled:border-tms-neutral-400 disabled:text-tms-neutral-400"
+          type="submit"
+        >
+          <fa-icon class="mr-2" [icon]="faEye"></fa-icon>
+          {{ masterEnum.RESET_FILTER }}
+        </button>
+        <button
+          *ngIf="selectedModule === hilEnum.MODULE"
+          (click)="onAdvancedSearch()"
+          class="flex items-center px-3 py-2 mx-auto text-center transition-all duration-200 ease-in-out border-2 rounded-xl border-tms-blue-500 hover:scale-105 disabled:bg-tms-blue-100 hover:bg-tms-blue-500 hover:text-white"
+          type="button"
+          [ngClass]="
+            advanceSearchOpen
+              ? 'bg-tms-blue-500 text-white'
+              : 'bg-transparent text-tms-blue-500'
+          "
+        >
+          {{ masterEnum.ADVANCE_FILTER }}
+        </button>
+      </div>
+      <!-- End of Button -->
+    </div>
+  </form>
+</ng-container>

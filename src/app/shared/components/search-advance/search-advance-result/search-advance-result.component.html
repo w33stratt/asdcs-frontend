@@ -1,0 +1,259 @@
+<ng-container *ngIf="results.length > 0">
+  <span class="max-sm:text-xs text-sm font-semibold mb-2">Search Result:</span>
+  <div class="flex flex-wrap justify-start max-sm:text-xs">
+    <ng-container *ngFor="let result of results; let i = index">
+      <ng-container *ngIf="i < 4">
+        <div
+          class="relative px-3 py-1 mx-1 my-1 rounded-xl bg-slate-200 mb-2"
+          *ngIf="!arrayChecker(result.value)"
+        >
+          <label class="select-none hover:cursor-pointer">
+            <b>{{ result.name | searchAttributeName }}:</b>
+            {{ result.value }}
+          </label>
+          <!--Unselect Button-->
+          <button
+            type="button"
+            *ngIf="selectedModule !== hilEnum.MODULE"
+            (click)="onClearSelected(result.name, false)"
+            class="box-content absolute text-white bg-red-500 border-none rounded-full -right-1 -top-1 hover:no-underline hover:bg-danger focus:opacity-100 focus:shadow-none focus:outline-none"
+            aria-label="Close"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="w-4 h-4"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </div>
+        <div
+          class="flex flex-wrap items-center justify-start mx-1 rounded-xl bg-slate-200 mb-2"
+          *ngIf="arrayChecker(result.value)"
+        >
+          <div class="px-2 py-1">
+            <label>
+              <b>{{ result.name | searchAttributeName }}:</b>
+            </label>
+          </div>
+          <ng-container *ngFor="let res of result.value; let j = index">
+            <div
+              class="relative px-3 py-1 mx-1 my-1 rounded-xl bg-slate-300"
+              *ngIf="j < 2"
+            >
+              <label class="select-none hover:cursor-pointer">
+                {{
+                  result.name === "status"
+                    ? getStatusLabel(res)
+                    : result.name === "priorityId"
+                    ? getPriorityLabel(res)
+                    : result.name === "categoryId"
+                    ? getCategoryLabel(res)
+                    : result.name === "optionId"
+                    ? getOptionLabel(res)
+                    : res
+                }}
+              </label>
+              <!--Unselect Button-->
+              <button
+                *ngIf="selectedModule !== hilEnum.MODULE"
+                type="button"
+                [title]="
+                  result.name === 'actype' && selectedAcRegs$.length > 0
+                    ? 'Deleting this will remove its associated aircraft registrations'
+                    : ''
+                "
+                (click)="onClearArraySelected(result.name, res, false)"
+                class="box-content absolute text-white bg-red-500 border-none rounded-full -right-1 -top-1 hover:no-underline hover:bg-danger focus:opacity-100 focus:shadow-none focus:outline-none"
+                aria-label="Close"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="w-4 h-4"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M6 18L18 6M6 6l12 12"
+                  />
+                </svg>
+              </button>
+            </div>
+          </ng-container>
+
+          <ng-container *ngIf="result.value?.length > 2">
+            <div
+              class="relative px-3 py-1 mx-1 my-1 rounded-xl bg-slate-300"
+              (click)="onSeeMoreClick()"
+            >
+              <label class="select-none hover:cursor-pointer">See More</label>
+            </div>
+          </ng-container>
+        </div>
+      </ng-container>
+    </ng-container>
+    <ng-container *ngIf="results.length > 4">
+      <div
+        class="relative px-3 py-1 mx-1 my-1 rounded-xl"
+        (click)="onSeeMoreClick()"
+      >
+        <label class="select-none hover:cursor-pointer text-tms-blue-400"
+          >See More</label
+        >
+      </div>
+    </ng-container>
+    <button
+      *ngIf="selectedModule !== hilEnum.MODULE"
+      class="flex items-center px-3 max-sm:py-1 max-sm:px-1.5 py-2 mx-1 max-sm:text-xs text-sm text-center transition-all duration-200 ease-in-out border-2 max-sm:rounded-lg rounded-xl border-tms-error-700 text-tms-error-700 hover:bg-tms-error-300 hover:scale-105"
+      type="button"
+      (click)="onClearAll(false)"
+    >
+      Clear Result
+    </button>
+  </div>
+</ng-container>
+
+<!-- Modal  -->
+<app-modal
+  size="2xl"
+  title="Search Result"
+  idSelector="searchResultModal_hil"
+  [modalOpen]="isSeeMoreClicked"
+  (modalOpenChange)="isModalResultsChanged ? onBackClick() : onSeeMoreClick()"
+  *ngIf="isSeeMoreClicked"
+>
+  <div class="grid grid-cols-2 gap-2 mb-4 max-sm:text-xs">
+    <ng-container *ngFor="let result of modalResults; let i = index">
+      <div class="">
+        <label for="date" class="block mb-2 text-sm text-gray-800">{{
+          result.name | searchAttributeName
+        }}</label>
+        <div
+          class="flex items-center justify-between px-3 py-1 mx-1 my-1 rounded-xl bg-slate-200"
+          *ngIf="!arrayChecker(result.value)"
+        >
+          <label class="select-none hover:cursor-pointer">{{
+            result.value
+          }}</label>
+          <!--Unselect Button-->
+          <button
+            *ngIf="selectedModule !== hilEnum.MODULE"
+            type="button"
+            (click)="onClearSelected(result.name, true)"
+            class="box-content w-4 h-4 text-white bg-red-500 border-none rounded-full hover:no-underline hover:bg-danger focus:opacity-100 focus:shadow-none focus:outline-none"
+            aria-label="Close"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="w-4 h-4"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div
+          class="flex flex-wrap justify-start rounded-xl bg-slate-200"
+          *ngIf="arrayChecker(result.value)"
+        >
+          <ng-container *ngFor="let res of result.value">
+            <div class="relative px-3 py-1 mx-1 my-1 rounded-xl bg-slate-300">
+              <label class="select-none hover:cursor-pointer">
+                {{
+                  result.name === "status"
+                    ? getStatusLabel(res)
+                    : result.name === "priorityId"
+                    ? getPriorityLabel(res)
+                    : result.name === "categoryId"
+                    ? getCategoryLabel(res)
+                    : result.name === "optionId"
+                    ? getOptionLabel(res)
+                    : res
+                }}</label
+              >
+              <!--Unselect Button-->
+              <button
+                type="button"
+                *ngIf="selectedModule !== hilEnum.MODULE"
+                [title]="
+                  result.name === 'actype' && selectedAcRegs$.length > 0
+                    ? 'Deleting this will remove its associated aircraft registrations'
+                    : ''
+                "
+                (click)="onClearArraySelected(result.name, res, true)"
+                class="box-content absolute text-white bg-red-500 border-none rounded-full -right-1 -top-1 hover:no-underline hover:bg-danger focus:opacity-100 focus:shadow-none focus:outline-none"
+                aria-label="Close"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="w-4 h-4"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M6 18L18 6M6 6l12 12"
+                  />
+                </svg>
+              </button>
+            </div>
+          </ng-container>
+        </div>
+      </div>
+    </ng-container>
+
+    <ng-container *ngIf="modalResults.length === 0">
+      <div class="h-20 col-span-2 text-center">
+        <h3>No Result</h3>
+      </div>
+    </ng-container>
+  </div>
+
+  <div
+    class="grid gap-3 mb-3"
+    [ngClass]="
+      selectedModule !== hilEnum.MODULE ? 'grid-cols-2' : 'grid-cols-1'
+    "
+  >
+    <button
+      type="button"
+      (click)="isModalResultsChanged ? onBackClick() : onSeeMoreClick()"
+      class="text-white bg-tms-blue-550 hover:bg-tms-blue-600 focus:ring-4 focus:outline-none focus:ring-tms-blue-300 font-medium rounded-xl text-sm w-full sm:w-auto px-5 py-2.5 text-center"
+    >
+      Back
+    </button>
+    <button
+      *ngIf="selectedModule !== hilEnum.MODULE"
+      type="button"
+      (click)="
+        isModalResultsChanged ? applyChangeResultModal() : onClearAll(true)
+      "
+      class="text-tms-error-750 border border-tms-error-750 hover:bg-tms-error-50 focus:ring-4 focus:outline-none focus:ring-tms-error-750 font-medium rounded-xl text-sm w-full sm:w-auto px-5 py-2.5 text-center"
+    >
+      {{ isModalResultsChanged ? "Apply Change" : "Reset" }}
+    </button>
+  </div>
+</app-modal>

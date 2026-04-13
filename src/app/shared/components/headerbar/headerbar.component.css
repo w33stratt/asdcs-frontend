@@ -1,0 +1,72 @@
+.notificationList {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+    gap: 24px;
+    background: #FFFFFF;
+    position: absolute;
+    width: 506px;
+    height: 486px;
+    left: 580px;
+    top: -8px;
+  }
+  
+  .notificationList ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .notificationList li {
+    padding: 8px;
+    font-size: 14px;
+  }
+  
+  .notificationList li:hover {
+    background-color: #bad5f9;
+    border-radius: 8px;
+    border: 2px solid #bad5f9;
+  }
+  
+  .notificationList li:last-child {
+    border-bottom: none;
+  }
+  
+  .notificationContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+    .active-link {
+      color: #10BD00;
+      /* Warna teks untuk tautan aktif */
+      font-weight: bold;
+      /* Ketebalan huruf untuk tautan aktif */
+      /* Garis bawah berwarna hijau untuk tautan aktif */
+      border-bottom: 4px solid #10BD00;
+    }
+
+  /* box-sizing: border-box; */
+
+/* Auto layout */
+
+
+
+/* Text Color / White */
+
+/* Neutral Color / 30 */
+
+/* border: 1px solid #EDEDED; */
+/* Shadow-xl */
+
+/* box-shadow: 0px 12px 24px rgba(0, 0, 0, 0.1);
+border-radius: 12px; */
+
+/* Inside auto layout */
+
+/* flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1; */

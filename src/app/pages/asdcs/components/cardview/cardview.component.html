@@ -1,0 +1,418 @@
+<ng-container *ngIf="AsdcsState$ | async as asdcsState">
+  <div
+    [class]="
+      asdcsState.detailAsdcs
+        ? 'grid xl:sticky xl:top-0 xl:overflow-y-auto xl:h-screen xl:no-scrollbar'
+        : 'grid max-sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3'
+    "
+    class="gap-4 p-4"
+  >
+    <!-- <ng-container *ngIf="asdcsState.selectedListAsdcs">
+      <div
+        [@fadeInOut]
+        class="w-full transition-all duration-150 ease-in-out bg-white border cursor-pointer rounded-3xl border-tms-blue-300 hover:scale-105 hover:shadow-xl"
+      >
+        <div
+          class="flex items-center justify-between w-full gap-2 px-4 py-2 bg-tms-error-750 rounded-3xl lg:flex-row"
+          [ngClass]="{
+            'bg-tms-error-750':
+              asdcsState.selectedListAsdcs.noticeStatus ===
+              'Due in 1 day - overdue',
+            'bg-tms-warning-650':
+              asdcsState.selectedListAsdcs.noticeStatus === 'Due in 2 - 7 days',
+            'bg-tms-blue-550':
+              asdcsState.selectedListAsdcs.noticeStatus ===
+              'Due in more than 7 days',
+            'bg-tms-neutral-650':
+              asdcsState.selectedListAsdcs.noticeStatus !==
+                'Due in 1 day - overdue' &&
+              asdcsState.selectedListAsdcs.noticeStatus !==
+                'Due in 2 - 7 days' &&
+              asdcsState.selectedListAsdcs.noticeStatus !==
+                'Due in more than 7 days',
+            'bg-slate-300':
+              asdcsState.selectedListAsdcs.noticeStatus === '' ||
+              !asdcsState.selectedListAsdcs.noticeStatus
+          }"
+        >
+          <div class="flex flex-row items-center gap-2">
+            <span
+              *ngIf="
+                asdcsState.selectedListAsdcs.lrFh &&
+                asdcsState.selectedListAsdcs.lrFh !== ''
+              "
+              class="flex flex-col items-center text-center text-white"
+            >
+              <span class="inline-flex items-center text-sm uppercase tooltip">
+                FH
+                <span class="tooltiptext">Life Remaining Flight Hours</span>
+                <fa-icon
+                  class="ml-1"
+                  [icon]="faQuestion"
+                  [size]="'sm'"
+                ></fa-icon
+              ></span>
+              <span class="text-base">{{
+                asdcsState.selectedListAsdcs.lrFh
+              }}</span>
+            </span>
+            <span
+              *ngIf="
+                asdcsState.selectedListAsdcs.lrFc &&
+                asdcsState.selectedListAsdcs.lrFc !== ''
+              "
+              class="flex flex-col items-center text-center text-white"
+            >
+              <span class="inline-flex items-center text-sm uppercase tooltip">
+                FC
+                <span class="tooltiptext">Life Remaining Flight Cycle</span>
+                <fa-icon
+                  class="ml-1"
+                  [icon]="faQuestion"
+                  [size]="'sm'"
+                ></fa-icon
+              ></span>
+              <span class="text-base">{{
+                asdcsState.selectedListAsdcs.lrFc
+              }}</span>
+            </span>
+            <span
+              *ngIf="
+                asdcsState.selectedListAsdcs.lrCal &&
+                asdcsState.selectedListAsdcs.lrCal !== ''
+              "
+              class="flex flex-col items-center text-center text-white"
+            >
+              <span class="inline-flex items-center text-sm uppercase tooltip">
+                CAL
+                <span class="tooltiptext bg-gray-900"
+                  >Life Remaining Calendar</span
+                >
+                <fa-icon
+                  class="ml-1"
+                  [icon]="faQuestion"
+                  [size]="'sm'"
+                ></fa-icon
+              ></span>
+              <span class="text-base">{{
+                asdcsState.selectedListAsdcs.lrCal
+              }}</span>
+            </span>
+          </div>
+          <ng-container
+            *ngIf="
+              asdcsState.selectedListAsdcs.asdcsItemId &&
+              asdcsState.selectedListAsdcs.asdcsItemId !== ''
+            "
+          >
+            <div class="max-lg:p-2">
+              <span class="px-2 py-2 text-white bg-black rounded-xl tooltip">
+                {{ asdcsState.selectedListAsdcs.asdcsItemId }}
+                <span class="tooltiptext-center">Item ID</span>
+              </span>
+            </div>
+          </ng-container>
+        </div>
+        <div
+          class="grid items-center gap-1 px-4 py-2 xl:grid-cols-4 max-md:grid-cols-2"
+        >
+          <div class="flex flex-col text-left">
+            <span class="text-xs text-tms-neutral-500">A/C Type</span>
+            <span class="text-sm text-black uppercase">{{
+              asdcsState.selectedListAsdcs.aircraftType ?? "-"
+            }}</span>
+          </div>
+          <div class="flex flex-col text-left">
+            <span class="text-xs text-tms-neutral-500">A/C Reg</span>
+            <span class="text-sm text-black uppercase">{{
+              asdcsState.selectedListAsdcs.aircraftRegistration ?? "-"
+            }}</span>
+          </div>
+          <div class="flex flex-col text-left">
+            <span class="text-xs text-tms-neutral-500"> Date Occur</span>
+            <span class="text-sm text-black uppercase">{{
+              asdcsState.selectedListAsdcs.dateOccur
+                ? (asdcsState.selectedListAsdcs.dateOccur | dateFormattedCard)
+                : "-"
+            }}</span>
+          </div>
+          <div class="flex flex-col text-left">
+            <span class="text-xs text-tms-neutral-500">Due Date</span>
+            <span class="text-sm text-black uppercase">{{
+              asdcsState.selectedListAsdcs.dueDate
+                ? (asdcsState.selectedListAsdcs.dueDate | dateFormattedCard)
+                : "-"
+            }}</span>
+          </div>
+        </div>
+
+        <div class="px-4">
+          <div class="flex flex-col items-start">
+            <span class="text-xs text-tms-neutral-500">Notice of Status</span>
+            <ng-container
+              *ngIf="
+                asdcsState.selectedListAsdcs.noticeStatus &&
+                asdcsState.selectedListAsdcs.noticeStatus !== ''
+              "
+            >
+              <span
+                [ngClass]="{
+                  'bg-tms-error-750':
+                    asdcsState.selectedListAsdcs.noticeStatus ===
+                    'Due in 1 day - overdue',
+                  'bg-tms-warning-650':
+                    asdcsState.selectedListAsdcs.noticeStatus ===
+                    'Due in 2 - 7 days',
+                  'bg-tms-blue-550':
+                    asdcsState.selectedListAsdcs.noticeStatus ===
+                    'Due in more than 7 days',
+                  'bg-tms-neutral-650':
+                    asdcsState.selectedListAsdcs.noticeStatus !==
+                      'Due in 1 day - overdue' &&
+                    asdcsState.selectedListAsdcs.noticeStatus !==
+                      'Due in 2 - 7 days' &&
+                    asdcsState.selectedListAsdcs.noticeStatus !==
+                      'Due in more than 7 days',
+                  'bg-slate-300':
+                    asdcsState.selectedListAsdcs.noticeStatus === '' ||
+                    !asdcsState.selectedListAsdcs.noticeStatus
+                }"
+                class="px-3 py-1.5 text-xs font-extralight rounded-lg text-white"
+                >{{ asdcsState.selectedListAsdcs.noticeStatus }}
+              </span>
+            </ng-container>
+            <ng-container *ngIf="!asdcsState.selectedListAsdcs.noticeStatus">
+              <span class="text-sm text-black uppercase">-</span>
+            </ng-container>
+          </div>
+        </div>
+
+        <div class="px-4 py-2">
+          <div class="flex flex-col text-left">
+            <span class="text-xs text-tms-neutral-500">Description</span>
+            <span class="text-sm text-black uppercase">{{
+              asdcsState.selectedListAsdcs.description ?? "-"
+            }}</span>
+          </div>
+        </div>
+      </div>
+    </ng-container> -->
+
+    <ng-container *ngFor="let cardData of asdcsState.listAsdcs">
+      <div
+        [@fadeInOut]
+        (click)="onShowDetailAsdcs(cardData)"
+        class="w-full border cursor-pointer rounded-3xl border-tms-blue-300 md:hover:scale-105 md:hover:shadow-xl"
+        [class]="
+          asdcsState.detailAsdcs &&
+          cardData.uniqueIndex !== selectedItem?.uniqueIndex
+            ? 'bg-gray-200'
+            : 'bg-white'
+        "
+      >
+        <div
+          class="flex items-center justify-between w-full gap-2 px-4 py-2 rounded-3xl lg:flex-row"
+          [ngClass]="{
+            'bg-tms-error-750':
+              cardData.noticeStatus === 'Due in 1 day - overdue',
+            'bg-tms-warning-650': cardData.noticeStatus === 'Due in 2 - 7 days',
+            'bg-tms-blue-550':
+              cardData.noticeStatus === 'Due in more than 7 days',
+            'bg-tms-neutral-650':
+              cardData.noticeStatus !== 'Due in 1 day - overdue' &&
+              cardData.noticeStatus !== 'Due in 2 - 7 days' &&
+              cardData.noticeStatus !== 'Due in more than 7 days',
+            'bg-slate-300':
+              cardData.noticeStatus === '' || !cardData.noticeStatus
+          }"
+        >
+          <div class="flex flex-row items-center gap-4">
+            <span class="flex flex-col items-center text-center text-white">
+              <span
+                class="inline-flex items-center max-sm:text-xs text-sm uppercase tooltip"
+              >
+                FH
+                <span class="tooltiptext">Life Remaining Flight Hours</span>
+                <fa-icon
+                  class="ml-1"
+                  [icon]="faQuestion"
+                  [size]="'sm'"
+                ></fa-icon
+              ></span>
+              <span class="text-base max-sm:text-xs">{{
+                cardData.lrFh && cardData.lrFh !== "" && cardData.lrFh !== null
+                  ? cardData.lrFh
+                  : "-"
+              }}</span>
+            </span>
+            <span class="flex flex-col items-center text-center text-white">
+              <span
+                class="inline-flex items-center max-sm:text-xs text-sm uppercase tooltip"
+              >
+                FC
+                <span class="tooltiptext">Life Remaining Flight Cycle</span>
+                <fa-icon
+                  class="ml-1"
+                  [icon]="faQuestion"
+                  [size]="'sm'"
+                ></fa-icon
+              ></span>
+              <span class="text-base max-sm:text-xs">{{
+                cardData.lrFc && cardData.lrFc !== "" && cardData.lrFc !== null
+                  ? cardData.lrFc
+                  : "-"
+              }}</span>
+            </span>
+            <span class="flex flex-col items-center text-center text-white">
+              <span
+                class="inline-flex items-center max-sm:text-xs text-sm uppercase tooltip"
+              >
+                CAL
+                <span class="tooltiptext">Life Remaining Calendar</span>
+                <fa-icon
+                  class="ml-1"
+                  [icon]="faQuestion"
+                  [size]="'sm'"
+                ></fa-icon
+              ></span>
+              <span class="text-base max-sm:text-xs">{{
+                cardData.lrCal &&
+                cardData.lrCal !== "" &&
+                cardData.lrCal !== null
+                  ? cardData.lrCal
+                  : "-"
+              }}</span>
+            </span>
+          </div>
+          <ng-container
+            *ngIf="cardData.asdcsItemId && cardData.asdcsItemId !== ''"
+          >
+            <div class="max-lg:p-2">
+              <span class="px-2 py-2 text-white bg-black rounded-xl max-sm:text-sm tooltip"
+                >{{ cardData.asdcsItemId }}
+                <span class="tooltiptext-center">Item ID</span>
+              </span>
+            </div>
+          </ng-container>
+        </div>
+        <div
+          class="grid items-center gap-1 py-2 px-4 xl:grid-cols-5 max-md:grid-cols-3"
+        >
+          <div class="flex flex-col text-left">
+            <span class="text-xs text-tms-neutral-500">A/C Type</span>
+            <span class="text-sm text-black uppercase">{{
+              cardData.aircraftType ?? "-"
+            }}</span>
+          </div>
+          <div class="flex flex-col text-left">
+            <span class="text-xs text-tms-neutral-500">A/C Reg</span>
+            <span class="text-sm text-black uppercase">{{
+              cardData.aircraftRegistration ?? "-"
+            }}</span>
+          </div>
+          <div class="flex flex-col text-left">
+            <span class="text-xs text-tms-neutral-500"> Date Occur</span>
+            <span class="text-sm text-black uppercase">{{
+              cardData.dateOccur
+                ? (cardData.dateOccur | dateFormattedCard)
+                : "-"
+            }}</span>
+          </div>
+          <div class="flex flex-col text-left">
+            <span class="text-xs text-tms-neutral-500">Due Date</span>
+            <span class="text-sm text-black uppercase">{{
+              cardData.dueDate ? (cardData.dueDate | dateFormattedCard) : "-"
+            }}</span>
+          </div>
+          <div class="flex flex-col text-left">
+            <span class="text-xs text-tms-neutral-500">Repetitive</span>
+            <span class="text-sm uppercase">
+              <svg
+                *ngIf="cardData.repetitive"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 448 512"
+                class="w-4 h-4 fill-current text-tms-applegreen-500"
+              >
+                <path
+                  d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
+                />
+              </svg>
+              <fa-icon
+                *ngIf="!cardData.repetitive"
+                class="ml-1 text-tms-error-750"
+                [icon]="faClose"
+                [size]="'sm'"
+              ></fa-icon>
+            </span>
+          </div>
+        </div>
+
+        <div class="px-4">
+          <div class="flex flex-col items-start">
+            <span class="text-xs text-tms-neutral-500 mb-1"
+              >Notice of Status</span
+            >
+            <ng-container
+              *ngIf="cardData.noticeStatus && cardData.noticeStatus !== ''"
+            >
+              <span
+                [ngClass]="{
+                  'bg-tms-error-750':
+                    cardData.noticeStatus === 'Due in 1 day - overdue',
+                  'bg-tms-warning-650':
+                    cardData.noticeStatus === 'Due in 2 - 7 days',
+                  'bg-tms-blue-550':
+                    cardData.noticeStatus === 'Due in more than 7 days',
+                  'bg-tms-neutral-650':
+                    cardData.noticeStatus !== 'Due in 1 day - overdue' &&
+                    cardData.noticeStatus !== 'Due in 2 - 7 days' &&
+                    cardData.noticeStatus !== 'Due in more than 7 days',
+                  'bg-white':
+                    cardData.noticeStatus === '' ||
+                    !cardData.noticeStatus ||
+                    cardData.noticeStatus === '-'
+                }"
+                class="px-3 py-1.5 text-xs font-extralight rounded-lg"
+                [class]="
+                  cardData.noticeStatus === '' ||
+                  !cardData.noticeStatus ||
+                  cardData.noticeStatus === '-'
+                    ? 'text-black'
+                    : 'text-white'
+                "
+                >{{ cardData.noticeStatus }}
+              </span>
+            </ng-container>
+            <ng-container *ngIf="!cardData.noticeStatus">
+              <span class="text-sm text-black uppercase">-</span>
+            </ng-container>
+          </div>
+        </div>
+
+        <div class="px-4 py-2">
+          <div class="flex flex-col text-left">
+            <span class="text-xs text-tms-neutral-500">Description</span>
+            <span class="text-sm text-black uppercase">{{
+              cardData.description ?? "-"
+            }}</span>
+          </div>
+        </div>
+      </div>
+
+      <ng-container
+        *ngIf="
+          asdcsState.detailAsdcs &&
+          asdcsState.detailAsdcs.asdcsItemId === cardData.asdcsItemId
+        "
+      >
+        <app-detail-card
+          [@fadeInOut]
+          *ngIf="asdcsState.detailAsdcs"
+          [detailData]="asdcsState.detailAsdcs"
+          [listFollowOnData]="asdcsState.listAsdcsFollowOn"
+          class="max-sm:col-span-1 md:col-span-2 lg:col-span-2 xl:col-span-2 hidden max-md:block lg:hidden"
+        ></app-detail-card>
+      </ng-container>
+    </ng-container>
+  </div>
+</ng-container>

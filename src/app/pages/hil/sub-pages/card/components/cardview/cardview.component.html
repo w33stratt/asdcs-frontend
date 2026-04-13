@@ -1,0 +1,242 @@
+<ng-container *ngIf="hilState$ | async as hilState">
+  <div
+    [class]="
+      hilState.detailHil
+        ? 'grid xl:grid xl:overflow-y-auto xl:max-h-screen xl:no-scrollbar pb-2'
+        : 'grid max-sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3'
+    "
+    class="gap-4 px-3 mb-5 pt-2"
+  >
+    <ng-container *ngFor="let cardData of hilState.listHil">
+      <div
+        [@fadeInOut]
+        (click)="onShowDetailHil(cardData)"
+        class="w-full transition-all max-h-80 duration-150 ease-in-out border cursor-pointer rounded-3xl border-tms-blue-300 md:hover:scale-105 md:hover:shadow-lg"
+        [class]="
+          hilState.detailHil && cardData.hilItemId !== selectedItem?.hilItemId
+            ? 'bg-gray-200'
+            : 'bg-white'
+        "
+      >
+        <div
+          [ngClass]="{
+            'bg-tms-error-750':
+              cardData.priority === 'HIGH' &&
+              cardData.statusDescription.toUpperCase() === 'OPEN',
+            'bg-tms-warning-650':
+              cardData.priority === 'MEDIUM' &&
+              cardData.statusDescription.toUpperCase() === 'OPEN',
+            'bg-tms-blue-550':
+              cardData.priority === 'LOW' &&
+              cardData.statusDescription.toUpperCase() === 'OPEN',
+            'bg-tms-neutral-650':
+              cardData.priority === 'NON' &&
+              cardData.statusDescription.toUpperCase() === 'OPEN',
+            'bg-slate-300': cardData.priority === '' || !cardData.priority,
+            'bg-tms-green-600':
+              cardData.statusDescription.toUpperCase() === 'REJECT' ||
+              cardData.statusDescription.toUpperCase() === 'CLOSE'
+          }"
+          class="flex items-center justify-between w-full px-4 py-2 max-lg:gap-4 lg:flex-row rounded-3xl"
+        >
+          <div class="flex items-center gap-2">
+            <span
+              *ngIf="cardData.category && cardData.category !== ''"
+              class="w-10 h-10 pt-0.5 text-3xl font-bold text-center bg-white rounded-full"
+              [ngClass]="{
+                'text-tms-error-750':
+                  cardData.priority === 'HIGH' &&
+                  cardData.statusDescription.toUpperCase() === 'OPEN',
+                'text-tms-warning-650':
+                  cardData.priority === 'MEDIUM' &&
+                  cardData.statusDescription.toUpperCase() === 'OPEN',
+                'text-tms-blue-550':
+                  cardData.priority === 'LOW' &&
+                  cardData.statusDescription.toUpperCase() === 'OPEN',
+                'text-tms-neutral-650':
+                  cardData.priority === 'NON' &&
+                  cardData.statusDescription.toUpperCase() === 'OPEN',
+                'text-slate-300':
+                  cardData.priority === '' || !cardData.priority,
+                'text-tms-green-600':
+                  cardData.statusDescription.toUpperCase() === 'REJECT' ||
+                  cardData.statusDescription.toUpperCase() === 'CLOSE'
+              }"
+              >{{ cardData.category }}</span
+            >
+            <span class="flex flex-col text-white">
+              <span class="max-sm:text-lg text-xl">{{
+                cardData.priority
+              }}</span>
+              <span class="max-sm:text-xs text-sm"
+                >{{ cardData.noticeStatus }}
+              </span>
+            </span>
+          </div>
+          <ng-container *ngIf="cardData.hilItemId && cardData.hilItemId !== ''">
+            <div class="max-lg:p-2">
+              <span class="px-2 py-2 text-white bg-black rounded-xl">{{
+                cardData.hilItemId
+              }}</span>
+            </div>
+          </ng-container>
+        </div>
+        <div
+          class="grid items-center gap-1 px-4 py-2 xl:grid-cols-3 max-md:grid-cols-3"
+        >
+          <!-- 2 -->
+          <div class="flex flex-col">
+            <span class="text-xs text-tms-neutral-500">A/C Type</span>
+            <span class="text-sm text-black uppercase">{{
+              cardData.aircraftType ?? "-"
+            }}</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-xs text-tms-neutral-500">A/C Reg</span>
+            <span class="text-sm text-black uppercase">{{
+              cardData.aircraftRegistration ?? "-"
+            }}</span>
+          </div>
+          <div class="md:col-span-2 xl:col-span-1">
+            <div class="grid items-center">
+              <span class="text-xs text-tms-neutral-500">Option</span>
+              <ng-container *ngIf="cardData.option && cardData.option !== ''">
+                <!-- <span
+                  [ngClass]="{
+                    'bg-tms-error-750': cardData.priority === 'HIGH',
+                    'bg-tms-warning-650': cardData.priority === 'MEDIUM',
+                    'bg-tms-blue-550': cardData.priority === 'LOW',
+                    'bg-tms-neutral-650': cardData.priority === 'NON',
+                    'bg-slate-300':
+                      cardData.priority === '' || !cardData.priority
+                  }"
+                  class="text-sm px-1 py-0.5 rounded-lg text-white"
+                > -->
+                <span
+                  [ngClass]="{
+                    'bg-tms-error-750': !cardData.option, 
+                    'bg-tms-applegreen-500': cardData.option === 'TROUBLESHOOT',
+                    'bg-blue-800': cardData.option === 'MSAO',
+                    'bg-tms-warning-600': cardData.option === 'UMR',
+                    'bg-teal-400': cardData.option === 'Material Available',
+                  }"
+                  class="text-sm px-1 py-0.5 rounded-lg text-white uppercase max-w-10"
+                  [class]=""
+                >
+                  <ng-container
+                    *ngIf="
+                      zoomlevel >= 0.85 &&
+                      zoomlevel < 1.25 &&
+                      innerWith >= 1280 &&
+                      innerWith < 1600
+                    "
+                  >
+                    <ng-container *ngIf="cardData.option.length > 5">
+                      <app-tooltip [tooltipText]="cardData.option">
+                        {{ cardData.option.substring(0, 3) }}
+                      </app-tooltip>
+                    </ng-container>
+
+                    <ng-container *ngIf="cardData.option.length <= 5">
+                      {{ cardData.option }}
+                    </ng-container>
+                  </ng-container>
+
+                  <ng-container
+                    *ngIf="
+                      zoomlevel < 0.85 ||
+                      zoomlevel >= 1.25 ||
+                      innerWith < 1280 ||
+                      innerWith >= 1600
+                    "
+                  >
+                    {{ cardData.option.substring(0, 3) }}
+                  </ng-container>
+                </span>
+              </ng-container>
+              <ng-container *ngIf="!cardData.option">
+                <div class="items-start">
+                  <span
+                    class="text-sm capitalize inline-block px-0.5 text-nowrap py-0.5 rounded-lg"
+                    >-</span
+                  >
+                </div>
+              </ng-container>
+            </div>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-xs text-tms-neutral-500"> Date Occur</span>
+            <span class="text-sm text-black uppercase">{{
+              cardData.dateOccur
+                ? (cardData.dateOccur | dateFormattedCard)
+                : "-"
+            }}</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-xs text-tms-neutral-500">Due Date</span>
+            <span class="text-sm text-black uppercase">{{
+              cardData.dueDate ? (cardData.dueDate | dateFormattedCard) : "-"
+            }}</span>
+          </div>
+
+          <!-- <div class="flex flex-col">
+            <span class="text-xs text-tms-neutral-500">Repetitive</span>
+            <span class="text-sm uppercase">
+              <svg
+                *ngIf="cardData.repetitive"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 448 512"
+                class="w-4 h-4 fill-current text-tms-applegreen-500"
+              >
+                <path
+                  d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
+                />
+              </svg>
+              <fa-icon
+                *ngIf="!cardData.repetitive"
+                class="ml-1 text-tms-error-750"
+                [icon]="faClose"
+                [size]="'sm'"
+              ></fa-icon>
+            </span>
+          </div> -->
+          <!-- End 2 -->
+        </div>
+
+        <div class="px-4 py-2">
+          <div class="flex flex-col xl:text-left">
+            <span class="text-xs text-tms-neutral-500">Description</span>
+            <span class="text-sm text-black uppercase max-sm:line-clamp-2">{{
+              cardData.description ?? "-"
+            }}</span>
+          </div>
+        </div>
+        <div class="px-4 py-2">
+          <div class="flex flex-col xl:text-left">
+            <span class="text-xs text-tms-neutral-500">Last Follow On</span>
+            <span
+              class="text-sm text-black uppercase line-clamp-2"
+              >{{ cardData.lastFollowOnDescription ?? "-" }}
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div
+        *ngIf="
+          hilState.detailHil &&
+          hilState.detailHil.hilItemId === cardData.hilItemId
+        "
+      >
+        <app-detail-card-hil
+          [@fadeInOut]
+          *ngIf="hilState.detailHil"
+          [detailData]="hilState.detailHil"
+          [listFollowOnData]="hilState.listFollowOn"
+          class="max-sm:col-span-1 md:col-span-2 lg:col-span-2 xl:col-span-2 hidden max-md:block lg:hidden"
+          (closeDetail)="closeDetail()"
+        ></app-detail-card-hil>
+      </div>
+    </ng-container>
+  </div>
+</ng-container>

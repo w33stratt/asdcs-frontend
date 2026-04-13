@@ -1,0 +1,1 @@
+yarn && npm run build --prod && cp -r dist/asdcs-angular/. /var/www/html

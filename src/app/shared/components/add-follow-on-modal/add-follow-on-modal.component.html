@@ -1,0 +1,195 @@
+<app-modal
+  size="md"
+  title="Add New Follow On"
+  idSelector="addNewModal"
+  [modalOpen]="modalOpen"
+  (modalOpenChange)="modalChange($event)"
+  *ngIf="modalOpen"
+>
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <div class="mb-4">
+      <label for="date" class="block mb-2 text-sm text-gray-800"
+        >Date Follow On</label
+      >
+      <input
+        type="date"
+        id="followOnDate"
+        formControlName="followOnDate"
+        class="bg-neutral-100 border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+      />
+    </div>
+    <div class="mb-4">
+      <label for="unit" class="block mb-2 text-sm text-gray-800"> Unit</label>
+      <input
+        type="text"
+        id="authorUnit"
+        formControlName="authorUnit"
+        class="bg-neutral-100 border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+      />
+    </div>
+    <div class="mb-4">
+      <label for="by" class="block mb-2 text-sm text-gray-800">By</label>
+      <input
+        type="text"
+        id="authorName"
+        formControlName="authorName"
+        class="bg-neutral-100 border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+      />
+    </div>
+    <div class="mb-4">
+      <label for="by" class="inline-flex mb-2 text-sm text-gray-800"
+        >Part No.</label
+      ><span class="text-tms-error-750"> *</span>
+      <input
+        type="text"
+        id="partNumber"
+        formControlName="partNumber"
+        placeholder="Please fill this"
+        class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+      />
+      <div
+        *ngIf="!partNumber?.valid && (partNumber?.dirty || partNumber?.touched)"
+      >
+        <small
+          class="text-red-800"
+          [hidden]="!partNumber?.errors?.['required']"
+        >
+          Part no. is required
+        </small>
+      </div>
+    </div>
+    <div class="mb-4">
+      <label for="by" class="inline-flex mb-2 text-sm text-gray-800"
+        >Part Name</label
+      ><span class="text-tms-error-750"> *</span>
+      <input
+        type="text"
+        id="partName"
+        formControlName="partName"
+        placeholder="Please fill this"
+        class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+      />
+      <div *ngIf="!partName?.valid && (partName?.dirty || partName?.touched)">
+        <small class="text-red-800" [hidden]="!partName?.errors?.['required']">
+          Part name is required
+        </small>
+      </div>
+    </div>
+    <div class="mb-4">
+      <label for="by" class="inline-flex mb-2 text-sm text-gray-800"
+        >SN In</label
+      ><span class="text-tms-error-750"> *</span>
+      <input
+        type="text"
+        id="snIn"
+        formControlName="snIn"
+        placeholder="Please fill this"
+        class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+      />
+      <div *ngIf="!snIn?.valid && (snIn?.dirty || snIn?.touched)">
+        <small class="text-red-800" [hidden]="!snIn?.errors?.['required']">
+          SN In is required
+        </small>
+      </div>
+    </div>
+    <div class="mb-4">
+      <label for="by" class="inline-flex mb-2 text-sm text-gray-800"
+        >SN Out</label
+      ><span class="text-tms-error-750"> *</span>
+      <input
+        type="text"
+        id="snOut"
+        formControlName="snOut"
+        placeholder="Please fill this"
+        class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+      />
+      <div *ngIf="!snOut?.valid && (snOut?.dirty || snOut?.touched)">
+        <small class="text-red-800" [hidden]="!snOut?.errors?.['required']">
+          SN Out is required
+        </small>
+      </div>
+    </div>
+    <div class="mb-4">
+      <label
+        for="nextHandlingUnit"
+        class="inline-flex mb-2 text-sm text-gray-800"
+        >Next Unit</label
+      ><span class="text-tms-error-750"> *</span>
+      <ng-select
+        class="custom"
+        [items]="nextUnits"
+        formControlName="nextHandlingUnit"
+        bindLabel="unit"
+        bindValue="unit"
+        placeholder="Select One"
+        [virtualScroll]="true"
+      >
+      </ng-select>
+      <div *ngIf="!nextUnit?.valid && (nextUnit?.dirty || nextUnit?.touched)">
+        <small class="text-red-800" [hidden]="!nextUnit?.errors?.['required']">
+          Next unit is required
+        </small>
+      </div>
+    </div>
+    <div class="mb-4">
+      <label for="by" class="inline-flex mb-2 text-sm text-gray-800"
+        >Follow On Description</label
+      ><span class="text-tms-error-750"> *</span>
+      <textarea
+        id="followOnDescription"
+        formControlName="followOnDescription"
+        rows="8"
+        class="block p-2.5 w-full h-20 text-sm text-gray-900 rounded-xl border border-gray-300 focus:ring-primary-500 focus:border-primary-500"
+        placeholder="Your description here"
+      ></textarea>
+      <div
+        *ngIf="
+          !description?.valid && (description?.dirty || description?.touched)
+        "
+      >
+        <small
+          class="text-red-800"
+          [hidden]="!description?.errors?.['required']"
+        >
+          Follow on description is required
+        </small>
+      </div>
+    </div>
+    <div class="mb-4">
+      <label for="reasonId" class="inline-flex mb-2 text-sm text-gray-800"
+        >Reason</label
+      ><span class="text-tms-error-750"> *</span>
+      <ng-select
+        class="custom"
+        [items]="reasons"
+        formControlName="reasonId"
+        bindLabel="reasonDescription"
+        bindValue="idMReason"
+        placeholder="Select One"
+        [virtualScroll]="true"
+      >
+      </ng-select>
+      <div *ngIf="!reason?.valid && (reason?.dirty || reason?.touched)">
+        <small class="text-red-800" [hidden]="!reason?.errors?.['required']">
+          Reason is required
+        </small>
+      </div>
+    </div>
+    <div class="grid grid-cols-2 gap-3">
+      <button
+        type="button"
+        (click)="modalChange()"
+        class="text-tms-error-750 border border-tms-error-750 hover:bg-tms-error-50 focus:ring-4 focus:outline-none focus:ring-tms-error-750 font-medium rounded-xl text-sm w-full sm:w-auto px-5 py-2.5 text-center"
+      >
+        Cancel
+      </button>
+      <button
+        type="submit"
+        [disabled]="form.invalid"
+        class="disabled:bg-neutral-100 disabled:text-black disabled:border disabled:border-black text-white bg-tms-blue-550 hover:bg-tms-blue-600 focus:ring-4 focus:outline-none focus:ring-tms-blue-300 font-medium rounded-xl text-sm w-full sm:w-auto px-5 py-2.5 text-center"
+      >
+        Submit
+      </button>
+    </div>
+  </form>
+</app-modal>

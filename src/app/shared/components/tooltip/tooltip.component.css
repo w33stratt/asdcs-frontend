@@ -1,0 +1,27 @@
+/* tooltip.component.css */
+.tooltip {
+  position: relative;
+  /* Sesuaikan gaya tooltip sesuai kebutuhan Anda */
+}
+
+.tooltiptext {
+  visibility: hidden;
+  width: auto;
+  color: white;
+  text-align: center;
+  font-size: small;
+  padding: 8px;
+  border-radius: 10px;
+  position: absolute;
+  z-index: 1;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}

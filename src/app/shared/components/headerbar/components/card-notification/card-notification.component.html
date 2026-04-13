@@ -1,0 +1,37 @@
+<!-- <li
+  (click)="viewNotification()"
+  [ngClass]="isNotificationAll ? 'border border-primary-border p-4' : ''"
+  [ngClass]="
+    data.content.isViewed
+      ? 'hover:bg-dbx-blue-100 bg-dbx-neutral-50'
+      : 'hover:bg-green-100 bg-gradient-to-r from-green-100'
+  "
+  class="flex items-center justify-between py-2 my-1 duration-200 rounded-lg cursor-pointer"
+>
+  <div class="flex items-center">
+    <div class="my-auto">
+      <button
+        type="button"
+        class="w-10 h-10 mx-3 text-sm bg-gray-800 rounded-full md:mr-0 focus:ring-4 focus:ring-gray-300 dark:focus:ring-gray-600"
+        id="user-menu-button"
+        aria-expanded="false"
+        data-dropdown-placement="bottom"
+      >
+        <img
+          class="my-auto rounded-full"
+          src="../../../../assets/images/avatar.png"
+          alt="user photo"
+        />
+      </button>
+    </div>
+    <div class="flex flex-col mx-4">
+      <span class="text-[ #0A0A0A] text-sm">{{ data.content.message }}</span>
+      <span class="text-xs text-[#9E9E9E]">{{
+        data.content.createdAt | date : "dd MMM yyyy HH:mm"
+      }}</span>
+    </div>
+  </div>
+  <button (click)="viewNotification()" type="button" class="text-[#006298] bg-dbx-neutral-50 hover:bg-red-20 border border-[#006298] rounded-lg text-sm px-3 py-1 text-center inline-flex items-center hover:bg-btn-primary-main">
+      View
+  </button>
+</li> -->

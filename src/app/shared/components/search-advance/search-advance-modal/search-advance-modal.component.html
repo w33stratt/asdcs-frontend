@@ -1,0 +1,273 @@
+<app-modal
+  size="2xl"
+  title="Search"
+  idSelector="searchModal"
+  [modalOpen]="modalOpen"
+  (modalOpenChange)="modalChange($event)"
+  *ngIf="modalOpen"
+>
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <!-- 1 -->
+    <div class="grid grid-cols-2 gap-2 mb-4">
+      <div class="">
+        <label for="date" class="block mb-2 text-sm text-gray-800"
+          >Item ID</label
+        >
+        <input
+          type="text"
+          id="itemId"
+          formControlName="itemId"
+          class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+          placeholder="Please fill this"
+        />
+      </div>
+      <div class="">
+        <label for="subject" class="block mb-2 text-sm text-gray-800"
+          >Subject</label
+        >
+        <input
+          type="text"
+          id="subject"
+          formControlName="subject"
+          class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+          placeholder="Please fill this"
+          required
+        />
+      </div>
+    </div>
+    <!-- 2 -->
+    <div class="grid grid-cols-2 gap-2 mb-4">
+      <div class="">
+        <label for="date" class="block mb-2 text-sm text-gray-800">ATA</label>
+        <input
+          type="text"
+          id="ataNumber"
+          formControlName="ataNumber"
+          class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+          placeholder="Please fill this"
+        />
+      </div>
+      <div class="">
+        <label for="subject" class="block mb-2 text-sm text-gray-800"
+          >Sub ATA</label
+        >
+        <input
+          type="text"
+          id="subAtaNumber"
+          formControlName="subAtaNumber"
+          class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+          placeholder="Please fill this"
+        />
+      </div>
+    </div>
+    <!-- 3 -->
+    <div class="grid grid-cols-2 gap-2 mb-4">
+      <div class="col-span-2 py-2 border-b border-tms-blue-200">
+        <span class="text-sm text-gray-800">Date Occur Period</span>
+      </div>
+      <div class="">
+        <label for="from" class="block mb-2 text-sm text-gray-800">From</label>
+        <input
+          type="date"
+          id="dateOccurFrom"
+          formControlName="dateOccurFrom"
+          (keydown)="onKeyDownDate($event)"
+          (change)="onChangeDateOccur('from')"
+          class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+          placeholder="Please fill this"
+        />
+        <div *ngIf="!isDateOccurFromValid">
+          <small class="text-red-800">
+            Date Occur From cannot be greater than Date Occur To
+          </small>
+        </div>
+      </div>
+      <div class="">
+        <label for="to" class="block mb-2 text-sm text-gray-800">To</label>
+        <input
+          type="date"
+          id="dateOccurTo"
+          formControlName="dateOccurTo"
+          (keydown)="onKeyDownDate($event)"
+          (change)="onChangeDateOccur('to')"
+          class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+          placeholder="Please fill this"
+        />
+        <div *ngIf="!isDateOccurToValid">
+          <small class="text-red-800">
+            Date Occur To cannot be less than Date Occur From
+          </small>
+        </div>
+      </div>
+    </div>
+    <!-- 4 -->
+    <div class="grid grid-cols-2 gap-2 mb-4">
+      <div class="col-span-2 py-2 border-b border-tms-blue-200">
+        <span class="text-sm text-gray-800">Due Date Period</span>
+      </div>
+      <div class="">
+        <label for="from" class="block mb-2 text-sm text-gray-800">From</label>
+        <input
+          type="date"
+          id="dueDateFrom"
+          formControlName="dueDateFrom"
+          (keydown)="onKeyDownDate($event)"
+          (change)="onChangeDueDate('from')"
+          class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+          placeholder="Please fill this"
+        />
+        <div *ngIf="!isDueDateFromValid">
+          <small class="text-red-800">
+            Due Date From cannot be greater than Due Date To
+          </small>
+        </div>
+      </div>
+      <div class="">
+        <label for="to" class="block mb-2 text-sm text-gray-800">To</label>
+        <input
+          type="date"
+          id="dueDateTo"
+          formControlName="dueDateTo"
+          (keydown)="onKeyDownDate($event)"
+          (change)="onChangeDueDate('to')"
+          class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+          placeholder="Please fill this"
+        />
+        <div *ngIf="!isDueDateToValid">
+          <small class="text-red-800">
+            Due Date To cannot be less than Due Date From
+          </small>
+        </div>
+      </div>
+    </div>
+    <!-- 5 -->
+    <div class="grid grid-cols-2 gap-2 mb-4">
+      <div class="col-span-2 py-2 border-b border-tms-blue-200">
+        <span class="text-sm text-gray-800">Date Closed Period</span>
+      </div>
+      <div class="">
+        <label for="from" class="block mb-2 text-sm text-gray-800">From</label>
+        <input
+          type="date"
+          id="dateCloseFrom"
+          formControlName="dateCloseFrom"
+          (keydown)="onKeyDownDate($event)"
+          (change)="onChangeDateClose('from')"
+          class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+          placeholder="Please fill this"
+        />
+        <div *ngIf="!isDateCloseFromValid">
+          <small class="text-red-800">
+            Date Close From cannot be greater than Date Close To
+          </small>
+        </div>
+      </div>
+      <div class="">
+        <label for="to" class="block mb-2 text-sm text-gray-800">To</label>
+        <input
+          type="date"
+          id="dateCloseTo"
+          formControlName="dateCloseTo"
+          (keydown)="onKeyDownDate($event)"
+          (change)="onChangeDateClose('to')"
+          class="border border-gray-300 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+          placeholder="Please fill this"
+        />
+        <div *ngIf="!isDateCloseToValid">
+          <small class="text-red-800">
+            Date Close To cannot be less than Date Close From
+          </small>
+        </div>
+      </div>
+    </div>
+    <!-- 6 -->
+    <div class="grid grid-cols-2 gap-2 mb-4">
+      <div class="col-span-2 border-b border-tms-blue-200">
+        <span class="text-sm text-gray-800">A/C Type & Reg</span>
+        <br />
+        <div class="text-xs text-gray-800">
+          It is highly recommended to choose the A/C type. Don’t worry about A/C
+          Type & A/C Reg, this can be multi select
+        </div>
+      </div>
+      <div class="col-span-2">
+        <label for="from" class="block mb-2 text-sm text-gray-800"
+          >A/C Type</label
+        >
+        <ng-select
+          class="custom-multiple"
+          [items]="acTypes"
+          formControlName="actype"
+          bindLabel="aircraftType"
+          bindValue="aircraftType"
+          placeholder="Select at least one"
+          [multiple]="true"
+          [selectableGroup]="true"
+          [selectableGroupAsModel]="false"
+          [closeOnSelect]="false"
+          groupBy="selectedAllACTypes"
+          (change)="onAcTypeGroupChange($event)"
+        >
+          <ng-template
+            ng-optgroup-tmp
+            let-item="item"
+            let-item$="item$"
+            let-index="index"
+          >
+            {{ isSelectAllActype ? "Unselect All" : "Select All" }}
+          </ng-template>
+        </ng-select>
+      </div>
+      <div class="col-span-2">
+        <label for="to" class="block mb-2 text-sm text-gray-800">A/C Reg</label>
+        <ng-select
+          class="custom-multiple"
+          [items]="acRegs"
+          formControlName="acreg"
+          bindLabel="aircraftRegistration"
+          bindValue="aircraftRegistration"
+          placeholder="Select at least one"
+          [multiple]="true"
+          [selectableGroup]="true"
+          [selectableGroupAsModel]="false"
+          [closeOnSelect]="false"
+          groupBy="selectedAllACRegs"
+          [loading]="acRegsLoading"
+          (change)="onAcRegGroupChange($event)"
+        >
+          <ng-template
+            ng-optgroup-tmp
+            let-item="item"
+            let-item$="item$"
+            let-index="index"
+          >
+            {{ isSelectAllAcReg ? "Unselect All" : "Select All" }}
+          </ng-template>
+        </ng-select>
+      </div>
+    </div>
+    <div class="grid grid-cols-2 gap-3 mb-3">
+      <button
+        type="button"
+        (click)="modalChange()"
+        class="text-tms-error-750 border border-tms-error-750 hover:bg-tms-error-50 focus:ring-4 focus:outline-none focus:ring-tms-error-750 font-medium rounded-xl text-sm w-full sm:w-auto px-5 py-2.5 text-center"
+      >
+        Cancel
+      </button>
+      <button
+        type="submit"
+        [disabled]="
+          !isDateOccurFromValid ||
+          !isDateOccurToValid ||
+          !isDueDateFromValid ||
+          !isDueDateToValid ||
+          !isDateCloseFromValid ||
+          !isDateCloseToValid
+        "
+        class="disabled:bg-neutral-100 disabled:text-black disabled:border disabled:border-black text-white bg-tms-blue-550 hover:bg-tms-blue-600 focus:ring-4 focus:outline-none focus:ring-tms-blue-300 font-medium rounded-xl text-sm w-full sm:w-auto px-5 py-2.5 text-center"
+      >
+        Confirm
+      </button>
+    </div>
+  </form>
+</app-modal>

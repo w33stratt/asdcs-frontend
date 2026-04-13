@@ -1,0 +1,1549 @@
+<!doctype html>
+<html class="no-js" lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>tms-frontend</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+	   <link rel="stylesheet" href="../styles/style.css">
+        <link rel="stylesheet" href="../styles/dark.css">
+    </head>
+    <body>
+
+        <div class="navbar navbar-default navbar-fixed-top d-block d-sm-none">
+            <a href="../" class="navbar-brand">tms-frontend</a>
+            <button type="button" class="btn btn-default btn-menu ion-ios-menu" id="btn-menu"></button>
+        </div>
+
+        <div class="xs-menu menu" id="mobile-menu">
+                <div id="book-search-input" role="search"><input type="text" placeholder="Type to search"></div>            <compodoc-menu></compodoc-menu>
+        </div>
+
+        <div class="container-fluid main">
+           <div class="row main">
+               <div class="hidden-xs menu">
+                   <compodoc-menu mode="normal"></compodoc-menu>
+               </div>
+               <!-- START CONTENT -->
+               <div class="content component">
+                   <div class="content-data">
+
+
+
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item">Components</li>
+  <li class="breadcrumb-item"
+  >
+  EditToolMasterModalComponent</li>
+</ol>
+
+<ul class="nav nav-tabs" role="tablist">
+        <li class="nav-item">
+            <a href="#info" class="nav-link active"
+                role="tab" id="info-tab" data-bs-toggle="tab" data-link="info">Info</a>
+        </li>
+        <li class="nav-item">
+            <a href="#source" class="nav-link"
+                role="tab" id="source-tab" data-bs-toggle="tab" data-link="source">Source</a>
+        </li>
+        <li class="nav-item">
+            <a href="#templateData" class="nav-link"
+                role="tab" id="templateData-tab" data-bs-toggle="tab" data-link="template">Template</a>
+        </li>
+        <li class="nav-item">
+            <a href="#styleData" class="nav-link"
+                role="tab" id="styleData-tab" data-bs-toggle="tab" data-link="style">Styles</a>
+        </li>
+        <li class="nav-item">
+            <a href="#tree" class="nav-link"
+                role="tab" id="tree-tab" data-bs-toggle="tab" data-link="dom-tree">DOM Tree</a>
+        </li>
+</ul>
+
+<div class="tab-content">
+    <div class="tab-pane fade active in" id="info"><p class="comment">
+    <h3>File</h3>
+</p>
+<p class="comment">
+    <code>src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts</code>
+</p>
+
+
+
+
+    <p class="comment">
+        <h3>Implements</h3>
+    </p>
+    <p class="comment">
+                <code>AfterViewInit</code>
+                <code>OnInit</code>
+                <code>OnChanges</code>
+                <code>OnDestroy</code>
+    </p>
+
+
+<section data-compodoc="block-metadata">
+    <h3>Metadata</h3>
+    <table class="table table-sm table-hover metadata">
+        <tbody>
+
+
+
+
+
+
+
+
+
+
+
+
+            <tr>
+                <td class="col-md-3">selector</td>
+                <td class="col-md-9"><code>app-edit-tool-master-modal</code></td>
+            </tr>
+
+
+
+            <tr>
+                <td class="col-md-3">styleUrls</td>
+                <td class="col-md-9"><code>./edit-tool-master-modal.component.css</code></td>
+            </tr>
+
+
+
+            <tr>
+                <td class="col-md-3">templateUrl</td>
+                <td class="col-md-9"><code>./edit-tool-master-modal.component.html</code></td>
+            </tr>
+
+
+
+
+
+
+
+
+        </tbody>
+    </table>
+</section>
+
+    <section data-compodoc="block-index">
+    <h3 id="index">Index</h3>
+    <table class="table table-sm table-bordered index-table">
+        <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Properties</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                <a href="#categoryList" >categoryList</a>
+                            </li>
+                            <li>
+                                    <span class="modifier">Optional</span>
+                                <a href="#editToolModal" >editToolModal</a>
+                            </li>
+                            <li>
+                                <a href="#formGroup" >formGroup</a>
+                            </li>
+                            <li>
+                                <a href="#logger" >logger</a>
+                            </li>
+                            <li>
+                                <a href="#masterDataState$" >masterDataState$</a>
+                            </li>
+                            <li>
+                                <a href="#personalInformation" >personalInformation</a>
+                            </li>
+                            <li>
+                                <a href="#statusState$" >statusState$</a>
+                            </li>
+                            <li>
+                                <a href="#storeState$" >storeState$</a>
+                            </li>
+                            <li>
+                                    <span class="modifier">Private</span>
+                                    <span class="modifier">Readonly</span>
+                                <a href="#unsubscribe$" >unsubscribe$</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Methods</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                <a href="#fetchStatusList" >fetchStatusList</a>
+                            </li>
+                            <li>
+                                <a href="#fetchStoreList" >fetchStoreList</a>
+                            </li>
+                            <li>
+                                <a href="#isFieldUpdated" >isFieldUpdated</a>
+                            </li>
+                            <li>
+                                <a href="#ngAfterViewInit" >ngAfterViewInit</a>
+                            </li>
+                            <li>
+                                <a href="#ngOnChanges" >ngOnChanges</a>
+                            </li>
+                            <li>
+                                <a href="#ngOnDestroy" >ngOnDestroy</a>
+                            </li>
+                            <li>
+                                <a href="#ngOnInit" >ngOnInit</a>
+                            </li>
+                            <li>
+                                <a href="#resetForm" >resetForm</a>
+                            </li>
+                            <li>
+                                <a href="#submit" >submit</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Inputs</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                <a href="#tool" >tool</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Outputs</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                <a href="#toolUpdated" >toolUpdated</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+
+
+        </tbody>
+    </table>
+</section>
+
+    <section data-compodoc="block-constructor">
+    <h3 id="constructor">Constructor</h3>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+<code>constructor(cdr: ChangeDetectorRef, toastr: ToastrService, route: <a href="../injectables/RouteHelperService.html" target="_self">RouteHelperService</a>, soeService: <a href="../injectables/UserSoeService.html" target="_self">UserSoeService</a>, store: Store, statusService: <a href="../injectables/StatusService.html" target="_self">StatusService</a>, storeService: <a href="../injectables/StoreService.html" target="_self">StoreService</a>, toolDataService: <a href="../injectables/ToolDataService.html" target="_self">ToolDataService</a>, masterDataService: <a href="../injectables/MasterDataService.html" target="_self">MasterDataService</a>)</code>
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="82" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:82</a></div>
+                            </td>
+                        </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                            <div>
+                                    <b>Parameters :</b>
+                                    <table class="params">
+                                        <thead>
+                                            <tr>
+                                                <td>Name</td>
+                                                    <td>Type</td>
+                                                <td>Optional</td>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                        <td>cdr</td>
+                                                  
+                                                        <td>
+                                                                    <code>ChangeDetectorRef</code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>toastr</td>
+                                                  
+                                                        <td>
+                                                                    <code>ToastrService</code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>route</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/RouteHelperService.html" target="_self" >RouteHelperService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>soeService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/UserSoeService.html" target="_self" >UserSoeService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>store</td>
+                                                  
+                                                        <td>
+                                                                    <code>Store</code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>statusService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/StatusService.html" target="_self" >StatusService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>storeService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/StoreService.html" target="_self" >StoreService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>toolDataService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/ToolDataService.html" target="_self" >ToolDataService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>masterDataService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/MasterDataService.html" target="_self" >MasterDataService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                            </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+</section>
+
+    <section data-compodoc="block-inputs">
+    <h3 id="inputs">Inputs</h3>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <a name="tool"></a>
+                        <b>tool</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>{} as ToolDataDTO</code>
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-2" colspan="2">
+                                    <div class="io-line">Defined in <a href="" data-line="49" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:49</a></div>
+                            </td>
+                        </tr>
+            </tbody>
+        </table>
+</section>
+    <section data-compodoc="block-outputs">
+    <h3 id="outputs">Outputs</h3>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <a name="toolUpdated"></a>
+                        <b>toolUpdated</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>EventEmitter</code>
+
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-2" colspan="2">
+                                    <div class="io-line">Defined in <a href="" data-line="50" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:50</a></div>
+                            </td>
+                        </tr>
+            </tbody>
+        </table>
+</section>
+
+
+    <section data-compodoc="block-methods">
+    
+    <h3 id="methods">
+        Methods
+    </h3>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="fetchStatusList"></a>
+                    <span class="name">
+                        <span ><b>fetchStatusList</b></span>
+                        <a href="#fetchStatusList"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>fetchStatusList()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="147"
+                            class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:147</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="fetchStoreList"></a>
+                    <span class="name">
+                        <span ><b>fetchStoreList</b></span>
+                        <a href="#fetchStoreList"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>fetchStoreList()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="161"
+                            class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:161</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="isFieldUpdated"></a>
+                    <span class="name">
+                        <span ><b>isFieldUpdated</b></span>
+                        <a href="#isFieldUpdated"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>isFieldUpdated()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="131"
+                            class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:131</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean" target="_blank" >boolean</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngAfterViewInit"></a>
+                    <span class="name">
+                        <span ><b>ngAfterViewInit</b></span>
+                        <a href="#ngAfterViewInit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngAfterViewInit()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="175"
+                            class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:175</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngOnChanges"></a>
+                    <span class="name">
+                        <span ><b>ngOnChanges</b></span>
+                        <a href="#ngOnChanges"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngOnChanges(changes: SimpleChanges)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="112"
+                            class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:112</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>changes</td>
+                                    <td>
+                                            <code>SimpleChanges</code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngOnDestroy"></a>
+                    <span class="name">
+                        <span ><b>ngOnDestroy</b></span>
+                        <a href="#ngOnDestroy"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngOnDestroy()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="106"
+                            class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:106</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngOnInit"></a>
+                    <span class="name">
+                        <span ><b>ngOnInit</b></span>
+                        <a href="#ngOnInit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngOnInit()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="102"
+                            class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:102</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="resetForm"></a>
+                    <span class="name">
+                        <span ><b>resetForm</b></span>
+                        <a href="#resetForm"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>resetForm()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="110"
+                            class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:110</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="submit"></a>
+                    <span class="name">
+                        <span ><b>submit</b></span>
+                        <a href="#submit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>submit()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="179"
+                            class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:179</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+    <section data-compodoc="block-properties">
+    
+    <h3 id="inputs">
+        Properties
+    </h3>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="categoryList"></a>
+                    <span class="name">
+                        <span ><b>categoryList</b></span>
+                        <a href="#categoryList"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/SelectionDTO.html" target="_self" >SelectionDTO[]</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>[
+    { id: 1, name: &#x27;General&#x27; },
+    { id: 2, name: &#x27;IMTE&#x27; },
+    { id: 3, name: &#x27;PMI TZ-Motorized(GSE)&#x27; },
+    { id: 4, name: &#x27;PMI TZ-Non-Motorized(GSX)&#x27; },
+    { id: 5, name: &#x27;PMI TV-Special(ESP)&#x27; },
+    { id: 6, name: &#x27;PMI TV-PMI(ENG)&#x27; },
+    { id: 7, name: &#x27;PMI TV-Engine-Stand(ENS)&#x27; },
+    { id: 8, name: &#x27;PMI TC-(PMI)&#x27; },
+  ]</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="62" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:62</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="editToolModal"></a>
+                    <span class="name">
+                            <span class="modifier">Optional</span>
+                        <span ><b>editToolModal</b></span>
+                        <a href="#editToolModal"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>Modal</code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="53" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:53</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="formGroup"></a>
+                    <span class="name">
+                        <span ><b>formGroup</b></span>
+                        <a href="#formGroup"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>new FormGroup({
+    serialNumber: new FormControl&lt;string&gt;(&#x27;&#x27;, [Validators.required, Validators.pattern(&#x27;^[a-zA-Z0-9!@#$%^&amp;*() _&#x60;~;:\&#x27;&quot;,./&lt;&gt;?\\-+&#x3D;]+$&#x27;)]),
+    keyNumber: new FormControl&lt;string&gt;(&#x27;&#x27;, [Validators.required, Validators.pattern(&#x27;^[a-zA-Z0-9!@#$%^&amp;*()_&#x60;~;:\&#x27;&quot;,./&lt;&gt;?\\-+&#x3D;]+$&#x27;)]),
+    model: new FormControl&lt;string&gt;(&#x27;&#x27;, [Validators.required, Validators.pattern(&#x27;^[a-zA-Z0-9!@#$%^&amp;*() _&#x60;~;:\&#x27;&quot;,./&lt;&gt;?\\-+&#x3D;]+$&#x27;)]),
+    location: new FormControl&lt;string&gt;(&#x27;&#x27;, [Validators.required, Validators.pattern(&#x27;^[a-zA-Z0-9!@#$%^&amp;*() _&#x60;~;:\&#x27;&quot;,./&lt;&gt;?\\-+&#x3D;]+$&#x27;)]),
+    manufacture: new FormControl&lt;string&gt;(&#x27;&#x27;, [Validators.required, Validators.pattern(&#x27;^[a-zA-Z0-9!@#$%^&amp;*() _&#x60;~;:\&#x27;&quot;,./&lt;&gt;?\\-+&#x3D;]+$&#x27;)]),
+    store: new FormControl&lt;number&gt;(null, [Validators.required]),
+    status: new FormControl&lt;number&gt;(null, [Validators.required]),
+    // category: new FormControl&lt;SelectionDTO&gt;(null, [Validators.required]),
+  })</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="73" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:73</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="logger"></a>
+                    <span class="name">
+                        <span ><b>logger</b></span>
+                        <a href="#logger"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../classes/LoggerService.html" target="_self" >LoggerService</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="54" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:54</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="masterDataState$"></a>
+                    <span class="name">
+                        <span ><b>masterDataState$</b></span>
+                        <a href="#masterDataState$"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/MasterDataFeatureState.html" target="_self" >Observable&lt;MasterDataFeatureState&gt;</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="56" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:56</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="personalInformation"></a>
+                    <span class="name">
+                        <span ><b>personalInformation</b></span>
+                        <a href="#personalInformation"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/PersonalInformation.html" target="_self" >PersonalInformation</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="58" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:58</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="statusState$"></a>
+                    <span class="name">
+                        <span ><b>statusState$</b></span>
+                        <a href="#statusState$"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/StatusFeatureState.html" target="_self" >Observable&lt;StatusFeatureState&gt;</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="55" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:55</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="storeState$"></a>
+                    <span class="name">
+                        <span ><b>storeState$</b></span>
+                        <a href="#storeState$"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/StoreFeatureState.html" target="_self" >Observable&lt;StoreFeatureState&gt;</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="57" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:57</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="unsubscribe$"></a>
+                    <span class="name">
+                            <span class="modifier">Private</span>
+                            <span class="modifier">Readonly</span>
+                        <span ><b>unsubscribe$</b></span>
+                        <a href="#unsubscribe$"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>new Subject()</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="60" class="link-to-prism">src/app/pages/home/sub-pages/master-data/components/edit-tool-master-modal/edit-tool-master-modal.component.ts:60</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+</section>
+
+</div>
+
+
+    <div class="tab-pane fade  tab-source-code" id="source">
+        <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import {
+  AfterViewInit,
+  ChangeDetectorRef,
+  Component,
+  EventEmitter,
+  Input,
+  OnChanges,
+  OnDestroy,
+  OnInit,
+  Output,
+  SimpleChanges,
+} from &#x27;@angular/core&#x27;;
+import { FormControl, FormGroup, Validators } from &#x27;@angular/forms&#x27;;
+import { Store } from &#x27;@ngrx/store&#x27;;
+import { Modal } from &#x27;flowbite&#x27;;
+import { ToastrService } from &#x27;ngx-toastr&#x27;;
+import { Observable, Subject, map, takeUntil, tap } from &#x27;rxjs&#x27;;
+import { LoggerService } from &#x27;src/app/core/services/logger.service&#x27;;
+import { RouteHelperService } from &#x27;src/app/core/services/route-helper.service&#x27;;
+import { UserSoeService } from &#x27;src/app/core/services/user.soe.service&#x27;;
+import { StatusFeatureState } from &#x27;src/app/pages/master-data/sub-pages/status/states/status.feature&#x27;;
+import { StatusState } from &#x27;src/app/pages/master-data/sub-pages/status/states/status.selector&#x27;;
+import { StoreFeatureState } from &#x27;src/app/pages/master-data/sub-pages/store/states/store.feature&#x27;;
+import { StoreState } from &#x27;src/app/pages/master-data/sub-pages/store/states/store.selector&#x27;;
+import { SelectionDTO } from &#x27;src/app/shared/reuseable-ui-components/dropdown/interface/selection.dto&#x27;;
+
+import * as StatusAction from &#x27;src/app/pages/master-data/sub-pages/status/states/status.action&#x27;;
+
+import { StatusService } from &#x27;src/app/pages/master-data/sub-pages/status/status.service&#x27;;
+import { StoreService } from &#x27;src/app/pages/master-data/sub-pages/store/store.service&#x27;;
+import { PersonalInformation } from &#x27;src/app/shared/layout/sidebar/interfaces/sidebar.interface&#x27;;
+import Swal from &#x27;sweetalert2&#x27;;
+import {
+  ToolDataDTO,
+  ToolDataInsertDTO,
+} from &#x27;../../../tools-data/dto/tool-data.dto&#x27;;
+import { ToolDataService } from &#x27;../../../tools-data/tool-data.service&#x27;;
+import { MasterDataService } from &#x27;../../master-data.service&#x27;;
+import { MasterDataFeatureState } from &#x27;../../states/master-data.feature&#x27;;
+import { MasterDataState } from &#x27;../../states/master-data.selector&#x27;;
+
+@Component({
+  selector: &#x27;app-edit-tool-master-modal&#x27;,
+  templateUrl: &#x27;./edit-tool-master-modal.component.html&#x27;,
+  styleUrls: [&#x27;./edit-tool-master-modal.component.css&#x27;],
+})
+export class EditToolMasterModalComponent
+  implements AfterViewInit, OnInit, OnChanges, OnDestroy {
+  @Input() tool: ToolDataDTO &#x3D; {} as ToolDataDTO;
+  @Output() toolUpdated &#x3D; new EventEmitter();
+
+  //Modal Setting
+  editToolModal?: Modal;
+  logger: LoggerService;
+  statusState$: Observable&lt;StatusFeatureState&gt;;
+  masterDataState$: Observable&lt;MasterDataFeatureState&gt;;
+  storeState$: Observable&lt;StoreFeatureState&gt;;
+  personalInformation: PersonalInformation;
+
+  private readonly unsubscribe$ &#x3D; new Subject();
+
+  categoryList: SelectionDTO[] &#x3D; [
+    { id: 1, name: &#x27;General&#x27; },
+    { id: 2, name: &#x27;IMTE&#x27; },
+    { id: 3, name: &#x27;PMI TZ-Motorized(GSE)&#x27; },
+    { id: 4, name: &#x27;PMI TZ-Non-Motorized(GSX)&#x27; },
+    { id: 5, name: &#x27;PMI TV-Special(ESP)&#x27; },
+    { id: 6, name: &#x27;PMI TV-PMI(ENG)&#x27; },
+    { id: 7, name: &#x27;PMI TV-Engine-Stand(ENS)&#x27; },
+    { id: 8, name: &#x27;PMI TC-(PMI)&#x27; },
+  ];
+
+  formGroup &#x3D; new FormGroup({
+    serialNumber: new FormControl&lt;string&gt;(&#x27;&#x27;, [Validators.required, Validators.pattern(&#x27;^[a-zA-Z0-9!@#$%^&amp;*() _&#x60;~;:\&#x27;&quot;,./&lt;&gt;?\\-+&#x3D;]+$&#x27;)]),
+    keyNumber: new FormControl&lt;string&gt;(&#x27;&#x27;, [Validators.required, Validators.pattern(&#x27;^[a-zA-Z0-9!@#$%^&amp;*()_&#x60;~;:\&#x27;&quot;,./&lt;&gt;?\\-+&#x3D;]+$&#x27;)]),
+    model: new FormControl&lt;string&gt;(&#x27;&#x27;, [Validators.required, Validators.pattern(&#x27;^[a-zA-Z0-9!@#$%^&amp;*() _&#x60;~;:\&#x27;&quot;,./&lt;&gt;?\\-+&#x3D;]+$&#x27;)]),
+    location: new FormControl&lt;string&gt;(&#x27;&#x27;, [Validators.required, Validators.pattern(&#x27;^[a-zA-Z0-9!@#$%^&amp;*() _&#x60;~;:\&#x27;&quot;,./&lt;&gt;?\\-+&#x3D;]+$&#x27;)]),
+    manufacture: new FormControl&lt;string&gt;(&#x27;&#x27;, [Validators.required, Validators.pattern(&#x27;^[a-zA-Z0-9!@#$%^&amp;*() _&#x60;~;:\&#x27;&quot;,./&lt;&gt;?\\-+&#x3D;]+$&#x27;)]),
+    store: new FormControl&lt;number&gt;(null, [Validators.required]),
+    status: new FormControl&lt;number&gt;(null, [Validators.required]),
+    // category: new FormControl&lt;SelectionDTO&gt;(null, [Validators.required]),
+  });
+
+  constructor(
+    private cdr: ChangeDetectorRef,
+    private readonly toastr: ToastrService,
+    private route: RouteHelperService,
+    private readonly soeService: UserSoeService,
+    private readonly store: Store,
+    private readonly statusService: StatusService,
+    private readonly storeService: StoreService,
+    private readonly toolDataService: ToolDataService,
+    private readonly masterDataService: MasterDataService
+  ) {
+    this.statusState$ &#x3D; this.store.select(StatusState);
+    this.masterDataState$ &#x3D; this.store.select(MasterDataState);
+    this.storeState$ &#x3D; this.store.select(StoreState);
+    this.logger &#x3D; new LoggerService(EditToolMasterModalComponent.name);
+    this.personalInformation &#x3D;
+      this.soeService.getPersonalInformationFromCache();
+  }
+  ngOnInit(): void {
+    console.log(&#x27;Init&#x27;);
+  }
+
+  ngOnDestroy(): void {
+    this.unsubscribe$.unsubscribe();
+  }
+
+  resetForm() { }
+
+  ngOnChanges(changes: SimpleChanges) {
+    if (
+      changes[&#x27;tool&#x27;] &amp;&amp;
+      changes[&#x27;tool&#x27;]?.previousValue !&#x3D; changes[&#x27;tool&#x27;]?.currentValue
+    ) {
+      console.log(&#x27;tool changee &#x3D;&gt;&#x27;, this.tool);
+
+      this.formGroup.controls.serialNumber.patchValue(this.tool.serialNumber);
+      this.formGroup.controls.keyNumber.patchValue(this.tool.keyNumber);
+      this.formGroup.controls.model.patchValue(this.tool.model);
+      this.formGroup.controls.manufacture.patchValue(this.tool.manufacture);
+      this.formGroup.controls.location.patchValue(this.tool.location);
+      this.formGroup.controls.store.setValue(this.tool.idStore);
+      this.formGroup.controls.status.setValue(this.tool.idStatus);
+
+      this.cdr.detectChanges();
+    }
+  }
+
+  isFieldUpdated() {
+    if (
+      this.formGroup.controls.serialNumber.value &#x3D;&#x3D;&#x3D; this.tool.serialNumber &amp;&amp;
+      this.formGroup.controls.keyNumber.value &#x3D;&#x3D;&#x3D; this.tool.keyNumber &amp;&amp;
+      this.formGroup.controls.model.value &#x3D;&#x3D;&#x3D; this.tool.model &amp;&amp;
+      this.formGroup.controls.manufacture.value &#x3D;&#x3D;&#x3D; this.tool.manufacture &amp;&amp;
+      this.formGroup.controls.location.value &#x3D;&#x3D;&#x3D; this.tool.location &amp;&amp;
+      this.formGroup.controls.store.value &#x3D;&#x3D;&#x3D; this.tool.idStore &amp;&amp;
+      this.formGroup.controls.status.value &#x3D;&#x3D;&#x3D; this.tool.idStatus
+    ) {
+      return true
+    } else {
+      return false
+    }
+  }
+
+  fetchStatusList(): void {
+    this.statusService
+      .getAllStatus()
+      .pipe(
+        map((val) &#x3D;&gt; {
+          val.forEach((item) &#x3D;&gt;
+            this.store.dispatch(StatusAction.onLoadStatus(item))
+          );
+        })
+      )
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe();
+  }
+
+  fetchStoreList(): void {
+    this.statusService
+      .getAllStatus()
+      .pipe(
+        map((val) &#x3D;&gt; {
+          val.forEach((item) &#x3D;&gt;
+            this.store.dispatch(StatusAction.onLoadStatus(item))
+          );
+        })
+      )
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe();
+  }
+
+  ngAfterViewInit(): void {
+    this.editToolModal &#x3D; new Modal(document.getElementById(&#x27;editTools&#x27;), {});
+  }
+
+  submit() {
+    this.editToolModal?.hide();
+    console.log(this.formGroup);
+
+    // TODO: Please fix!!!
+    const insertNewToolData: ToolDataInsertDTO &#x3D; {
+      // category: categoryCode,
+      idTool: this.tool.idTool,
+      toolNumber: this.tool.toolNumber,
+      serialNumber: this.formGroup.controls.serialNumber.value,
+      partNumberId: this.tool.idPartNumber,
+      manufacture: this.formGroup.controls.manufacture.value,
+      location: this.formGroup.controls.location.value,
+      category: this.tool.category,
+      storeId: this.formGroup.controls.store.value,
+      statusId: this.formGroup.controls.status.value,
+      keyNumber: this.formGroup.controls.keyNumber.value,
+      toolDescription: this.tool.toolDescription,
+      model: this.formGroup.controls.model.value,
+      barcodeNumber: this.tool.barcodeNumber,
+      updatedBy: &#x60;${this.personalInformation.personalNumber} / ${this.personalInformation.personalName}&#x60;,
+      createdBy: this.tool.createdBy,
+    };
+
+    this.toolDataService
+      .updateToolData(insertNewToolData)
+      .pipe(
+        tap({
+          next: (_) &#x3D;&gt; {
+            this.toolUpdated.emit();
+            this.toastr.success(&#x27;tool updated successfully&#x27;, &#x27;Success&#x27;);
+          },
+          error: (err) &#x3D;&gt; {
+            Swal.fire(
+              {
+                title: &#x27;Something went wrong&#x27;,
+                html: &quot;Can&#x27;t update variant data with message : &quot; + err?.error?.httpStatus,
+                confirmButtonColor: &quot;#1F569D&quot;,
+              })
+          },
+        })
+      )
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe();
+  }
+}
+</code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="templateData">
+        <pre class="line-numbers"><code class="language-html">&lt;ng-container *ngrxLet&#x3D;&quot;this.masterDataState$ | ngrxPush as _masterDataState&quot;&gt;
+  &lt;app-modal
+    (modaltoClose)&#x3D;&quot;resetForm()&quot;
+    size&#x3D;&quot;7xl&quot;
+    title&#x3D;&quot;Edit Tools&quot;
+    idSelector&#x3D;&quot;editTools&quot;
+  &gt;
+    &lt;div class&#x3D;&quot;flex flex-row gap-8 items-center justify-center mb-10&quot;&gt;
+      &lt;qrcode
+        [qrdata]&#x3D;&quot;_masterDataState.selectedTool?.toolNumber&quot;
+        [ariaLabel]&#x3D;&quot;&#x27;QR Code image with the following content...&#x27;&quot;
+        [cssClass]&#x3D;&quot;&#x27;center&#x27;&quot;
+        [colorDark]&#x3D;&quot;&#x27;#000000ff&#x27;&quot;
+        [colorLight]&#x3D;&quot;&#x27;#ffffffff&#x27;&quot;
+        [elementType]&#x3D;&quot;&#x27;canvas&#x27;&quot;
+        [errorCorrectionLevel]&#x3D;&quot;&#x27;M&#x27;&quot;
+        [imageSrc]&#x3D;&quot;&#x27;./assets/images/tms-mini-logo.png&#x27;&quot;
+        [imageHeight]&#x3D;&quot;25&quot;
+        [imageWidth]&#x3D;&quot;25&quot;
+        [scale]&#x3D;&quot;1&quot;
+        [title]&#x3D;&quot;&#x27;Tool number&#x27;&quot;
+        [width]&#x3D;&quot;100&quot;
+        [allowEmptyString]&#x3D;&quot;true&quot;
+        class&#x3D;&quot;pr-6 border-r-4 border-tms-blue-600&quot;
+      &gt;&lt;/qrcode&gt;
+      &lt;div class&#x3D;&quot;flex flex-col items-center&quot;&gt;
+        &lt;span class&#x3D;&quot;text-3xl font-bold text-tms-blue-600&quot;&gt;{{
+          _masterDataState.selectedTool?.partNumber
+        }}&lt;/span&gt;
+        &lt;span class&#x3D;&quot;text-sm font-semibold text-tms-neutral-600&quot;
+          &gt;part number&lt;/span
+        &gt;
+      &lt;/div&gt;
+      &lt;div class&#x3D;&quot;flex flex-col items-center&quot;&gt;
+        &lt;span class&#x3D;&quot;text-3xl font-bold text-tms-blue-600&quot;&gt;{{
+          _masterDataState.selectedTool?.toolNumber
+        }}&lt;/span&gt;
+        &lt;span class&#x3D;&quot;text-sm font-semibold text-tms-neutral-600&quot;
+          &gt;tool number&lt;/span
+        &gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;form class&#x3D;&quot;grid grid-cols-3 gap-4&quot;&gt;
+      &lt;app-input
+        [control]&#x3D;&quot;formGroup.controls.serialNumber&quot;
+        label&#x3D;&quot;Tools Serial Number&quot;
+        placeholder&#x3D;&quot;input&quot;
+      &gt;&lt;/app-input&gt;
+      &lt;app-input
+        [control]&#x3D;&quot;formGroup.controls.keyNumber&quot;
+        label&#x3D;&quot;Tools Key Number&quot;
+        placeholder&#x3D;&quot;input&quot;
+      &gt;&lt;/app-input&gt;
+      &lt;app-input
+        [control]&#x3D;&quot;formGroup.controls.model&quot;
+        label&#x3D;&quot;Model&quot;
+        placeholder&#x3D;&quot;input&quot;
+      &gt;&lt;/app-input&gt;
+      &lt;app-input
+        [control]&#x3D;&quot;formGroup.controls.location&quot;
+        label&#x3D;&quot;Location&quot;
+        placeholder&#x3D;&quot;input&quot;
+      &gt;&lt;/app-input&gt;
+      &lt;app-input
+        [control]&#x3D;&quot;formGroup.controls.manufacture&quot;
+        label&#x3D;&quot;Manufacture&quot;
+        placeholder&#x3D;&quot;input&quot;
+      &gt;&lt;/app-input&gt;
+      &lt;ng-container *ngrxLet&#x3D;&quot;this.storeState$ | ngrxPush as _storeState&quot;&gt;
+        &lt;div class&#x3D;&quot;flex flex-col&quot;&gt;
+          &lt;app-dropdown
+            id&#x3D;&quot;editStore&quot;
+            name&#x3D;&quot;editStore&quot;
+            [control]&#x3D;&quot;formGroup.controls.store&quot;
+            [dropdowns]&#x3D;&quot;_storeState.storeListSelection&quot;
+            label&#x3D;&quot;Store&quot;
+            [validator]&#x3D;&quot;true&quot;
+            &gt;&lt;/app-dropdown&gt;
+          &lt;!-- &lt;span class&#x3D;&quot;text-xs&quot;&gt;current store : {{_masterDataState.selectedTool?.store}}&lt;/span&gt; --&gt;
+        &lt;/div&gt;
+        
+      &lt;/ng-container&gt;
+
+      &lt;ng-container *ngrxLet&#x3D;&quot;this.statusState$ | ngrxPush as _statusState&quot;&gt;
+        &lt;div class&#x3D;&quot;flex flex-col&quot;&gt;
+          &lt;app-dropdown
+            id&#x3D;&quot;editStatus&quot;
+            name&#x3D;&quot;editStatus&quot;
+            [control]&#x3D;&quot;formGroup.controls.status&quot;
+            [dropdowns]&#x3D;&quot;_statusState.statusListSelection&quot;
+            label&#x3D;&quot;Status&quot;
+            [validator]&#x3D;&quot;true&quot;
+          &gt;&lt;/app-dropdown&gt;
+          &lt;!-- &lt;span class&#x3D;&quot;text-xs&quot;&gt;current store : {{_masterDataState.selectedTool?.status}}&lt;/span&gt; --&gt;
+        &lt;/div&gt;
+      &lt;/ng-container&gt;
+      &lt;!-- &lt;app-dropdown label&#x3D;&quot;Category&quot; [control]&#x3D;&quot;formGroup.controls.category&quot; [dropdowns]&#x3D;&quot;categoryList&quot;&gt;&lt;/app-dropdown&gt; --&gt;
+    &lt;/form&gt;
+    &lt;div class&#x3D;&quot;flex justify-end w-full mt-4&quot;&gt;
+      &lt;app-button
+        (click)&#x3D;&quot;submit()&quot;
+        color&#x3D;&quot;success&quot;
+        [disableTerm]&#x3D;&quot;formGroup.invalid || isFieldUpdated()&quot;
+        size&#x3D;&quot;large&quot;
+        &gt;{{isFieldUpdated()?&#x27;No Data Changed&#x27;:&#x27;Submit Variant&#x27;}}
+      &lt;/app-button&gt;
+    &lt;/div&gt;
+  &lt;/app-modal&gt;
+&lt;/ng-container&gt;
+</code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="styleData">
+                <p class="comment">
+                    <code>./edit-tool-master-modal.component.css</code>
+                </p>
+                <pre class="line-numbers"><code class="language-scss"></code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="tree">
+        <div id="tree-container"></div>
+        <div class="tree-legend">
+            <div class="title">
+                <b>Legend</b>
+            </div>
+            <div>
+                <div class="color htmlelement"></div><span>Html element</span>
+            </div>
+            <div>
+                <div class="color component"></div><span>Component</span>
+            </div>
+            <div>
+                <div class="color directive"></div><span>Html element with directive</span>
+            </div>
+        </div>
+    </div>
+
+    
+</div>
+
+<script src="../js/libs/vis.min.js"></script>
+<script src="../js/libs/htmlparser.js"></script>
+<script src="../js/libs/deep-iterator.js"></script>
+<script>
+        var COMPONENT_TEMPLATE = '<div><ng-container *ngrxLet="this.masterDataState$ | ngrxPush as _masterDataState">  <app-modal    (modaltoClose)="resetForm()"    size="7xl"    title="Edit Tools"    idSelector="editTools"  >    <div class="flex flex-row gap-8 items-center justify-center mb-10">      <qrcode        [qrdata]="_masterDataState.selectedTool?.toolNumber"        [ariaLabel]="\'QR Code image with the following content...\'"        [cssClass]="\'center\'"        [colorDark]="\'#000000ff\'"        [colorLight]="\'#ffffffff\'"        [elementType]="\'canvas\'"        [errorCorrectionLevel]="\'M\'"        [imageSrc]="\'./assets/images/tms-mini-logo.png\'"        [imageHeight]="25"        [imageWidth]="25"        [scale]="1"        [title]="\'Tool number\'"        [width]="100"        [allowEmptyString]="true"        class="pr-6 border-r-4 border-tms-blue-600"      ></qrcode>      <div class="flex flex-col items-center">        <span class="text-3xl font-bold text-tms-blue-600">{{          _masterDataState.selectedTool?.partNumber        }}</span>        <span class="text-sm font-semibold text-tms-neutral-600"          >part number</span        >      </div>      <div class="flex flex-col items-center">        <span class="text-3xl font-bold text-tms-blue-600">{{          _masterDataState.selectedTool?.toolNumber        }}</span>        <span class="text-sm font-semibold text-tms-neutral-600"          >tool number</span        >      </div>    </div>    <form class="grid grid-cols-3 gap-4">      <app-input        [control]="formGroup.controls.serialNumber"        label="Tools Serial Number"        placeholder="input"      ></app-input>      <app-input        [control]="formGroup.controls.keyNumber"        label="Tools Key Number"        placeholder="input"      ></app-input>      <app-input        [control]="formGroup.controls.model"        label="Model"        placeholder="input"      ></app-input>      <app-input        [control]="formGroup.controls.location"        label="Location"        placeholder="input"      ></app-input>      <app-input        [control]="formGroup.controls.manufacture"        label="Manufacture"        placeholder="input"      ></app-input>      <ng-container *ngrxLet="this.storeState$ | ngrxPush as _storeState">        <div class="flex flex-col">          <app-dropdown            id="editStore"            name="editStore"            [control]="formGroup.controls.store"            [dropdowns]="_storeState.storeListSelection"            label="Store"            [validator]="true"            ></app-dropdown>          <!-- <span class="text-xs">current store : {{_masterDataState.selectedTool?.store}}</span> -->        </div>              </ng-container>      <ng-container *ngrxLet="this.statusState$ | ngrxPush as _statusState">        <div class="flex flex-col">          <app-dropdown            id="editStatus"            name="editStatus"            [control]="formGroup.controls.status"            [dropdowns]="_statusState.statusListSelection"            label="Status"            [validator]="true"          ></app-dropdown>          <!-- <span class="text-xs">current store : {{_masterDataState.selectedTool?.status}}</span> -->        </div>      </ng-container>      <!-- <app-dropdown label="Category" [control]="formGroup.controls.category" [dropdowns]="categoryList"></app-dropdown> -->    </form>    <div class="flex justify-end w-full mt-4">      <app-button        (click)="submit()"        color="success"        [disableTerm]="formGroup.invalid || isFieldUpdated()"        size="large"        >{{isFieldUpdated()?\'No Data Changed\':\'Submit Variant\'}}      </app-button>    </div>  </app-modal></ng-container></div>'
+    var COMPONENTS = [{'name': 'AccordionComponent', 'selector': 'app-accordion'},{'name': 'AccordionItemComponent', 'selector': 'app-accordion-item'},{'name': 'AddEffectivityModalComponent', 'selector': 'app-add-effectivity-modal'},{'name': 'AddEquipmentModalComponent', 'selector': 'app-add-equipment-modal'},{'name': 'AddStoreModalComponent', 'selector': 'app-add-store-modal'},{'name': 'AddToolMasterModalComponent', 'selector': 'app-add-tool-master-modal'},{'name': 'AddToolsByPnModalComponent', 'selector': 'app-add-tools-by-pn-modal'},{'name': 'AlertComponent', 'selector': 'app-alert'},{'name': 'AppComponent', 'selector': 'app-root'},{'name': 'BookingConfirmModalComponent', 'selector': 'app-booking-confirm-modal'},{'name': 'BookingListComponent', 'selector': 'app-booking-list'},{'name': 'BorrowingListComponent', 'selector': 'app-borrowing-list'},{'name': 'ButtonComponent', 'selector': 'app-button'},{'name': 'ButtonToggleComponent', 'selector': 'app-button-toggle'},{'name': 'CheckoutModalComponent', 'selector': 'app-checkout-modal'},{'name': 'ChipComponent', 'selector': 'app-chip[text]'},{'name': 'ConfirmationModalComponent', 'selector': 'app-confirmation-modal'},{'name': 'DashboardComponent', 'selector': 'app-dashboard'},{'name': 'DetailPmiModalComponent', 'selector': 'app-detail-pmi-modal'},{'name': 'DetailToolsSearchComponent', 'selector': 'app-detail-tools-search'},{'name': 'DropdownComponent', 'selector': 'app-dropdown'},{'name': 'EditEquipmentModalComponent', 'selector': 'app-edit-equipment-modal'},{'name': 'EditPmiModalComponent', 'selector': 'app-edit-pmi-modal'},{'name': 'EditStoreModalComponent', 'selector': 'app-edit-store-modal'},{'name': 'EditToolMasterModalComponent', 'selector': 'app-edit-tool-master-modal'},{'name': 'FooterPaginationComponent', 'selector': 'app-footer-pagination'},{'name': 'HeaderbarComponent', 'selector': 'app-headerbar'},{'name': 'HomeComponent', 'selector': 'app-home'},{'name': 'ImteComponent', 'selector': 'app-imte'},{'name': 'ImteDashboardComponent', 'selector': 'app-imte-dashboard'},{'name': 'ImteDataComponent', 'selector': 'app-imte-data'},{'name': 'ImteToolsSearchResultComponent', 'selector': 'app-imte-tools-search-result[tool]'},{'name': 'InputComponent', 'selector': 'app-input'},{'name': 'InputPasswordModalComponent', 'selector': 'app-input-password-modal'},{'name': 'InputTransitPasswordModalComponent', 'selector': 'app-input-transit-password-modal'},{'name': 'LoadingComponent', 'selector': 'app-loading'},{'name': 'MainComponent', 'selector': 'app-main'},{'name': 'MasterDataComponent', 'selector': 'app-master-data'},{'name': 'MasterDataManagementComponent', 'selector': 'app-master-data-management'},{'name': 'MasterDataManagementDashboardComponent', 'selector': 'app-master-data-management-dashboard'},{'name': 'MasterToolCardComponent', 'selector': 'app-master-tool-card'},{'name': 'ModalComponent', 'selector': 'app-modal[title][idSelector]'},{'name': 'NoDataComponent', 'selector': 'app-no-data'},{'name': 'NotAuthorizedTemplateGuard', 'selector': 'app-not-authorized'},{'name': 'PersonnelModalComponent', 'selector': 'app-personnel-modal'},{'name': 'PmiComponent', 'selector': 'app-pmi'},{'name': 'PmiDashboardComponent', 'selector': 'app-pmi-dashboard'},{'name': 'PmiDataComponent', 'selector': 'app-pmi-data'},{'name': 'PrintTransactionComponent', 'selector': 'app-print-transaction'},{'name': 'RadioButtonComponent', 'selector': 'app-radio-button'},{'name': 'SelectComponent', 'selector': 'app-select'},{'name': 'SidebarComponent', 'selector': 'app-sidebar'},{'name': 'StepperComponent', 'selector': 'app-stepper'},{'name': 'StepperContentComponent', 'selector': 'app-stepper-content[title][id][icon]'},{'name': 'TabComponent', 'selector': 'app-tab'},{'name': 'TabItemComponent', 'selector': 'app-tab-item'},{'name': 'TableComponent', 'selector': 'app-table'},{'name': 'ToolCardComponent', 'selector': 'app-tool-card'},{'name': 'ToolsCardBookingComponent', 'selector': 'app-tools-card-booking'},{'name': 'ToolsCardBorrowingComponent', 'selector': 'app-tools-card-borrowing'},{'name': 'ToolsDataComponent', 'selector': 'app-tools-data'},{'name': 'ToolsHangarSearchResultComponent', 'selector': 'app-tools-hangar-search-result[tool]'},{'name': 'TooltipComponent', 'selector': 'tooltip'},{'name': 'TzEquipmentSearchResultComponent', 'selector': 'app-tz-equipment-search-result[equipment]'},{'name': 'UploadDocumentModalComponent', 'selector': 'app-upload-document-modal'},{'name': 'WelcomeComponent', 'selector': 'app-welcome'}];
+    var DIRECTIVES = [{'name': 'DynamicAccordionsDirective', 'selector': '[dynamic-accordions]'},{'name': 'DynamicTabsDirective', 'selector': '[dynamic-tabs]'},{'name': 'StepperDirective', 'selector': '[dynamic-steppers]'},{'name': 'TooltipDirective', 'selector': '[tooltip]'}];
+    var ACTUAL_COMPONENT = {'name': 'EditToolMasterModalComponent'};
+</script>
+<script src="../js/tree.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                   </div><div class="search-results">
+    <div class="has-results">
+        <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+        <ul class="search-results-list"></ul>
+    </div>
+    <div class="no-results">
+        <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+    </div>
+</div>
+</div>
+               <!-- END CONTENT -->
+           </div>
+       </div>
+
+          <label class="dark-mode-switch">
+               <input type="checkbox">
+               <span class="slider">
+                    <svg class="slider-icon" viewBox="0 0 24 24" fill="none" height="20" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="20" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+                    </svg>
+               </span>
+          </label>
+
+       <script>
+            var COMPODOC_CURRENT_PAGE_DEPTH = 1;
+            var COMPODOC_CURRENT_PAGE_CONTEXT = 'component';
+            var COMPODOC_CURRENT_PAGE_URL = 'EditToolMasterModalComponent.html';
+            var MAX_SEARCH_RESULTS = 15;
+       </script>
+
+       <script src="../js/libs/custom-elements.min.js"></script>
+       <script src="../js/libs/lit-html.js"></script>
+
+       <script src="../js/menu-wc.js" defer></script>
+       <script nomodule src="../js/menu-wc_es5.js" defer></script>
+
+       <script src="../js/libs/bootstrap-native.js"></script>
+
+       <script src="../js/libs/es6-shim.min.js"></script>
+       <script src="../js/libs/EventDispatcher.js"></script>
+       <script src="../js/libs/promise.min.js"></script>
+       <script src="../js/libs/zepto.min.js"></script>
+
+       <script src="../js/compodoc.js"></script>
+
+       <script src="../js/tabs.js"></script>
+       <script src="../js/menu.js"></script>
+       <script src="../js/libs/clipboard.min.js"></script>
+       <script src="../js/libs/prism.js"></script>
+       <script src="../js/sourceCode.js"></script>
+          <script src="../js/search/search.js"></script>
+          <script src="../js/search/lunr.min.js"></script>
+          <script src="../js/search/search-lunr.js"></script>
+          <script src="../js/search/search_index.js"></script>
+       <script src="../js/lazy-load-graphs.js"></script>
+
+
+    </body>
+</html>

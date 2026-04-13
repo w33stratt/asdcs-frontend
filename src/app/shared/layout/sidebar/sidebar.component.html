@@ -1,0 +1,165 @@
+<div
+  class="flex flex-row fixed z-50 shadow-right-dark"
+  (mouseleave)="hideSidebar()"
+  (mouseenter)="showSidebar()"
+  [ngClass]="this.getSidebarCurrentValue() === 'show' ? 'mr-80' : 'mr-16'"
+>
+  <nav
+    [ngClass]="this.getSidebarCurrentValue() !== 'show' ? '' : ''"
+    class="bg-tms-blue-600 w-16 h-full flex flex-col items-center overflow-hidden"
+  >
+    <div
+      class="flex flex-col space-y-1/2 pt-3 justify-between items-center"
+      style="height: 100vh"
+    >
+      <div>
+        <div class="w-10 h-10 relative mb-4 mx-4">
+          <div
+            class="group w-full h-full rounded-md overflow-hidden shadow-inner text-center bg-purple table cursor-pointer"
+          >
+            <!-- <img src="../../../assets/images/avatar.png" alt="lovely avatar" class="object-cover object-center w-full h-full visible" /> -->
+            <div class="object-cover object-center w-full h-full visible">
+              <img class="w-10 h-10" src="/assets/images/em-logo.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <a
+          *ngFor="let route of sidebarRoute; index as i"
+          [routerLink]="route.path"
+        >
+          <div
+            (click)="this.toggleSidebar()"
+            routerLinkActive="border-l-tms-green-400 p-8 w-8 h-8 border-l-8 bg-tms-blue-400 text-tms-blue-500 "
+            [ngClass]="'menu-' + i"
+            [id]="'menu-' + i"
+            class="nav-menu-btn group"
+          >
+            <hero-icon
+              [name]="route.icon"
+              hostDisplay="inlineBlock"
+              type="solid"
+              class="nav-btn-icon h-6 w-6 fill-tms-blue-50 duration-300 group-hover:fill-white group-hover:h-7 group-hover:w-7 text-transparent"
+            ></hero-icon>
+          </div>
+        </a>
+      </div>
+      <div *ngIf="userInfo">
+        <a routerLink="assets/documents/UserGuide_TMS-1.pdf" target="_blank">
+          <div
+            (click)="this.toggleSidebar()"
+            routerLinkActive="border-l-tms-green-400 p-8 w-8 h-8 border-l-8 bg-tms-blue-400 text-tms-blue-500 "
+            tooltip="User Guide"
+            class="hover:bg-tms-green-600 p-8 w-8 h-8 flex flex-col justify-center items-center transition-all group duration-1000"
+          >
+            <hero-icon
+              name="book-open"
+              hostDisplay="inlineBlock"
+              type="solid"
+              class="nav-btn-icon h-6 w-6 fill-tms-blue-50 duration-500 group-hover:fill-tms-green-600 group-hover:bg-tms-green-100 rounded-full group-hover:shadow-tms-green-50 group-hover:text-tms-green-600 group-hover:shadow-right-dark group-hover:h-8 group-hover:w-8 text-transparent"
+            ></hero-icon>
+          </div>
+        </a>
+        <div>
+          <div
+            (click)="this.toggleSidebar()"
+            (click)="onClickLogout()"
+            routerLinkActive="border-l-tms-green-400 p-8 w-7 h-7 border-l-8 bg-slate-100 text-tms-blue-500"
+            class="hover:bg-tms-blue-500 p-8 w-8 h-8 flex flex-col justify-center items-center transition-all group"
+          >
+            <div class="w-10 h-10 relative">
+              <div
+                class="group w-full h-full rounded-full overflow-hidden shadow-inner text-center bg-purple table cursor-pointer"
+              >
+                <span
+                  class="hidden group-hover:table-cell text-tms-neutral-200 font-bold align-middle"
+                  >{{ userInfo!.personalName | transformAcronym }}</span
+                >
+                <img
+                  [src]="
+                    'https://talentlead.gmf-aeroasia.co.id/images/avatar/' +
+                    userInfo!.personalNumber! +
+                    '.jpg'
+                  "
+                  alt="lovely avatar"
+                  class="object-cover object-center w-full h-full visible group-hover:hidden"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sub menu: wrapper -->
+  <div
+    [ngClass]="this.getSidebarCurrentValue() === 'show' ? 'w-64' : 'w-0'"
+    class="bg-tms-neutral-100 bg-pattern-accent bg-top-4 h-full duration-200"
+  >
+    <!-- [@showHide]="this.getSidebarCurrentValue()" -->
+    <div
+      [ngClass]="
+        this.getSidebarCurrentValue() === 'show' ? 'py-4 pr-4 pl-8' : ''
+      "
+      class="flex flex-row justify-between items-center bg-tms-neutral-100"
+    >
+      <span
+        *ngIf="this.getSidebarCurrentValue() === 'show'"
+        class="text-xl font-jakarta font-bold text-tms-blue-800"
+      >
+        {{
+          this.getSidebar().subMenuTitle$.getValue() | transformTitleCase
+        }}</span
+      >
+      <!-- <hero-icon name="arrow-sm-left" hostDisplay="inlineBlock" type="outline" (click)="this.getSidebar().hideSidebar()" class="w-5 h-5 text-tms-blue-800 cursor-pointer hover:bg-tms-neutral-500 hover:rounded-full"></hero-icon> -->
+    </div>
+
+    <!-- Sub menu: container -->
+    <div
+      [ngClass]="this.getSidebarCurrentValue() === 'show' ? 'w-56' : 'w-0'"
+      class="mx-4 pb-20 fleex flex-col h-screen scrollbar overflow-y-auto"
+    >
+      <ng-container *ngFor="let item of subMenu">
+        <!-- <ng-container *ngFor="let _item of item"> -->
+        <!-- Sub menu: title -->
+        <div class="flex flex-row items-center space-x-1 pl-4 mt-4">
+          <hero-icon
+            [name]="item.groupIcon"
+            hostDisplay="inlineBlock"
+            type="outline"
+            class="w-5 h-5 text-tms-blue-800"
+          ></hero-icon>
+          <span class="font-bold text-tms-blue-800">{{ item.groupName }}</span>
+        </div>
+
+        <ng-container *ngFor="let _itemdetails of item.details">
+          <!-- Sub menu: content -->
+          <div class="ml-6 mt-2 flex flex-col items-start space-y-2">
+            <div class="flex flex-row items-center space-x-1">
+              <a
+                [ngClass]="_itemdetails.name"
+                [id]="_itemdetails.name"
+                [routerLink]="_itemdetails.link"
+                class="group"
+              >
+                <span
+                  class="text-tms-blue-800 group-hover:ml-2 group-hover:font-semibold group-hover:text-tms-blue-500 duration-200"
+                  [ngClass]="
+                    this.getSidebarCurrentValue() !== 'show' ? 'hidden' : 'show'
+                  "
+                >
+                  {{ _itemdetails.name | transformTitleCase }}
+                </span>
+              </a>
+            </div>
+          </div>
+          <!-- Sub menu: content -->
+        </ng-container>
+
+        <!-- </ng-container> -->
+      </ng-container>
+    </div>
+    <!-- Sub menu: container -->
+  </div>
+  <!-- Sub menu: wrapper -->
+</div>

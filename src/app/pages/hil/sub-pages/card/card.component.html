@@ -1,0 +1,137 @@
+<ng-container *ngIf="hilState$ | async as hilState">
+  <div
+    class="w-full h-full p-4 max-sm:p-2 max-sm:py-4 rounded-3xl bg-tms-neutral-150"
+  >
+    <!-- Filtering -->
+    <app-filter
+      [selectedModule]="moduleName"
+      (selectedForm)="onGetFilterForm($event)"
+      (isResetConfirmation)="onGetResetConfirmationFromFilterForm($event)"
+      [isAnotherValueExist]="isThereSearchResultValue"
+      [advanceSearchOpen]="modalSearchOpen"
+    ></app-filter>
+
+    <!-- Search Result -->
+    <div class="mx-4 mb-1">
+      <app-search-advance-result
+        [selectedModule]="moduleName"
+        [(searchResult)]="searchResult"
+        (searchResultChange)="onSearchResultChange()"
+      ></app-search-advance-result>
+    </div>
+    <div class="flex items-center justify-between mb-5 mx-4">
+      <div>
+        <span class="text-xs md:text-base lg:text-lg xl:text-lg"
+          >Showing {{ hilState.listHil.length }} of {{ totalAircraftData }}
+          {{ totalAircraftData > 1 ? "Aircrafts" : "Aircraft" }}</span
+        >
+      </div>
+
+      <div
+        class="flex items-center justify-between space-x-2 text-xs md:text-base lg:text-lg xl:text-lg"
+      >
+        <ng-select
+          *ngIf="hilState.listHil.length > 0"
+          class="custom"
+          [items]="sorts"
+          bindLabel="sortByName"
+          bindValue="sortBy"
+          [(ngModel)]="selectedSort.sortBy"
+          (change)="onUpdateSort($event)"
+          placeholder="Sort By"
+        >
+        </ng-select>
+
+        <app-tooltip [tooltipText]="'Export to Excel'">
+          <button
+            (click)="onExport()"
+            class="flex px-3 max-sm:py-2.5 py-1.5 text-white transition-all duration-200 ease-in-out bg-tms-blue-500 rounded-xl hover:bg-tms-blue-600 hover:scale-105"
+          >
+            <span class="hidden sm:block me-2"> Export to Excel </span>
+            <fa-icon [icon]="faPrint"></fa-icon>
+          </button>
+        </app-tooltip>
+        <!-- <app-tooltip [tooltipText]="'Search'">
+          <button
+            (click)="onShowSearchModal()"
+            class="px-3 py-2 text-white transition-all duration-200 ease-in-out bg-tms-blue-500 rounded-3xl hover:bg-tms-blue-600 hover:scale-105"
+          >
+            <fa-icon [icon]="faSearch"></fa-icon>
+          </button>
+        </app-tooltip> -->
+      </div>
+    </div>
+
+    <!-- Card Data Exist -->
+    <ng-container *ngIf="!noDataExist">
+      <!-- <div
+        [class]="
+          hilState.detailHil
+            ? 'grid grid-cols-3 gap-4'
+            : 'grid grid-cols-1 gap-4'
+        "
+      > -->
+      <div
+        [class]="
+          hilState.detailHil
+            ? 'grid sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-3 gap-4'
+            : ''
+        "
+      >
+        <!-- app-card component -->
+        <app-cardview-hil></app-cardview-hil>
+        <!-- detail card -->
+        <app-detail-card-hil
+          [@fadeInOut]
+          *ngIf="hilState.detailHil"
+          [detailData]="hilState.detailHil"
+          [listFollowOnData]="hilState.listFollowOn"
+          (closeDetail)="closeDetail()"
+          class="max-sm:col-span-1 md:col-span-2 lg:col-span-2 xl:col-span-2 hidden sm:block"
+        ></app-detail-card-hil>
+
+        <!-- load more button -->
+        <div *ngIf="isLoadMore" class="flex justify-center mt-6 mb-10">
+          <div class="flex flex-col items-center gap-1">
+            <button
+              (click)="loadMoreData()"
+              type="button"
+              class="px-2 py-2 text-center text-black transition-all duration-200 ease-in-out rounded-full w-fit hover:bg-slate-600 hover:text-white"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-8 h-8 mt-4 transition-all duration-200 ease-in-out animate-bounce"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-11a1 1 0 10-2 0v3.586L7.707 9.293a1 1 0 00-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 10.586V7z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+            </button>
+
+            <span class="font-medium">Load More</span>
+          </div>
+        </div>
+      </div>
+    </ng-container>
+
+    <!-- No Data Exist -->
+    <ng-container *ngIf="noDataExist">
+      <div class="">
+        <img
+          class="mx-auto mt-14"
+          src="../../../assets/images/No_data.svg"
+          width="600px"
+          height="600px"
+        />
+      </div>
+    </ng-container>
+  </div>
+  <app-search-advance-modal
+    [(modalOpen)]="modalSearchOpen"
+    (searchForm)="onGetSearchForm($event)"
+  ></app-search-advance-modal>
+</ng-container>

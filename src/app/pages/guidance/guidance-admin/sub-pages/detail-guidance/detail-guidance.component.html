@@ -1,0 +1,88 @@
+<div class="p-4 mx-4 mb-5 bg-tms-neutral-150 rounded-xl">
+  <div class="grid grid-cols-3 gap-2 mb-3 place-content-center items-center">
+    <div class="flex place-content-start">
+      <app-tooltip [tooltipText]="'Back'">
+        <button
+          *ngIf="!isEditActive"
+          [routerLink]="['/guidance-application/manage']"
+          type="button"
+          class="text-white bg-tms-blue-600 hover:bg-tms-blue-400 border border-[#006298] rounded-lg max-sm:text-xs text-sm max-sm:py-1.5 max-sm:px-1.5 px-3 py-2 text-center inline-flex items-center mb-2 max-sm:gap-1 gap-2"
+        >
+          <hero-icon name="chevron-left" class="w-4"></hero-icon>
+          <span class="hidden md:block"> Back </span>
+        </button>
+      </app-tooltip>
+
+      <app-tooltip [tooltipText]="'Cancel'">
+        <button
+          *ngIf="isEditActive"
+          (click)="toggleEditDeactive()"
+          type="button"
+          class="inline-flex items-center max-sm:gap-1 gap-2 px-3 py-2 mb-2 text-sm text-center text-white bg-red-700 rounded-lg hover:bg-red-500"
+        >
+          <hero-icon name="chevron-left" class="w-4"></hero-icon>
+          Cancel
+        </button>
+      </app-tooltip>
+    </div>
+    <div class="flex flex-col items-center place-content-center">
+      <span class="text-xl max-sm:text-sm"
+        >{{ isEditActive ? "Edit" : "Detail" }} Guidance</span
+      >
+    </div>
+    <div *ngIf="!isLoadingPage">
+      <div *ngIf="!isLoadingBtn" class="flex gap-2 place-content-end">
+        <app-tooltip [tooltipText]="'Delete'">
+          <button
+            *ngIf="!isEditActive"
+            (click)="deleteGuidance(detailGuidance.uniqueId)"
+            type="button"
+            class="inline-flex items-center max-sm:gap-1 gap-2 max-sm:py-1.5 max-sm:px-1.5 px-3 py-2 mb-2 text-sm text-center text-white bg-red-700 rounded-lg hover:bg-red-500"
+          >
+            <hero-icon name="x-circle" class="w-4"></hero-icon>
+            <span class="hidden md:block"> Delete </span>
+          </button>
+        </app-tooltip>
+        <app-tooltip [tooltipText]="'Edit'">
+          <button
+            *ngIf="!isEditActive"
+            (click)="toggleEditActive()"
+            type="button"
+            class="inline-flex items-center max-sm:gap-1 gap-2 max-sm:py-1.5 max-sm:px-1.5 px-3 py-2 mb-2 text-sm text-center text-white rounded-lg bg-tms-blue-600 hover:bg-tms-blue-400"
+          >
+            <hero-icon name="pencil" class="w-4"></hero-icon>
+            <span class="hidden md:block"> Edit </span>
+          </button>
+        </app-tooltip>
+
+        <app-tooltip [tooltipText]="'Confirm'">
+          <button
+            *ngIf="isEditActive"
+            (click)="editGuidance()"
+            type="button"
+            class="inline-flex items-center gap-2 px-3 py-2 mb-2 text-sm text-center text-white rounded-lg bg-tms-blue-600 hover:bg-tms-blue-400"
+          >
+            <hero-icon name="check-circle" class="w-4"></hero-icon>
+            Confirm
+          </button>
+        </app-tooltip>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="!this.detailGuidance" class="flex justify-center w-full h-screen">
+    <img
+      class="mx-auto mt-14"
+      src="../../../assets/images/No_data.svg"
+      width="600px"
+      height="600px"
+    />
+  </div>
+
+  <app-input-guidance
+    *ngIf="!isLoadingPage"
+    [data]="detailGuidance"
+    [isEnable]="isEditActive"
+  >
+  </app-input-guidance>
+</div>

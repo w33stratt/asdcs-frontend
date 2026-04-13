@@ -1,0 +1,17 @@
+<div class="grid mb-4">
+  <div
+    [ngClass]="highlight ? 'bg-yellow-500 text-white' : 'bg-white text-black'"
+    class="grid grid-rows-1 p-3 text-center duration-200 rounded-t-xl"
+  >
+    <span class="font-bold">{{ title }}</span>
+  </div>
+  <div
+    *ngIf="subTitle"
+    class="grid grid-rows-1 py-2 text-center border-gray-600 border-x"
+  >
+    <span class="font-normal">{{ subTitle }}</span>
+  </div>
+  <div class="border border-gray-600 rounded-b-xl bg-tms-neutral-150">
+    <ng-content></ng-content>
+  </div>
+</div>

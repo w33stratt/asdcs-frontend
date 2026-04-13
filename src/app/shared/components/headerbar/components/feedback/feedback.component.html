@@ -1,0 +1,72 @@
+<app-modal
+  size="md"
+  title="Feedback From Application"
+  idSelector="feedbackModal"
+  [modalOpen]="modalOpen"
+  (modalOpenChange)="modalChange($event)"
+  *ngIf="modalOpen"
+>
+  <div class="flex justify-center">
+    <img [src]="feedbackSvg" />
+  </div>
+
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <div class="mb-4">
+      <label for="date" class="block mb-2 text-sm text-gray-800"
+        >Give your rating</label
+      >
+      <div class="flex flex-row gap-2 justify-center">
+        <div
+          *ngFor="let rate of rates; let i = index"
+          class="flex items-center cursor-pointer"
+          (click)="onClickRate(i, rate)"
+        >
+          <fa-icon
+            [icon]="star"
+            [class.text-tms-warning-500]="rate === true"
+            class="text-gray-400 lg:text-3xl max-lg:text-2xl lg:mr-3 max-lg:mr-2"
+          ></fa-icon>
+        </div>
+      </div>
+    </div>
+    <div class="">
+      <label for="date" class="block mb-2 text-sm text-gray-800"
+        >Feedback will help us improve the app<span class="text-red-600">
+          *</span
+        ></label
+      >
+      <textarea
+        id="feedback"
+        formControlName="feedback"
+        class="bg-neutral-100 border border-tms-blue-400 text-gray-900 text-sm rounded-xl focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+        placeholder="please fill this..."
+      >
+      </textarea>
+      <div *ngIf="!feedback?.valid && (feedback?.dirty || feedback?.touched)">
+        <small
+          class="text-red-800"
+          [hidden]="!feedback?.errors?.[masterFormEnum.REQUIRED]"
+        >
+          {{ masterEnum.FEEDBACK_IS_REQUIRED }}
+        </small>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-2 gap-3 mt-6">
+      <button
+        type="button"
+        (click)="modalChange()"
+        class="text-tms-error-750 border border-tms-error-750 hover:bg-tms-error-50 focus:ring-4 focus:outline-none focus:ring-tms-error-750 font-medium rounded-xl text-sm w-full sm:w-auto px-5 py-2.5 text-center"
+      >
+        {{ masterEnum.CANCEL }}
+      </button>
+      <button
+        type="submit"
+        [disabled]="form.invalid"
+        class="text-white bg-tms-blue-550 hover:bg-tms-blue-600 focus:ring-4 focus:outline-none focus:ring-tms-blue-300 font-medium rounded-xl text-sm w-full sm:w-auto px-5 py-2.5 text-center disabled:bg-neutral-300"
+      >
+        {{ masterEnum.CONFIRM }}
+      </button>
+    </div>
+  </form>
+</app-modal>

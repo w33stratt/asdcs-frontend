@@ -1,0 +1,46 @@
+<div
+  class="floating-button flex fixed border-r hover:cursor-pointer w-12 h-12 bg-tms-blue-600 hover:bg-tms-blue-700"
+  (click)="onFeedBackModalShow()"
+>
+  <hero-icon name="chat" class="text-tms-white h-8 w-8"></hero-icon>
+</div>
+
+<app-modal
+  (modaltoClose)="resetForm()"
+  size="lg"
+  title="Give Your Feedback"
+  idSelector="feedBack"
+>
+  <div class="mb-5 w-full text-center">
+    <label
+      class="form-label inline-block text-gray-800 font-bold after:content-['*'] after:ml-1 after:text-red-500"
+      >Rate your experience</label
+    >
+    <star-rating
+      [value]="5"
+      [totalstars]="5"
+      checkedcolor="#FFC058"
+      uncheckedcolor="#B8B8B8"
+      size="48px"
+      (rate)="onRatingChange($event.newValue)"
+    ></star-rating>
+  </div>
+  <div class="mb-5 w-full text-center">
+    <label
+      class="form-label inline-block mb-2 text-gray-800 font-bold after:content-['*'] after:ml-1 after:text-red-500"
+      >Write Your Feedback to Improve Tools Management System features</label
+    >
+    <textarea
+      [formControl]="feedbackForm.controls.review_text"
+      class="peer block text-sm w-full rounded border-1 bg-transparent py-[1.5] px-3 leading-[1.6] outline-none transition-all duration-200 ease-linear border-dbx-blue-500 placeholder:text-sm placeholder:opacity-75"
+      rows="4"
+      placeholder="This form is for providing feedback about how our features can be improved or reporting bug"
+    ></textarea>
+  </div>
+
+  <div class="flex justify-end">
+    <app-button (click)="onReviewSubmitted()" size="medium" icon="check-circle"
+      >Submit</app-button
+    >
+  </div>
+</app-modal>

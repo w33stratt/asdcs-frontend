@@ -1,0 +1,3403 @@
+<!doctype html>
+<html class="no-js" lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>tms-frontend</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+	   <link rel="stylesheet" href="../styles/style.css">
+        <link rel="stylesheet" href="../styles/dark.css">
+    </head>
+    <body>
+
+        <div class="navbar navbar-default navbar-fixed-top d-block d-sm-none">
+            <a href="../" class="navbar-brand">tms-frontend</a>
+            <button type="button" class="btn btn-default btn-menu ion-ios-menu" id="btn-menu"></button>
+        </div>
+
+        <div class="xs-menu menu" id="mobile-menu">
+                <div id="book-search-input" role="search"><input type="text" placeholder="Type to search"></div>            <compodoc-menu></compodoc-menu>
+        </div>
+
+        <div class="container-fluid main">
+           <div class="row main">
+               <div class="hidden-xs menu">
+                   <compodoc-menu mode="normal"></compodoc-menu>
+               </div>
+               <!-- START CONTENT -->
+               <div class="content component">
+                   <div class="content-data">
+
+
+
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item">Components</li>
+  <li class="breadcrumb-item"
+  >
+  ToolCardComponent</li>
+</ol>
+
+<ul class="nav nav-tabs" role="tablist">
+        <li class="nav-item">
+            <a href="#info" class="nav-link active"
+                role="tab" id="info-tab" data-bs-toggle="tab" data-link="info">Info</a>
+        </li>
+        <li class="nav-item">
+            <a href="#source" class="nav-link"
+                role="tab" id="source-tab" data-bs-toggle="tab" data-link="source">Source</a>
+        </li>
+        <li class="nav-item">
+            <a href="#templateData" class="nav-link"
+                role="tab" id="templateData-tab" data-bs-toggle="tab" data-link="template">Template</a>
+        </li>
+        <li class="nav-item">
+            <a href="#styleData" class="nav-link"
+                role="tab" id="styleData-tab" data-bs-toggle="tab" data-link="style">Styles</a>
+        </li>
+        <li class="nav-item">
+            <a href="#tree" class="nav-link"
+                role="tab" id="tree-tab" data-bs-toggle="tab" data-link="dom-tree">DOM Tree</a>
+        </li>
+</ul>
+
+<div class="tab-content">
+    <div class="tab-pane fade active in" id="info"><p class="comment">
+    <h3>File</h3>
+</p>
+<p class="comment">
+    <code>src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts</code>
+</p>
+
+
+
+
+    <p class="comment">
+        <h3>Implements</h3>
+    </p>
+    <p class="comment">
+                <code>AfterViewInit</code>
+                <code>OnInit</code>
+                <code>OnDestroy</code>
+    </p>
+
+
+<section data-compodoc="block-metadata">
+    <h3>Metadata</h3>
+    <table class="table table-sm table-hover metadata">
+        <tbody>
+
+
+
+
+
+
+
+
+
+
+
+
+            <tr>
+                <td class="col-md-3">selector</td>
+                <td class="col-md-9"><code>app-tool-card</code></td>
+            </tr>
+
+
+
+            <tr>
+                <td class="col-md-3">styleUrls</td>
+                <td class="col-md-9"><code>./tool-card.component.css</code></td>
+            </tr>
+
+
+
+            <tr>
+                <td class="col-md-3">templateUrl</td>
+                <td class="col-md-9"><code>./tool-card.component.html</code></td>
+            </tr>
+
+
+
+
+
+
+
+
+        </tbody>
+    </table>
+</section>
+
+    <section data-compodoc="block-index">
+    <h3 id="index">Index</h3>
+    <table class="table table-sm table-bordered index-table">
+        <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Properties</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                    <span class="modifier">Private</span>
+                                <a href="#arrayUtil" >arrayUtil</a>
+                            </li>
+                            <li>
+                                <a href="#bookingCartList" >bookingCartList</a>
+                            </li>
+                            <li>
+                                <a href="#editTransitIndex" >editTransitIndex</a>
+                            </li>
+                            <li>
+                                <a href="#formGroup" >formGroup</a>
+                            </li>
+                            <li>
+                                    <span class="modifier">Optional</span>
+                                <a href="#inputPasswordModal" >inputPasswordModal</a>
+                            </li>
+                            <li>
+                                <a href="#isDetailIndex" >isDetailIndex</a>
+                            </li>
+                            <li>
+                                <a href="#items" >items</a>
+                            </li>
+                            <li>
+                                <a href="#largeScale" >largeScale</a>
+                            </li>
+                            <li>
+                                <a href="#logger" >logger</a>
+                            </li>
+                            <li>
+                                <a href="#masterDataManagementState$" >masterDataManagementState$</a>
+                            </li>
+                            <li>
+                                <a href="#personalInformation" >personalInformation</a>
+                            </li>
+                            <li>
+                                    <span class="modifier">Optional</span>
+                                <a href="#personnelModal" >personnelModal</a>
+                            </li>
+                            <li>
+                                <a href="#selectedPersonalTransit" >selectedPersonalTransit</a>
+                            </li>
+                            <li>
+                                <a href="#storeDropdown" >storeDropdown</a>
+                            </li>
+                            <li>
+                                <a href="#storeTransit" >storeTransit</a>
+                            </li>
+                            <li>
+                                <a href="#toggleHistory" >toggleHistory</a>
+                            </li>
+                            <li>
+                                <a href="#toolsDataState$" >toolsDataState$</a>
+                            </li>
+                            <li>
+                                    <span class="modifier">Private</span>
+                                    <span class="modifier">Readonly</span>
+                                <a href="#unsubscribe$" >unsubscribe$</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Methods</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                <a href="#addBook" >addBook</a>
+                            </li>
+                            <li>
+                                <a href="#enableTransit" >enableTransit</a>
+                            </li>
+                            <li>
+                                <a href="#fetchActualBorrowingListCard" >fetchActualBorrowingListCard</a>
+                            </li>
+                            <li>
+                                    <span class="modifier">Async</span>
+                                <a href="#fetchPersonalInformation" >fetchPersonalInformation</a>
+                            </li>
+                            <li>
+                                <a href="#isInBorrowingCart" >isInBorrowingCart</a>
+                            </li>
+                            <li>
+                                <a href="#isOnBorrowingList" >isOnBorrowingList</a>
+                            </li>
+                            <li>
+                                <a href="#ngAfterViewInit" >ngAfterViewInit</a>
+                            </li>
+                            <li>
+                                <a href="#ngOnDestroy" >ngOnDestroy</a>
+                            </li>
+                            <li>
+                                <a href="#ngOnInit" >ngOnInit</a>
+                            </li>
+                            <li>
+                                <a href="#onAddCart" >onAddCart</a>
+                            </li>
+                            <li>
+                                <a href="#onRemoveCart" >onRemoveCart</a>
+                            </li>
+                            <li>
+                                <a href="#onToggleHistory" >onToggleHistory</a>
+                            </li>
+                            <li>
+                                <a href="#onTransitApproved" >onTransitApproved</a>
+                            </li>
+                            <li>
+                                <a href="#openPasswordModal" >openPasswordModal</a>
+                            </li>
+                            <li>
+                                <a href="#showDetail" >showDetail</a>
+                            </li>
+                            <li>
+                                <a href="#showEditTransit" >showEditTransit</a>
+                            </li>
+                            <li>
+                                <a href="#showPersonnelModal" >showPersonnelModal</a>
+                            </li>
+                            <li>
+                                <a href="#statusCardColor" >statusCardColor</a>
+                            </li>
+                            <li>
+                                <a href="#toggleScale" >toggleScale</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Outputs</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                <a href="#counterBook" >counterBook</a>
+                            </li>
+                            <li>
+                                <a href="#counterCart" >counterCart</a>
+                            </li>
+                            <li>
+                                <a href="#refresh" >refresh</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+
+
+        </tbody>
+    </table>
+</section>
+
+    <section data-compodoc="block-constructor">
+    <h3 id="constructor">Constructor</h3>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+<code>constructor(toastr: ToastrService, store: Store, soeService: <a href="../injectables/UserSoeService.html" target="_self">UserSoeService</a>, toolDataService: <a href="../injectables/ToolDataService.html" target="_self">ToolDataService</a>, borrowingCartService: <a href="../injectables/BorrowingListCartService.html" target="_self">BorrowingListCartService</a>)</code>
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="84" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:84</a></div>
+                            </td>
+                        </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                            <div>
+                                    <b>Parameters :</b>
+                                    <table class="params">
+                                        <thead>
+                                            <tr>
+                                                <td>Name</td>
+                                                    <td>Type</td>
+                                                <td>Optional</td>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                        <td>toastr</td>
+                                                  
+                                                        <td>
+                                                                    <code>ToastrService</code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>store</td>
+                                                  
+                                                        <td>
+                                                                    <code>Store</code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>soeService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/UserSoeService.html" target="_self" >UserSoeService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>toolDataService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/ToolDataService.html" target="_self" >ToolDataService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>borrowingCartService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/BorrowingListCartService.html" target="_self" >BorrowingListCartService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                            </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+</section>
+
+
+    <section data-compodoc="block-outputs">
+    <h3 id="outputs">Outputs</h3>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <a name="counterBook"></a>
+                        <b>counterBook</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>EventEmitter</code>
+
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-2" colspan="2">
+                                    <div class="io-line">Defined in <a href="" data-line="37" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:37</a></div>
+                            </td>
+                        </tr>
+            </tbody>
+        </table>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <a name="counterCart"></a>
+                        <b>counterCart</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>EventEmitter</code>
+
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-2" colspan="2">
+                                    <div class="io-line">Defined in <a href="" data-line="38" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:38</a></div>
+                            </td>
+                        </tr>
+            </tbody>
+        </table>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <a name="refresh"></a>
+                        <b>refresh</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>EventEmitter</code>
+
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-2" colspan="2">
+                                    <div class="io-line">Defined in <a href="" data-line="39" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:39</a></div>
+                            </td>
+                        </tr>
+            </tbody>
+        </table>
+</section>
+
+
+    <section data-compodoc="block-methods">
+    
+    <h3 id="methods">
+        Methods
+    </h3>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="addBook"></a>
+                    <span class="name">
+                        <span ><b>addBook</b></span>
+                        <a href="#addBook"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>addBook(item: <a href="../interfaces/ToolDataDTO.html" target="_self">ToolDataDTO</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="387"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:387</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>add tools to booking list</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>item</td>
+                                    <td>
+                                                <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="enableTransit"></a>
+                    <span class="name">
+                        <span ><b>enableTransit</b></span>
+                        <a href="#enableTransit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>enableTransit(item: <a href="../interfaces/ToolDataDTO.html" target="_self">ToolDataDTO</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="299"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:299</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>enable tool transit by users unit</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>item</td>
+                                    <td>
+                                                <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean" target="_blank" >boolean</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="fetchActualBorrowingListCard"></a>
+                    <span class="name">
+                        <span ><b>fetchActualBorrowingListCard</b></span>
+                        <a href="#fetchActualBorrowingListCard"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>fetchActualBorrowingListCard()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="128"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:128</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>fetch actual tool status to prevent
+unwanted tools in the checkout list</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="fetchPersonalInformation"></a>
+                    <span class="name">
+                        <span class="modifier">Async</span>
+                        <span ><b>fetchPersonalInformation</b></span>
+                        <a href="#fetchPersonalInformation"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+                    <span class="modifier-icon icon ion-ios-reset"></span>
+                    <code>fetchPersonalInformation(personalNumber: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank">string</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="172"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:172</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>fetch personal information on transit</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>personalNumber</td>
+                                    <td>
+                                                <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>    <code>Promise&lt;void&gt;</code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="isInBorrowingCart"></a>
+                    <span class="name">
+                        <span ><b>isInBorrowingCart</b></span>
+                        <a href="#isInBorrowingCart"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>isInBorrowingCart(tool: <a href="../interfaces/ToolDataDTO.html" target="_self">ToolDataDTO</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="416"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:416</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>check if tool is in the chart when button triggered</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>tool</td>
+                                    <td>
+                                                <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean" target="_blank" >boolean</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="isOnBorrowingList"></a>
+                    <span class="name">
+                        <span ><b>isOnBorrowingList</b></span>
+                        <a href="#isOnBorrowingList"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>isOnBorrowingList(selected: <a href="../interfaces/ToolDataDTO.html" target="_self">ToolDataDTO</a>, borrowingCartList: <a href="../interfaces/BorrowingListItemCartDTO.html" target="_self">BorrowingListItemCartDTO[]</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="214"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:214</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>check if tool is on the list already</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>selected</td>
+                                    <td>
+                                                <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                                <tr>
+                                    <td>borrowingCartList</td>
+                                    <td>
+                                                <code><a href="../interfaces/BorrowingListItemCartDTO.html" target="_self" >BorrowingListItemCartDTO[]</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="../interfaces/BorrowingListItemCartDTO.html" target="_self" >BorrowingListItemCartDTO</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngAfterViewInit"></a>
+                    <span class="name">
+                        <span ><b>ngAfterViewInit</b></span>
+                        <a href="#ngAfterViewInit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngAfterViewInit()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="200"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:200</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>modals settings</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngOnDestroy"></a>
+                    <span class="name">
+                        <span ><b>ngOnDestroy</b></span>
+                        <a href="#ngOnDestroy"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngOnDestroy()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="113"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:113</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>on destroy</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngOnInit"></a>
+                    <span class="name">
+                        <span ><b>ngOnInit</b></span>
+                        <a href="#ngOnInit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngOnInit()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="120"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:120</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>fetch data on init</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="onAddCart"></a>
+                    <span class="name">
+                        <span ><b>onAddCart</b></span>
+                        <a href="#onAddCart"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>onAddCart(item: <a href="../interfaces/ToolDataDTO.html" target="_self">ToolDataDTO</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="438"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:438</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>add item on borrowing list</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>item</td>
+                                    <td>
+                                                <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="onRemoveCart"></a>
+                    <span class="name">
+                        <span ><b>onRemoveCart</b></span>
+                        <a href="#onRemoveCart"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>onRemoveCart(item: <a href="../interfaces/ToolDataDTO.html" target="_self">ToolDataDTO</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="464"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:464</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>remove item in cart</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>item</td>
+                                    <td>
+                                                <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="onToggleHistory"></a>
+                    <span class="name">
+                        <span ><b>onToggleHistory</b></span>
+                        <a href="#onToggleHistory"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>onToggleHistory(toolNumber: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank">string</a>, historyTransaction: <a href="../interfaces/BorrowingListItemCartDTO.html" target="_self">BorrowingListItemCartDTO[]</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="503"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:503</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>toolNumber</td>
+                                    <td>
+                                                <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                                <tr>
+                                    <td>historyTransaction</td>
+                                    <td>
+                                                <code><a href="../interfaces/BorrowingListItemCartDTO.html" target="_self" >BorrowingListItemCartDTO[]</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="onTransitApproved"></a>
+                    <span class="name">
+                        <span ><b>onTransitApproved</b></span>
+                        <a href="#onTransitApproved"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>onTransitApproved(transitPersonal: <a href="../interfaces/PersonalInformation.html" target="_self">PersonalInformation</a>, tool: <a href="../interfaces/ToolDataDTO.html" target="_self">ToolDataDTO</a>, store: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank">string</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="310"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:310</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>submit transit after approved</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>transitPersonal</td>
+                                    <td>
+                                                <code><a href="../interfaces/PersonalInformation.html" target="_self" >PersonalInformation</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                                <tr>
+                                    <td>tool</td>
+                                    <td>
+                                                <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                                <tr>
+                                    <td>store</td>
+                                    <td>
+                                                <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="openPasswordModal"></a>
+                    <span class="name">
+                        <span ><b>openPasswordModal</b></span>
+                        <a href="#openPasswordModal"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>openPasswordModal()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="162"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:162</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>show pasword modal</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="showDetail"></a>
+                    <span class="name">
+                        <span ><b>showDetail</b></span>
+                        <a href="#showDetail"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>showDetail(index: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number" target="_blank">number</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="267"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:267</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>show detail tool by index</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>index</td>
+                                    <td>
+                                                <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number" target="_blank" >number</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="showEditTransit"></a>
+                    <span class="name">
+                        <span ><b>showEditTransit</b></span>
+                        <a href="#showEditTransit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>showEditTransit(index: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number" target="_blank">number</a>, tool: <a href="../interfaces/ToolDataDTO.html" target="_self">ToolDataDTO</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="281"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:281</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>show to edit tool transit</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>index</td>
+                                    <td>
+                                                <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number" target="_blank" >number</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                                <tr>
+                                    <td>tool</td>
+                                    <td>
+                                                <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="showPersonnelModal"></a>
+                    <span class="name">
+                        <span ><b>showPersonnelModal</b></span>
+                        <a href="#showPersonnelModal"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>showPersonnelModal(val: <a href="../interfaces/ToolDataDTO.html" target="_self">ToolDataDTO</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="490"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:490</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>show transit personal modal</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>val</td>
+                                    <td>
+                                                <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="statusCardColor"></a>
+                    <span class="name">
+                        <span ><b>statusCardColor</b></span>
+                        <a href="#statusCardColor"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>statusCardColor(status: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank">string</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="230"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:230</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>change status color</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>status</td>
+                                    <td>
+                                                <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        <p>style</p>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="toggleScale"></a>
+                    <span class="name">
+                        <span ><b>toggleScale</b></span>
+                        <a href="#toggleScale"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>toggleScale()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="499"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:499</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>toggle barcode scale</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+    <section data-compodoc="block-properties">
+    
+    <h3 id="inputs">
+        Properties
+    </h3>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="arrayUtil"></a>
+                    <span class="name">
+                            <span class="modifier">Private</span>
+                        <span ><b>arrayUtil</b></span>
+                        <a href="#arrayUtil"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../classes/ArrayUtil.html" target="_self" >ArrayUtil</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="47" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:47</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="bookingCartList"></a>
+                    <span class="name">
+                        <span ><b>bookingCartList</b></span>
+                        <a href="#bookingCartList"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO[]</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>[]</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="68" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:68</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="editTransitIndex"></a>
+                    <span class="name">
+                        <span ><b>editTransitIndex</b></span>
+                        <a href="#editTransitIndex"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>number | null</code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>null</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="70" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:70</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="formGroup"></a>
+                    <span class="name">
+                        <span ><b>formGroup</b></span>
+                        <a href="#formGroup"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>new FormGroup({
+    inTransitBorrower: new FormControl&lt;string&gt;(&#x27;&#x27;, {
+      validators: [Validators.required],
+    }),
+    personalInformation: new FormControl&lt;PersonalInformation&gt;(undefined, [
+      Validators.required,
+    ]),
+  })</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="77" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:77</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="inputPasswordModal"></a>
+                    <span class="name">
+                            <span class="modifier">Optional</span>
+                        <span ><b>inputPasswordModal</b></span>
+                        <a href="#inputPasswordModal"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>Modal</code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="74" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:74</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="isDetailIndex"></a>
+                    <span class="name">
+                        <span ><b>isDetailIndex</b></span>
+                        <a href="#isDetailIndex"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>number | null</code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>null</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="71" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:71</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="items"></a>
+                    <span class="name">
+                        <span ><b>items</b></span>
+                        <a href="#items"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>[]</code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>[
+    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21,
+  ]</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="56" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:56</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="largeScale"></a>
+                    <span class="name">
+                        <span ><b>largeScale</b></span>
+                        <a href="#largeScale"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean" target="_blank" >boolean</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>false</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="52" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:52</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="logger"></a>
+                    <span class="name">
+                        <span ><b>logger</b></span>
+                        <a href="#logger"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../classes/LoggerService.html" target="_self" >LoggerService</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="41" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:41</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="masterDataManagementState$"></a>
+                    <span class="name">
+                        <span ><b>masterDataManagementState$</b></span>
+                        <a href="#masterDataManagementState$"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/MasterDataManagementFeatureState.html" target="_self" >Observable&lt;MasterDataManagementFeatureState&gt;</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="54" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:54</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="personalInformation"></a>
+                    <span class="name">
+                        <span ><b>personalInformation</b></span>
+                        <a href="#personalInformation"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/PersonalInformation.html" target="_self" >PersonalInformation</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="51" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:51</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="personnelModal"></a>
+                    <span class="name">
+                            <span class="modifier">Optional</span>
+                        <span ><b>personnelModal</b></span>
+                        <a href="#personnelModal"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>Modal</code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="75" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:75</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="selectedPersonalTransit"></a>
+                    <span class="name">
+                        <span ><b>selectedPersonalTransit</b></span>
+                        <a href="#selectedPersonalTransit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/ToolDataDTO.html" target="_self" >ToolDataDTO</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="50" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:50</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="storeDropdown"></a>
+                    <span class="name">
+                        <span ><b>storeDropdown</b></span>
+                        <a href="#storeDropdown"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/SelectionDTO.html" target="_self" >SelectionDTO[]</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>[
+    { id: 0, name: &#x27;H1&#x27; },
+    { id: 1, name: &#x27;H2&#x27; },
+    { id: 2, name: &#x27;H3&#x27; },
+    { id: 3, name: &#x27;H4&#x27; },
+    { id: 4, name: &#x27;H5&#x27; },
+  ]</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="60" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:60</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="storeTransit"></a>
+                    <span class="name">
+                        <span ><b>storeTransit</b></span>
+                        <a href="#storeTransit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>&#x27;&#x27;</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="45" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:45</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="toggleHistory"></a>
+                    <span class="name">
+                        <span ><b>toggleHistory</b></span>
+                        <a href="#toggleHistory"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean" target="_blank" >boolean</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>false</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="43" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:43</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="toolsDataState$"></a>
+                    <span class="name">
+                        <span ><b>toolsDataState$</b></span>
+                        <a href="#toolsDataState$"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/ToolsDataFeatureState.html" target="_self" >Observable&lt;ToolsDataFeatureState&gt;</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="53" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:53</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="unsubscribe$"></a>
+                    <span class="name">
+                            <span class="modifier">Private</span>
+                            <span class="modifier">Readonly</span>
+                        <span ><b>unsubscribe$</b></span>
+                        <a href="#unsubscribe$"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>new Subject()</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="48" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/tool-card/tool-card.component.ts:48</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+</section>
+
+</div>
+
+
+    <div class="tab-pane fade  tab-source-code" id="source">
+        <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import {
+  AfterViewInit,
+  Component,
+  EventEmitter,
+  OnDestroy,
+  OnInit,
+  Output,
+} from &#x27;@angular/core&#x27;;
+import { FormControl, FormGroup, Validators } from &#x27;@angular/forms&#x27;;
+import { Store } from &#x27;@ngrx/store&#x27;;
+import { Modal } from &#x27;flowbite&#x27;;
+import { ToastrService } from &#x27;ngx-toastr&#x27;;
+import { Observable, Subject, debounceTime, map, takeUntil, tap } from &#x27;rxjs&#x27;;
+import { BorrowingListCartService } from &#x27;src/app/core/services/borrowing-list-cart.service&#x27;;
+import { LoggerService } from &#x27;src/app/core/services/logger.service&#x27;;
+import { UserSoeService } from &#x27;src/app/core/services/user.soe.service&#x27;;
+import { ArrayUtil } from &#x27;src/app/core/utils/array.util&#x27;;
+import { MasterDataManagementFeatureState } from &#x27;src/app/pages/master-data-management/states/master-data-management.feature&#x27;;
+import { MasterDataManagementState } from &#x27;src/app/pages/master-data-management/states/master-data-management.selector&#x27;;
+import { PersonalInformation } from &#x27;src/app/shared/layout/sidebar/interfaces/sidebar.interface&#x27;;
+import { SelectionDTO } from &#x27;src/app/shared/reuseable-ui-components/dropdown/interface/selection.dto&#x27;;
+import Swal from &#x27;sweetalert2&#x27;;
+import { BorrowingListItemCartDTO } from &#x27;../../../borrowing-list/dto/borrowing-list-item.dto&#x27;;
+import { UtilityDTO } from &#x27;../../dto/checkout-borrowing.dto&#x27;;
+import { ToolDataDTO, ToolTransitDTO } from &#x27;../../dto/tool-data.dto&#x27;;
+import * as ToolsDataAction from &#x27;../../states/tools-data.action&#x27;;
+import { ToolsDataFeatureState } from &#x27;../../states/tools-data.feature&#x27;;
+import { ToolsDataState } from &#x27;../../states/tools-data.selector&#x27;;
+import { ToolDataService } from &#x27;../../tool-data.service&#x27;;
+
+@Component({
+  selector: &#x27;app-tool-card&#x27;,
+  templateUrl: &#x27;./tool-card.component.html&#x27;,
+  styleUrls: [&#x27;./tool-card.component.css&#x27;],
+})
+export class ToolCardComponent implements AfterViewInit, OnInit, OnDestroy {
+  @Output() counterBook &#x3D; new EventEmitter();
+  @Output() counterCart &#x3D; new EventEmitter();
+  @Output() refresh &#x3D; new EventEmitter();
+
+  logger: LoggerService;
+
+  toggleHistory: boolean &#x3D; false
+
+  storeTransit: string &#x3D; &#x27;&#x27;;
+
+  private arrayUtil: ArrayUtil;
+  private readonly unsubscribe$ &#x3D; new Subject();
+
+  selectedPersonalTransit: ToolDataDTO;
+  personalInformation: PersonalInformation;
+  largeScale: boolean &#x3D; false;
+  toolsDataState$: Observable&lt;ToolsDataFeatureState&gt;;
+  masterDataManagementState$: Observable&lt;MasterDataManagementFeatureState&gt;;
+
+  items &#x3D; [
+    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21,
+  ];
+
+  storeDropdown: SelectionDTO[] &#x3D; [
+    { id: 0, name: &#x27;H1&#x27; },
+    { id: 1, name: &#x27;H2&#x27; },
+    { id: 2, name: &#x27;H3&#x27; },
+    { id: 3, name: &#x27;H4&#x27; },
+    { id: 4, name: &#x27;H5&#x27; },
+  ];
+
+  bookingCartList: ToolDataDTO[] &#x3D; [];
+
+  editTransitIndex: number | null &#x3D; null;
+  isDetailIndex: number | null &#x3D; null;
+
+  //Modal Setting
+  inputPasswordModal?: Modal;
+  personnelModal?: Modal;
+
+  formGroup &#x3D; new FormGroup({
+    inTransitBorrower: new FormControl&lt;string&gt;(&#x27;&#x27;, {
+      validators: [Validators.required],
+    }),
+    personalInformation: new FormControl&lt;PersonalInformation&gt;(undefined, [
+      Validators.required,
+    ]),
+  });
+
+  constructor(
+    private readonly toastr: ToastrService,
+    private readonly store: Store,
+    private readonly soeService: UserSoeService,
+    private readonly toolDataService: ToolDataService,
+    private readonly borrowingCartService: BorrowingListCartService
+  ) {
+    this.masterDataManagementState$ &#x3D; this.store.select(
+      MasterDataManagementState
+    );
+    this.logger &#x3D; new LoggerService(ToolCardComponent.name);
+    this.arrayUtil &#x3D; new ArrayUtil();
+    this.personalInformation &#x3D;
+      this.soeService.getPersonalInformationFromCache();
+    this.toolsDataState$ &#x3D; this.store.select(ToolsDataState);
+    this.formGroup.valueChanges
+      .pipe(debounceTime(650))
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe((val) &#x3D;&gt; {
+        if (this.formGroup.valid) {
+        }
+      });
+  }
+
+  /**
+   * on destroy
+   */
+  ngOnDestroy(): void {
+    this.unsubscribe$.unsubscribe();
+  }
+
+  /**
+   * fetch data on init
+   */
+  ngOnInit(): void {
+    this.fetchActualBorrowingListCard();
+  }
+
+  /**
+   * fetch actual tool status to prevent
+   * unwanted tools in the checkout list
+   */
+  fetchActualBorrowingListCard(): void {
+    // Get Current Borrowing List LocalStorage data
+    const borrowingListCart: BorrowingListItemCartDTO[] &#x3D;
+      this.borrowingCartService.getBorrowingListCart();
+
+    // Map Only idTools
+    const idTools: number[] &#x3D; borrowingListCart.map((item) &#x3D;&gt; item.idTool);
+
+    // Fetch idTools with status is &quot;available&quot;
+    this.toolDataService
+      .checkToolAvailabilityById(idTools)
+      .pipe(map((item) &#x3D;&gt; item.map((val) &#x3D;&gt; val.idTool)))
+      .pipe(takeUntil(this.unsubscribe$))
+      .subscribe((data) &#x3D;&gt; {
+        // Filter borrowing cart from existing localStorage data.
+        const filteredBorrowingCart &#x3D; borrowingListCart.filter(
+          (borrowingCartItem) &#x3D;&gt; data.includes(borrowingCartItem.idTool)
+        );
+
+        // Clear all borrowingCartList localStorage data &amp; state
+        this.borrowingCartService.clearBorrowingListCart();
+        this.store.dispatch(ToolsDataAction.clearBorrowingCartList());
+
+        // Reinitialize data
+        filteredBorrowingCart.forEach((cart) &#x3D;&gt; {
+          this.borrowingCartService.addItemBorrowingListCart(cart);
+          this.store.dispatch(ToolsDataAction.onAddBorrowingCartList(cart));
+        });
+      });
+  }
+
+  /**
+   * show pasword modal
+   */
+  openPasswordModal() {
+    this.fetchPersonalInformation(
+      this.formGroup.controls.inTransitBorrower.value
+    );
+  }
+
+  /**
+   * fetch personal information on transit
+   * @param personalNumber 
+   */
+  async fetchPersonalInformation(personalNumber: string): Promise&lt;void&gt; {
+    this.store.dispatch(ToolsDataAction.clearSelectedBorrower());
+
+    this.soeService
+      .getUserInfo(personalNumber)
+      .then((res) &#x3D;&gt; {
+        this.store.dispatch(ToolsDataAction.onSelectTransitPersonal(res));
+        this.formGroup.controls.personalInformation.patchValue(res);
+
+        const utility: UtilityDTO &#x3D; { utility: &#x27;transit&#x27; };
+        this.store.dispatch(ToolsDataAction.onSelectUtilityPasword(utility));
+        this.inputPasswordModal?.show();
+      })
+      .catch((err) &#x3D;&gt; {
+        Swal.fire(
+          {
+            title: &#x27;Employee Not Found&#x27;,
+            html: &quot;Please try another Personal Number&quot;,
+            // icon: &#x27;error&#x27;,
+            confirmButtonColor: &quot;#1F569D&quot;,
+          })
+        this.store.dispatch(ToolsDataAction.clearSelectedBorrower());
+      });
+  }
+
+  /**
+   * modals settings
+   */
+  ngAfterViewInit(): void {
+    this.inputPasswordModal &#x3D; new Modal(
+      document.getElementById(&#x27;inputPassword&#x27;),
+      {}
+    );
+    this.personnelModal &#x3D; new Modal(document.getElementById(&#x27;personnel&#x27;), {});
+  }
+
+  /**
+   * check if tool is on the list already
+   * @param selected 
+   * @param borrowingCartList 
+   * @returns 
+   */
+  isOnBorrowingList(
+    selected: ToolDataDTO,
+    borrowingCartList: BorrowingListItemCartDTO[]
+  ): BorrowingListItemCartDTO {
+    const foundObject &#x3D; borrowingCartList.find(
+      (item) &#x3D;&gt; item.idTool &#x3D;&#x3D;&#x3D; selected.idTool
+    );
+
+    return foundObject;
+  }
+
+  /**
+   * change status color
+   * @param status 
+   * @returns style
+   */
+  statusCardColor(status: string): string {
+    if (status &#x3D;&#x3D;&#x3D; &#x27;available&#x27;) {
+      return &#x27;border-tms-green-500 bg-tms-green-200 text-tms-green-600&#x27;;
+    }
+
+    if (status &#x3D;&#x3D;&#x3D; &#x27;missing&#x27;) {
+      return &#x27;border-tms-error-700 bg-tms-error-200 text-tms-error-600&#x27;;
+    }
+
+    if (status &#x3D;&#x3D;&#x3D; &#x27;quarantined&#x27;) {
+      return &#x27;border-tms-warning-600 bg-tms-warning-200 text-tms-warning-700&#x27;;
+    }
+
+    if (status &#x3D;&#x3D;&#x3D; &#x27;missing&#x27;) {
+      return &#x27;border-tms-neutral-500 bg-tms-neutral-200 text-tms-neutral-600&#x27;;
+    }
+
+    if (status &#x3D;&#x3D;&#x3D; &#x27;calibration&#x27;) {
+      return &#x27;border-tms-blue-500 bg-tms-blue-200 text-tms-blue-600&#x27;;
+    }
+
+    if (status &#x3D;&#x3D;&#x3D; &#x27;borrowed&#x27;) {
+      return &#x27;border-tms-applegreen-500 bg-tms-applegreen-200 text-tms-applegreen-600&#x27;;
+    }
+
+    // TODO: Broken COlor
+    // if(status &#x3D;&#x3D;&#x3D; &#x27;broken&#x27;) {
+    //   return &#x27;border-tms-neutral-500 bg-tms-neutral-200 text-tms-neutral-600&#x27;
+    // }
+
+    return &#x27;&#x27;;
+  }
+
+  /**
+   * show detail tool by index
+   * @param index 
+   */
+  showDetail(index: number) {
+    if (this.isDetailIndex &#x3D;&#x3D; index) {
+      this.isDetailIndex &#x3D; null;
+    } else {
+      this.isDetailIndex &#x3D; index;
+      this.toggleHistory &#x3D; false;
+    }
+  }
+
+  /**
+   * show to edit tool transit
+   * @param index 
+   * @param tool 
+   */
+  showEditTransit(index: number, tool: ToolDataDTO) {
+    // console.log(&#x27;transit selected&#x27;, tool)
+    if (this.editTransitIndex &#x3D;&#x3D; index) {
+      this.editTransitIndex &#x3D; null;
+    } else {
+      this.editTransitIndex &#x3D; index;
+    }
+
+    this.formGroup.controls.inTransitBorrower.reset();
+
+    this.store.dispatch(ToolsDataAction.onSelectTool(tool as ToolDataDTO));
+  }
+
+  /**
+   * enable tool transit by users unit
+   * @param item 
+   * @returns 
+   */
+  enableTransit(item: ToolDataDTO) {
+    return item.unit!.includes(this.personalInformation.personalUnit) &amp;&amp; item.status &#x3D;&#x3D;&#x3D; &#x27;available&#x27;;
+    // return true
+  }
+
+  /**
+   * submit transit after approved
+   * @param transitPersonal 
+   * @param tool 
+   * @param store 
+   */
+  onTransitApproved(
+    transitPersonal: PersonalInformation,
+    tool: ToolDataDTO,
+    store: string
+  ) {
+    this.logger.log(&#x27;change transit by perrsonnel &#x3D;&gt;&#x27;, transitPersonal);
+    this.logger.log(&#x27;change transit on tool &#x3D;&gt;&#x27;, tool);
+
+    this.formGroup.reset();
+    this.editTransitIndex &#x3D; null;
+    //TODO:edit transit
+
+    const insertTransit: ToolTransitDTO &#x3D; {
+      idTool: tool.idTool,
+      transitOrigin: tool.store,
+      transitDestination: store,
+      transitPersonalName: transitPersonal.personalName,
+      transitPersonalEmail: transitPersonal.personalEmail,
+      transitPersonalUnit: transitPersonal.personalUnit,
+      transitPersonalNumber: transitPersonal.personalNumber,
+      transitCreatedBy:
+        this.personalInformation.personalNumber + &#x27;/&#x27; + this.personalInformation.personalName,
+    };
+    if (tool.store &#x3D;&#x3D;&#x3D; store) {
+      // transit closed
+      this.toolDataService.
+        deleteToolTransit(insertTransit)
+        .pipe(
+          tap({
+            next: (_) &#x3D;&gt; {
+              this.logger.log(&#x27;delete transit &#x3D;&gt;&#x27;, _);
+              this.refresh.emit()
+              this.toastr.success(&#x27;tool transit closed successfully&#x27;, &#x27;Success&#x27;);
+            },
+            error: (err) &#x3D;&gt; {
+              Swal.fire(
+                {
+                  title: &#x27;Something went wrong&#x27;,
+                  html: &quot;Can&#x27;t close transit&quot;,
+                  // icon: &#x27;error&#x27;,
+                  confirmButtonColor: &quot;#1F569D&quot;,
+                })
+            },
+          })
+        )
+        .pipe(takeUntil(this.unsubscribe$))
+        .subscribe();
+    } else {
+      this.toolDataService
+        .updateToolTransit(insertTransit)
+        .pipe(
+          tap({
+            next: (_) &#x3D;&gt; {
+              this.logger.log(&#x27;transit tool &#x3D;&gt;&#x27;, _);
+              this.refresh.emit()
+              this.toastr.success(&#x27;tool transit successfully&#x27;, &#x27;Success&#x27;);
+            },
+            error: (err) &#x3D;&gt; {
+              Swal.fire(
+                {
+                  title: &#x27;Something went wrong&#x27;,
+                  html: &quot;Can&#x27;t input transit&quot;,
+                  // icon: &#x27;error&#x27;,
+                  confirmButtonColor: &quot;#1F569D&quot;,
+                })
+            },
+          })
+        )
+        .pipe(takeUntil(this.unsubscribe$))
+        .subscribe();
+    }
+  }
+
+  /**
+   * add tools to booking list
+   * @param item 
+   */
+  addBook(item: ToolDataDTO) {
+    if (this.bookingCartList.length &gt; 0) {
+      if (this.bookingCartList.indexOf(item) !&#x3D;&#x3D; -1) {
+        Swal.fire({
+          icon: &#x27;warning&#x27;,
+          text: &#x27;The tools has been added to the list&#x27;,
+          showConfirmButton: false,
+          timer: 2000,
+        });
+      } else {
+        this.bookingCartList.push(item);
+
+        this.store.dispatch(
+          ToolsDataAction.onAddBookingCartList(item as ToolDataDTO)
+        );
+      }
+    } else {
+      this.bookingCartList.push(item);
+      this.store.dispatch(
+        ToolsDataAction.onAddBookingCartList(item as ToolDataDTO)
+      );
+    }
+  }
+
+  /**
+   * check if tool is in the chart when button triggered
+   * @param tool 
+   * @returns 
+   */
+  isInBorrowingCart(tool: ToolDataDTO): boolean {
+    const result &#x3D; this.borrowingCartService
+      .getBorrowingListCart()
+      .find((el) &#x3D;&gt; el.idTool &#x3D;&#x3D; tool.idTool);
+
+    if (result) {
+      Swal.fire({
+        icon: &#x27;warning&#x27;,
+        text: &#x27;The tools has been added to the list. See borrowing cart for details&#x27;,
+        showConfirmButton: false,
+        timer: 2000,
+      });
+      return false;
+    } else {
+      return true;
+    }
+  }
+
+  /**
+   * add item on borrowing list
+   * @param item 
+   */
+  onAddCart(item: ToolDataDTO) {
+    const borrowingCartList: BorrowingListItemCartDTO &#x3D; {
+      partNumber: item.partNumber,
+      serialNumber: item.serialNumber,
+      createdBy: this.personalInformation.personalName,
+      toolNumber: item.toolNumber,
+      keyNumber: item.keyNumber,
+      toolDescription: item.toolDescription,
+      store: item.store,
+      personalNumber: this.personalInformation.personalNumber,
+      pickupMethod: &#x27;delivery&#x27;,
+      status: &#x27;borrowed&#x27;,
+      idTool: item.idTool,
+      transactionStore: &#x27;&#x27;
+    };
+
+    this.borrowingCartService.addItemBorrowingListCart(borrowingCartList);
+    this.store.dispatch(
+      ToolsDataAction.onAddBorrowingCartList(borrowingCartList)
+    );
+  }
+
+  /**
+   * remove item in cart
+   * @param item 
+   */
+  onRemoveCart(item: ToolDataDTO) {
+    const borrowingCartList: BorrowingListItemCartDTO &#x3D; {
+      partNumber: item.partNumber,
+      serialNumber: item.serialNumber,
+      createdBy: this.personalInformation.personalName,
+      toolNumber: item.toolNumber,
+      keyNumber: item.keyNumber,
+      toolDescription: item.toolDescription,
+      store: item.store,
+      personalNumber: this.personalInformation.personalNumber,
+      pickupMethod: &#x27;delivery&#x27;,
+      status: &#x27;borrowed&#x27;,
+      idTool: item.idTool,
+      transactionStore: &#x27;&#x27;
+    };
+
+    this.borrowingCartService.removeBorrowingListCart(borrowingCartList);
+    this.store.dispatch(
+      ToolsDataAction.onRemoveBorrowingCartList(borrowingCartList)
+    );
+  }
+
+  /**
+   * show transit personal modal
+   * @param val 
+   */
+  showPersonnelModal(val: ToolDataDTO) {
+    this.personnelModal!.show();
+    this.selectedPersonalTransit &#x3D; val;
+    this.store.dispatch(ToolsDataAction.onSelectTool(val));
+  }
+
+  /**
+   * toggle barcode scale
+   */
+  toggleScale() {
+    this.largeScale &#x3D; !this.largeScale;
+  }
+
+  onToggleHistory(toolNumber: string, historyTransaction: BorrowingListItemCartDTO[]) {
+    this.toggleHistory &#x3D; !this.toggleHistory
+    if (toolNumber !&#x3D;&#x3D; historyTransaction[0]?.toolNumber) {
+      this.logger.log(&#x27;getting history&#x27;)
+      this.toolDataService.
+        getHistoryTransactiond(toolNumber)
+        .pipe(
+          tap({
+            next: (_) &#x3D;&gt; {
+              this.logger.log(&#x27;history transaction &#x3D;&gt;&#x27;, _);
+              this.store.dispatch(ToolsDataAction.clearHistoryTransaction());
+              _.forEach((history) &#x3D;&gt; {
+                this.store.dispatch(ToolsDataAction.onLoadHistoryTransaction(history));
+              });
+            },
+            error: (err) &#x3D;&gt; {
+              Swal.fire(
+                {
+                  title: &#x27;Something went wrong&#x27;,
+                  html: &quot;Can&#x27;t Get History&quot;,
+                  // icon: &#x27;error&#x27;,
+                  confirmButtonColor: &quot;#1F569D&quot;,
+                })
+            },
+          })
+        )
+        .pipe(takeUntil(this.unsubscribe$))
+        .subscribe();
+    }
+  }
+}
+</code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="templateData">
+        <pre class="line-numbers"><code class="language-html">&lt;ng-container *ngrxLet&#x3D;&quot;this.toolsDataState$ | ngrxPush as _toolsDataState&quot;&gt;
+  &lt;ng-container
+    *ngrxLet&#x3D;&quot;
+      this.masterDataManagementState$ | ngrxPush as _masterDataManagementState
+    &quot;
+  &gt;
+    &lt;div
+      *ngIf&#x3D;&quot;_toolsDataState.toolsDataPaginated.data.length &gt; 0; else noData&quot;
+    &gt;
+      &lt;div
+        *ngFor&#x3D;&quot;let item of _toolsDataState.toolsDataPaginated.data; index as i&quot;
+        class&#x3D;&quot;flex flex-col border-b-[1px] border-tms-neutral-300 bg-slate-50 hover:bg-tms-blue-50&quot;
+      &gt;
+        &lt;!-- start of tool main card --&gt;
+        &lt;div
+          [ngClass]&#x3D;&quot;
+            isOnBorrowingList(item, _toolsDataState.borrowingCartList)
+              ? &#x27;bg-tms-blue-100&#x27;
+              : &#x27;&#x27;
+          &quot;
+          class&#x3D;&quot;grid grid-cols-10 px-8 gap-4 items-center&quot;
+        &gt;
+          &lt;div class&#x3D;&quot;flex col-start-1 col-end-2 items-center&quot;&gt;
+            &lt;span
+              [ngClass]&#x3D;&quot;statusCardColor(item.status)&quot;
+              class&#x3D;&quot;rounded-md ml-2 text-center text-sm border-2 font-semibold w-full px-2 h-6&quot;
+              &gt;{{ item.status | titlecase }}&lt;/span
+            &gt;
+          &lt;/div&gt;
+          &lt;div class&#x3D;&quot;flex col-start-2 col-end-3 justify-center items-center&quot;&gt;
+            &lt;span class&#x3D;&quot;text-tms-neutral-700 text-sm w-full p-2&quot;&gt;{{
+              item.toolNumber
+            }}&lt;/span&gt;
+          &lt;/div&gt;
+          &lt;div class&#x3D;&quot;flex col-start-3 col-end-4 justify-center items-center&quot;&gt;
+            &lt;span
+              class&#x3D;&quot;text-tms-neutral-800 text-sm w-full p-2 font-semibold&quot;
+              &gt;{{ item.partNumber }}&lt;/span
+            &gt;
+          &lt;/div&gt;
+          &lt;div class&#x3D;&quot;flex col-start-4 col-end-5 justify-center items-center&quot;&gt;
+            &lt;span class&#x3D;&quot;text-tms-neutral-700 text-sm w-full p-2&quot;&gt;{{
+              item.keyNumber
+            }}&lt;/span&gt;
+          &lt;/div&gt;
+          &lt;div class&#x3D;&quot;flex col-start-5 col-end-7 justify-center items-center&quot;&gt;
+            &lt;span class&#x3D;&quot;w-full text-tms-neutral-700 text-sm p-2&quot;&gt;{{
+              item.toolDescription
+            }}&lt;/span&gt;
+          &lt;/div&gt;
+          &lt;div
+            class&#x3D;&quot;grid grid-cols-2 col-start-7 col-end-8 justify-center items-center whitespace-nowrap&quot;
+          &gt;
+            &lt;span class&#x3D;&quot;text-tms-neutral-700 px-1 text-sm w-full&quot;&gt;{{
+              item.store
+            }}&lt;/span&gt;
+
+            &lt;!-- start of tool transit --&gt;
+            &lt;div class&#x3D;&quot;in-transit flex flex-row relative whitespace-nowrap w-[198px] &quot;&gt;
+              &lt;div
+                *ngIf&#x3D;&quot;editTransitIndex !&#x3D;&#x3D; i&quot;
+                class&#x3D;&quot;flex flex-row justify-between duration-300&quot;
+              &gt;
+                &lt;div
+                  (click)&#x3D;&quot;
+                    enableTransit(item) ? showEditTransit(i, item) : null
+                  &quot;
+                  data-hover&#x3D;&quot;Edit Transit&quot;
+                  [ngClass]&#x3D;&quot;
+                    enableTransit(item) ? &#x27;cursor-pointer hovertext&#x27; : &#x27;&#x27;
+                  &quot;
+                  class&#x3D;&quot;flex w-full&quot;
+                &gt;
+                  &lt;span
+                    *ngIf&#x3D;&quot;!item.transitDestination &amp;&amp; enableTransit(item)&quot;
+                    class&#x3D;&quot;text-tms-neutral-50 group flex items-center justify-center px-2 py-1 text-sm w-full hover:shadow-sm-light hover:shadow-tms-neutral-400 rounded-md bg-tms-neutral-200 hover:bg-tms-green-100 duration-100&quot;
+                    &gt;
+                      &lt;hero-icon
+                        name&#x3D;&quot;pencil&quot;
+                        class&#x3D;&quot;h-4 w-4 cursor-pointer text-tms-neutral-600 duration-100 group-hover:text-tms-green-500 group-hover:h-[17px] group-hover:w-[17px]&quot;
+                      &gt;&lt;/hero-icon&gt;
+                    &lt;/span
+                  &gt;
+                  &lt;span
+                    [ngClass]&#x3D;&quot;item.transitDestination?&#x27;&#x27;:&#x27;h-0 w-0 opacity-0&#x27;&quot;
+                    class&#x3D;&quot;text-tms-neutral-700 flex px-1 text-sm w-full duration-300&quot;
+                    &gt;{{ item.transitDestination }}&lt;/span
+                  &gt;
+                &lt;/div&gt;
+                &lt;div
+                  *ngIf&#x3D;&quot;item.transitDestination&quot;
+                  (click)&#x3D;&quot;showPersonnelModal(item)&quot;
+                  data-hover&#x3D;&quot;View Personnel&quot;
+                  class&#x3D;&quot;flex w-6 hovertext items-center&quot;
+                &gt;
+                  &lt;hero-icon
+                    name&#x3D;&quot;user-circle&quot;
+                    class&#x3D;&quot;h-4 w-4 cursor-pointer text-tms-neutral-400 duration-100 hover:text-tms-green-400 hover:h-[17px] hover:w-[17px]&quot;
+                  &gt;&lt;/hero-icon&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+              &lt;app-input
+              class&#x3D;&quot;pb-1 duration-300&quot;
+              [control]&#x3D;&quot;formGroup.controls.inTransitBorrower&quot;
+              size&#x3D;&quot;p-1 pr-6&quot;
+              *ngIf&#x3D;&quot;editTransitIndex &#x3D;&#x3D;&#x3D; i&quot;
+              label&#x3D;&quot;Personnel Number&quot;
+              inputType&#x3D;&quot;number&quot;
+              (keydown.enter)&#x3D;&quot;openPasswordModal()&quot;
+              &gt;&lt;/app-input&gt;
+              &lt;div
+                *ngIf&#x3D;&quot;editTransitIndex &#x3D;&#x3D;&#x3D; i&quot;
+                (click)&#x3D;&quot;showEditTransit(i, item)&quot;
+                data-hover&#x3D;&quot;Close Transit&quot;
+                class&#x3D;&quot; absolute z-20 top-[25px] -left-6 hovertext duration-300&quot;
+              &gt;
+                &lt;hero-icon
+                  name&#x3D;&quot;x-circle&quot;
+                  class&#x3D;&quot;mb-1 h-5 w-5 cursor-pointer fill-tms-neutral-50 text-tms-neutral-400 duration-300 hover:text-tms-error-500 hover:h-5 hover:w-5&quot;
+                &gt;&lt;/hero-icon&gt;
+              &lt;/div&gt;
+              &lt;!-- &lt;app-dropdown [control]&#x3D;&quot;formGroup.controls.inTransitStore&quot; [dropdowns]&#x3D;&quot;storeDropdown&quot; size&#x3D;&quot;p-1&quot; *ngIf&#x3D;&quot;editTransitIndex &#x3D;&#x3D; i&quot;&gt;&lt;/app-dropdown&gt; --&gt;
+            &lt;/div&gt;
+            &lt;!-- end of tool transit --&gt;
+          &lt;/div&gt;
+          &lt;div class&#x3D;&quot;flex col-start-8 col-end-9 justify-center items-center&quot;&gt;
+            &lt;span 
+              *ngIf&#x3D;&quot;editTransitIndex !&#x3D;&#x3D; i&quot;
+              class&#x3D;&quot;text-tms-neutral-700 text-sm w-full p-2&quot;&gt;{{
+              item.location
+            }}&lt;/span&gt;
+          &lt;/div&gt;
+          &lt;div class&#x3D;&quot;flex col-start-9 col-end-10 items-center&quot;&gt;
+            &lt;span class&#x3D;&quot;text-tms-neutral-700 text-sm p-2&quot;&gt;20-01-2022&lt;/span&gt;
+          &lt;/div&gt;
+          &lt;div
+            class&#x3D;&quot;flex flex-row col-start-10 col-end-12 justify-end items-center&quot;
+          &gt;
+            &lt;!-- start of tool main button --&gt;
+            &lt;div class&#x3D;&quot;w-28 justify-end h-8 items-center flex gap-2&quot;&gt;
+              &lt;div
+                *ngIf&#x3D;&quot;
+                  item.status &#x3D;&#x3D; &#x27;available&#x27; &amp;&amp;
+                  isOnBorrowingList(item, _toolsDataState.borrowingCartList) &#x3D;&#x3D;
+                    null
+                &quot;
+                (click)&#x3D;&quot;onAddCart(item)&quot;
+                data-hover&#x3D;&quot;Add to Cart&quot;
+                class&#x3D;&quot;flex w-6 hovertext items-center p-1&quot;
+              &gt;
+                &lt;hero-icon
+                  name&#x3D;&quot;shopping-cart&quot;
+                  class&#x3D;&quot;h-4 w-4 text-tms-neutral-400 duration-300 cursor-pointer hover:text-tms-green-400 hover:h-5 hover:w-5&quot;
+                &gt;&lt;/hero-icon&gt;
+              &lt;/div&gt;
+              &lt;div
+                *ngIf&#x3D;&quot;
+                  item.status &#x3D;&#x3D; &#x27;available&#x27; &amp;&amp;
+                  isOnBorrowingList(item, _toolsDataState.borrowingCartList)
+                &quot;
+                (click)&#x3D;&quot;onRemoveCart(item)&quot;
+                data-hover&#x3D;&quot;Remove&quot;
+                class&#x3D;&quot;add-cart flex w-6 hovertext items-center p-1&quot;
+              &gt;
+                &lt;hero-icon
+                  name&#x3D;&quot;x-circle&quot;
+                  class&#x3D;&quot;h-4 w-4 text-tms-neutral-400 duration-300 cursor-pointer hover:text-tms-error-400 hover:h-5 hover:w-5&quot;
+                &gt;&lt;/hero-icon&gt;
+              &lt;/div&gt;
+
+              &lt;div
+                *ngIf&#x3D;&quot;item.status &#x3D;&#x3D; &#x27;available&#x27;&quot;
+                (click)&#x3D;&quot;isInBorrowingCart(item) ? onAddCart(item) : null&quot;
+                data-hover&#x3D;&quot;Add to Cart&quot;
+                class&#x3D;&quot;hidden w-6 hovertext items-center p-1&quot;
+              &gt;
+                &lt;!-- class&#x3D;&quot;flex w-6 hovertext items-center p-1&quot; --&gt;
+                &lt;hero-icon
+                  name&#x3D;&quot;inbox-in&quot;
+                  class&#x3D;&quot;h-4 w-4 cursor-pointer text-tms-neutral-400 duration-300 hover:text-tms-blue-500 hover:h-5 hover:w-5&quot;
+                &gt;&lt;/hero-icon&gt;
+              &lt;/div&gt;
+              &lt;div
+                (click)&#x3D;&quot;showDetail(i)&quot;
+                data-hover&#x3D;&quot;Detail&quot;
+                class&#x3D;&quot;flex w-6 hovertext h-6 items-center hover:bg-tms-neutral-800 duration-300 bg-tms-neutral-900 rounded-full border-0 p-1 font-bold text-grey-100&quot;
+              &gt;
+                &lt;hero-icon
+                  [name]&#x3D;&quot;isDetailIndex &#x3D;&#x3D; i ? &#x27;chevron-up&#x27; : &#x27;chevron-down&#x27;&quot;
+                  class&#x3D;&quot;h-4 w-4 cursor-pointer text-white duration-400&quot;
+                &gt;&lt;/hero-icon&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;!-- end of tool main button --&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;!-- end of tool main card --&gt;
+
+        &lt;!-- start of tool detail card --&gt;
+        &lt;div
+          [ngClass]&#x3D;&quot;isDetailIndex &#x3D;&#x3D; i ? &#x27;pt-2 pb-2&#x27; : &#x27;opacity-0&#x27;&quot;
+          class&#x3D;&quot;w-full duration-300 flex justify-between flex-col&quot;
+        &gt;
+          &lt;div
+            *ngIf&#x3D;&quot;isDetailIndex &#x3D;&#x3D; i&quot;
+            class&#x3D;&quot;grid grid-cols-10 px-8 gap-4 items-center w-full&quot;
+          &gt;
+            &lt;!-- &lt;div data-hover&#x3D;&quot;Print Barcode&quot; class&#x3D;&quot;hovertext cursor-pointer&quot;&gt;
+                      &lt;ngx-barcode
+                          [bc-height]&#x3D;&quot;30&quot; 
+                          [bc-margin]&#x3D;&quot;0&quot; 
+                          [bc-margin-right]&#x3D;&quot;0&quot; 
+                          [bc-margin-left]&#x3D;&quot;0&quot; 
+                          [bc-margin-top]&#x3D;&quot;0&quot; 
+                          [bc-margin-bottom]&#x3D;&quot;0&quot; 
+                          bc-value&#x3D;&quot;HGRH412938&quot; 
+                          [bc-width]&#x3D;&quot;1&quot;&gt;
+                      &lt;/ngx-barcode&gt;
+                  &lt;/div&gt; --&gt;
+            &lt;div *ngIf&#x3D;&quot;!toggleHistory&quot; class&#x3D;&quot;flex flex-row col-start-2 col-end-3&quot;&gt;
+              &lt;span
+                class&#x3D;&quot;text-sm font-bold max-sm:text-xs text-tms-neutral-900&quot;
+                &gt;Model:&lt;/span
+              &gt;
+              &lt;span class&#x3D;&quot;text-tms-neutral-700 pl-2 text-sm&quot;&gt;{{
+                item.model
+              }}&lt;/span&gt;
+            &lt;/div&gt;
+
+            &lt;div *ngIf&#x3D;&quot;!toggleHistory&quot; class&#x3D;&quot;flex flex-row col-start-3 col-end-4&quot;&gt;
+              &lt;span
+                class&#x3D;&quot;text-sm font-bold max-sm:text-xs text-tms-neutral-900&quot;
+                &gt;SN:&lt;/span
+              &gt;
+              &lt;span class&#x3D;&quot;text-tms-neutral-700 pl-2 text-sm&quot;&gt;{{
+                item.serialNumber
+              }}&lt;/span&gt;
+            &lt;/div&gt;
+
+            &lt;div *ngIf&#x3D;&quot;!toggleHistory&quot; class&#x3D;&quot;flex flex-row col-start-4 col-end-6&quot;&gt;
+              &lt;span
+                class&#x3D;&quot;text-sm font-bold max-sm:text-xs text-tms-neutral-900&quot;
+                &gt;Manufacture:&lt;/span
+              &gt;
+              &lt;span class&#x3D;&quot;text-tms-neutral-700 pl-2 text-sm&quot;&gt;{{
+                item.manufacture
+              }}&lt;/span&gt;
+            &lt;/div&gt;
+
+            &lt;div
+              class&#x3D;&quot;flex flex-row col-start-6 col-end-11 w-full justify-end items-center gap-2&quot;
+            &gt;
+              &lt;!-- start of barcode --&gt;
+              &lt;div
+                data-hover&#x3D;&quot;Toggle Scale&quot;
+                [ngClass]&#x3D;&quot;largeScale ? &#x27;&#x27; : &#x27;items-center&#x27;&quot;
+                class&#x3D;&quot;hovertext flex flex-row gap-2 cursor-pointer&quot;
+                (click)&#x3D;&quot;toggleScale()&quot;
+              &gt;
+                &lt;ngx-barcode
+                  [bc-height]&#x3D;&quot;largeScale ? 50 : 20&quot;
+                  [bc-margin]&#x3D;&quot;0&quot;
+                  [bc-margin-right]&#x3D;&quot;0&quot;
+                  [bc-margin-left]&#x3D;&quot;0&quot;
+                  [bc-margin-top]&#x3D;&quot;0&quot;
+                  [bc-margin-bottom]&#x3D;&quot;0&quot;
+                  [bc-value]&#x3D;&quot;item.toolNumber&quot;
+                  bc-element-type&#x3D;&quot;img&quot;
+                  [bc-display-value]&#x3D;&quot;largeScale ? true : false&quot;
+                  [bc-width]&#x3D;&quot;largeScale ? 2 : 1&quot;
+                &gt;
+                &lt;/ngx-barcode&gt;
+                &lt;qrcode
+                  [qrdata]&#x3D;&quot;item.toolNumber&quot;
+                  [ariaLabel]&#x3D;&quot;&#x27;QR Code image with the following content...&#x27;&quot;
+                  [cssClass]&#x3D;&quot;&#x27;center&#x27;&quot;
+                  [colorDark]&#x3D;&quot;&#x27;#000000ff&#x27;&quot;
+                  [colorLight]&#x3D;&quot;&#x27;#ffffffff&#x27;&quot;
+                  [elementType]&#x3D;&quot;&#x27;canvas&#x27;&quot;
+                  [errorCorrectionLevel]&#x3D;&quot;&#x27;M&#x27;&quot;
+                  [imageSrc]&#x3D;&quot;&#x27;./assets/images/tms-mini-logo.png&#x27;&quot;
+                  [imageHeight]&#x3D;&quot;largeScale ? 16 : 6&quot;
+                  [imageWidth]&#x3D;&quot;largeScale ? 16 : 6&quot;
+                  [margin]&#x3D;&quot;0&quot;
+                  [scale]&#x3D;&quot;1&quot;
+                  [title]&#x3D;&quot;&#x27;Tool Number&#x27;&quot;
+                  [width]&#x3D;&quot;largeScale ? 50 : 10&quot;
+                  [allowEmptyString]&#x3D;&quot;true&quot;
+                &gt;&lt;/qrcode&gt;
+              &lt;/div&gt;
+              &lt;!-- end of barcode --&gt;
+
+              &lt;a [href]&#x3D;&quot;&quot; target&#x3D;&quot;_blank&quot;&gt;
+                &lt;a
+                  [href]&#x3D;&quot;item.linkImage&quot;
+                  target&#x3D;&quot;_blank&quot;
+                  *ngIf&#x3D;&quot;item.linkImage&quot;
+                  class&#x3D;&quot;px-2 w-22 items-center flex flex-row py-[2px] text-xs bg-tms-neutral-50 hover:bg-tms-blue-100 border-2 border-tms-neutral-800 rounded-md&quot;
+                &gt;
+                  &lt;hero-icon
+                    name&#x3D;&quot;photograph&quot;
+                    class&#x3D;&quot;h-4 w-4 mr-2 cursor-pointer text-tms-neutral-700 duration-200&quot;
+                  &gt;&lt;/hero-icon&gt;
+                  &lt;span class&#x3D;&quot;text-center&quot;&gt;Image&lt;/span&gt;
+                &lt;/a&gt;
+              &lt;/a&gt;
+              &lt;a
+                [href]&#x3D;&quot;item.linkFile&quot;
+                target&#x3D;&quot;_blank&quot;
+                *ngIf&#x3D;&quot;item.linkFile&quot;
+                class&#x3D;&quot;px-2 w-22 items-center flex flex-row py-[2px] text-xs bg-tms-neutral-50 hover:bg-tms-blue-100 border-2 border-tms-neutral-800 rounded-md&quot;
+              &gt;
+                &lt;hero-icon
+                  name&#x3D;&quot;document-text&quot;
+                  class&#x3D;&quot;h-4 w-4 mr-2 cursor-pointer text-tms-neutral-700 duration-200&quot;
+                &gt;&lt;/hero-icon&gt;
+                &lt;span class&#x3D;&quot;text-center&quot;&gt;Pdf&lt;/span&gt;
+              &lt;/a&gt;
+              &lt;a
+              [href]&#x3D;&quot;item.linkMissingBroken&quot;
+              target&#x3D;&quot;_blank&quot;
+              *ngIf&#x3D;&quot;item.linkMissingBroken&quot;
+              class&#x3D;&quot;px-2 w-32 items-center flex flex-row py-[2px] text-xs bg-tms-neutral-50 hover:bg-tms-blue-100 border-2 border-tms-neutral-800 rounded-md&quot;
+              &gt;
+              &lt;hero-icon
+              name&#x3D;&quot;paper-clip&quot;
+              class&#x3D;&quot;h-4 w-4 mr-2 cursor-pointer text-tms-neutral-700 duration-200&quot;
+              &gt;&lt;/hero-icon&gt;
+              &lt;span class&#x3D;&quot;text-center&quot;&gt;Missing/Broken&lt;/span&gt;
+            &lt;/a&gt;
+            &lt;button (click)&#x3D;&quot;onToggleHistory(item.toolNumber, _toolsDataState.historyTransaction!)&quot; class&#x3D;&quot;px-2 w-22  items-center flex flex-row py-[2px] text-xs bg-tms-neutral-50 hover:bg-tms-blue-100 border-2 border-tms-neutral-800 rounded-md &quot;&gt; 
+                &lt;hero-icon
+                name&#x3D;&quot;library&quot;
+                class&#x3D;&quot;h-4 w-4 mr-2 cursor-pointer text-tms-neutral-700 duration-200&quot;
+                &gt;&lt;/hero-icon&gt;
+                &lt;span class&#x3D;&quot;text-center&quot;&gt;History&lt;/span&gt;
+            &lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;table 
+            [ngClass]&#x3D;&quot;toggleHistory &amp;&amp; isDetailIndex &#x3D;&#x3D; i?&#x27;mx-8 mt-2&#x27;:&#x27;h-0 opacity-0&#x27;&quot;
+            class&#x3D;&quot;  shadow-right-dark duration-200&quot;&gt;
+            &lt;thead
+              *ngIf&#x3D;&quot;toggleHistory &amp;&amp; isDetailIndex &#x3D;&#x3D; i&quot;
+            &gt;
+              &lt;tr 
+              class&#x3D;&quot;bg-tms-blue-500&quot;&gt;
+              &lt;th 
+                class&#x3D;&quot;text-tms-neutral-50 rounded-tl-md font-semibold text-sm p-2&quot;&gt;
+                  No
+                &lt;/th&gt;
+                &lt;th class&#x3D;&quot;text-tms-neutral-50 text-left font-semibold text-sm p-2&quot;&gt;
+                  Status
+                &lt;/th&gt;
+                &lt;th class&#x3D;&quot;text-tms-neutral-50 text-center font-semibold text-sm p-2&quot;&gt;
+                  Personal Number
+                &lt;/th&gt;
+                &lt;th class&#x3D;&quot;text-tms-neutral-50 text-left font-semibold text-sm p-2&quot;&gt;
+                  Unit
+                &lt;/th&gt;
+                &lt;th class&#x3D;&quot;text-tms-neutral-50 text-left font-semibold text-sm p-2&quot;&gt;
+                  Name
+                &lt;/th&gt;
+                &lt;th class&#x3D;&quot;text-tms-neutral-50 text-left font-semibold text-sm p-2&quot;&gt;
+                  A/C Reg
+                &lt;/th&gt;
+                &lt;th class&#x3D;&quot;text-tms-neutral-50 text-left font-semibold text-sm p-2&quot;&gt;
+                  BPP Number
+                &lt;/th&gt;
+                &lt;th class&#x3D;&quot;text-tms-neutral-50 text-left font-semibold text-sm p-2&quot;&gt;
+                  Store
+                &lt;/th&gt;
+                &lt;th class&#x3D;&quot;text-tms-neutral-50 text-left font-semibold text-sm p-2&quot;&gt;
+                  Borrow Date
+                &lt;/th&gt;
+                &lt;th class&#x3D;&quot;text-tms-neutral-50 text-left rounded-tr-md font-semibold text-sm p-2&quot;&gt;
+                  Act Return
+                &lt;/th&gt;
+              &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody
+              *ngIf&#x3D;&quot;toggleHistory &amp;&amp; isDetailIndex &#x3D;&#x3D; i&quot;&gt;
+              &lt;tr  
+                [ngClass]&#x3D;&quot;_toolsDataState.historyTransaction?.length &#x3D;&#x3D;&#x3D; historyIndex + 1?&#x27;rounded-b-md &#x27;:&#x27;border-b-[1px] border-tms-neutral-200&#x27;&quot;
+                class&#x3D;&quot;bg-white hover:bg-tms-neutral-50&quot;
+                *ngFor&#x3D;&quot;let history of _toolsDataState.historyTransaction!; index as historyIndex&quot;&gt;
+                &lt;td 
+                  [ngClass]&#x3D;&quot;_toolsDataState.historyTransaction?.length &#x3D;&#x3D;&#x3D; historyIndex + 1?&#x27;rounded-bl-md&#x27;:&#x27;&#x27;&quot;
+                  class&#x3D;&quot;text-tms-neutral-700 text-sm text-center p-2&quot;&gt;
+                  {{historyIndex + 1}}
+                &lt;/td&gt;
+                &lt;td class&#x3D;&quot;text-tms-neutral-700 text-center text-sm p-2&quot;&gt;
+                  {{history?.status | uppercase }}
+                &lt;/td&gt;
+                &lt;td class&#x3D;&quot;text-tms-neutral-700 text-sm p-2&quot;&gt;
+                  {{history?.personalNumber}}
+                &lt;/td&gt;
+                &lt;td class&#x3D;&quot;text-tms-neutral-700 text-sm p-2&quot;&gt;
+                  {{history?.personalUnit}}
+                &lt;/td&gt;
+                &lt;td class&#x3D;&quot;text-tms-neutral-700 text-sm p-2&quot;&gt;
+                  {{history?.personalName}}
+                &lt;/td&gt;
+                &lt;td class&#x3D;&quot;text-tms-neutral-700 text-sm p-2&quot;&gt;
+                  {{history?.acReg}}
+                &lt;/td&gt;
+                &lt;td class&#x3D;&quot;text-tms-neutral-700 text-sm p-2&quot;&gt;
+                  {{history?.bppNumber}}
+                &lt;/td&gt;
+                &lt;td class&#x3D;&quot;text-tms-neutral-700 text-sm p-2&quot;&gt;
+                  {{history?.transactionStore}}
+                &lt;/td&gt;
+                &lt;td class&#x3D;&quot;text-tms-neutral-700 text-sm p-2&quot;&gt;
+                  {{history?.borrowDate! | date : &quot;d LLL yyyy&quot; }}
+                &lt;/td&gt;
+                &lt;td 
+                  [ngClass]&#x3D;&quot;_toolsDataState.historyTransaction!.length &#x3D;&#x3D;&#x3D; historyIndex + 1?&#x27;rounded-br-md&#x27;:&#x27;&#x27;&quot;
+                  class&#x3D;&quot;text-tms-neutral-700 text-sm p-2&quot;&gt;
+                  {{history?.actReturn! | date : &quot;d LLL yyyy&quot; }}
+                &lt;/td&gt;
+              &lt;/tr&gt;
+            &lt;/tbody&gt;
+          &lt;/table&gt;
+          &lt;div 
+            *ngIf&#x3D;&quot;_toolsDataState.historyTransaction?.length &#x3D;&#x3D; 0 &amp;&amp; toggleHistory &amp;&amp; isDetailIndex &#x3D;&#x3D; i&quot; 
+            class&#x3D;&quot;text-tms-neutral-700 bg-white rounded-b-md mx-8 text-sm p-2 font-semibold text-center align-middle border-[1px] border-t-0 border-tms-neutral-200&quot; &gt;
+            No Transaction Yet
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;!-- end of tool detail card --&gt;
+    &lt;/div&gt;
+
+    &lt;!-- start of empty template --&gt;
+    &lt;ng-template #noData&gt;
+      &lt;app-no-data
+        picSize&#x3D;&quot;h-[20rem] w-[20rem] mt-28&quot;
+        class&#x3D;&quot;&quot;
+        desc&#x3D;&quot;please change the keyword to find other tools&quot;
+      &gt;&lt;/app-no-data
+      &gt;.
+    &lt;/ng-template&gt;
+    &lt;!-- end of empty template --&gt;
+
+    &lt;!-- start of empty footer --&gt;
+    &lt;div class&#x3D;&quot;h-[52px]&quot;&gt;&lt;/div&gt;
+    &lt;!-- end of empty footer --&gt;
+
+    &lt;!-- start of checkout modal --&gt;
+    &lt;app-checkout-modal
+      (transitApproved)&#x3D;&quot;
+        onTransitApproved(
+          _toolsDataState.selectedTransitPersonal,
+          _toolsDataState.selectedTool,
+          $event
+        )
+      &quot;
+    &gt;&lt;/app-checkout-modal&gt;
+    &lt;!-- end of checkout modal --&gt;
+  &lt;/ng-container&gt;
+&lt;/ng-container&gt;
+
+&lt;!-- start of personal modal --&gt;
+&lt;app-personnel-modal&gt;&lt;/app-personnel-modal&gt;
+&lt;!-- end of personal modal --&gt;
+</code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="styleData">
+                <p class="comment">
+                    <code>./tool-card.component.css</code>
+                </p>
+                <pre class="line-numbers"><code class="language-scss">.fadeIn {
+  animation: fadeInAnimation ease 0.2s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+@keyframes fadeInAnimation {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.hovertext {
+  position: relative;
+}
+
+.hovertext:before {
+  content: attr(data-hover);
+  visibility: hidden;
+  opacity: 0;
+  width: max-content;
+  background-color: #5e5e5e;
+  color: #ffffff;
+  text-align: center;
+  border-radius: 5px;
+  padding: 5px 5px;
+  transition: opacity 0.3s ease-in-out;
+
+  position: absolute;
+  z-index: 10;
+  left: -5px;
+  top: 50px;
+  /* font-family: &quot;Plus Jakarta Sans&quot;, &quot;sans-serif&quot;; */
+  font-size: small;
+}
+
+.hovertext:hover:before {
+  opacity: 1;
+  visibility: visible;
+}
+
+.is-selected {
+  background-color: #205081;
+  color: white;
+  transition: 300ms;
+}
+</code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="tree">
+        <div id="tree-container"></div>
+        <div class="tree-legend">
+            <div class="title">
+                <b>Legend</b>
+            </div>
+            <div>
+                <div class="color htmlelement"></div><span>Html element</span>
+            </div>
+            <div>
+                <div class="color component"></div><span>Component</span>
+            </div>
+            <div>
+                <div class="color directive"></div><span>Html element with directive</span>
+            </div>
+        </div>
+    </div>
+
+    
+</div>
+
+<script src="../js/libs/vis.min.js"></script>
+<script src="../js/libs/htmlparser.js"></script>
+<script src="../js/libs/deep-iterator.js"></script>
+<script>
+        var COMPONENT_TEMPLATE = '<div><ng-container *ngrxLet="this.toolsDataState$ | ngrxPush as _toolsDataState">  <ng-container    *ngrxLet="      this.masterDataManagementState$ | ngrxPush as _masterDataManagementState    "  >    <div      *ngIf="_toolsDataState.toolsDataPaginated.data.length > 0; else noData"    >      <div        *ngFor="let item of _toolsDataState.toolsDataPaginated.data; index as i"        class="flex flex-col border-b-[1px] border-tms-neutral-300 bg-slate-50 hover:bg-tms-blue-50"      >        <!-- start of tool main card -->        <div          [ngClass]="            isOnBorrowingList(item, _toolsDataState.borrowingCartList)              ? \'bg-tms-blue-100\'              : \'\'          "          class="grid grid-cols-10 px-8 gap-4 items-center"        >          <div class="flex col-start-1 col-end-2 items-center">            <span              [ngClass]="statusCardColor(item.status)"              class="rounded-md ml-2 text-center text-sm border-2 font-semibold w-full px-2 h-6"              >{{ item.status | titlecase }}</span            >          </div>          <div class="flex col-start-2 col-end-3 justify-center items-center">            <span class="text-tms-neutral-700 text-sm w-full p-2">{{              item.toolNumber            }}</span>          </div>          <div class="flex col-start-3 col-end-4 justify-center items-center">            <span              class="text-tms-neutral-800 text-sm w-full p-2 font-semibold"              >{{ item.partNumber }}</span            >          </div>          <div class="flex col-start-4 col-end-5 justify-center items-center">            <span class="text-tms-neutral-700 text-sm w-full p-2">{{              item.keyNumber            }}</span>          </div>          <div class="flex col-start-5 col-end-7 justify-center items-center">            <span class="w-full text-tms-neutral-700 text-sm p-2">{{              item.toolDescription            }}</span>          </div>          <div            class="grid grid-cols-2 col-start-7 col-end-8 justify-center items-center whitespace-nowrap"          >            <span class="text-tms-neutral-700 px-1 text-sm w-full">{{              item.store            }}</span>            <!-- start of tool transit -->            <div class="in-transit flex flex-row relative whitespace-nowrap w-[198px] ">              <div                *ngIf="editTransitIndex !== i"                class="flex flex-row justify-between duration-300"              >                <div                  (click)="                    enableTransit(item) ? showEditTransit(i, item) : null                  "                  data-hover="Edit Transit"                  [ngClass]="                    enableTransit(item) ? \'cursor-pointer hovertext\' : \'\'                  "                  class="flex w-full"                >                  <span                    *ngIf="!item.transitDestination && enableTransit(item)"                    class="text-tms-neutral-50 group flex items-center justify-center px-2 py-1 text-sm w-full hover:shadow-sm-light hover:shadow-tms-neutral-400 rounded-md bg-tms-neutral-200 hover:bg-tms-green-100 duration-100"                    >                      <hero-icon                        name="pencil"                        class="h-4 w-4 cursor-pointer text-tms-neutral-600 duration-100 group-hover:text-tms-green-500 group-hover:h-[17px] group-hover:w-[17px]"                      ></hero-icon>                    </span                  >                  <span                    [ngClass]="item.transitDestination?\'\':\'h-0 w-0 opacity-0\'"                    class="text-tms-neutral-700 flex px-1 text-sm w-full duration-300"                    >{{ item.transitDestination }}</span                  >                </div>                <div                  *ngIf="item.transitDestination"                  (click)="showPersonnelModal(item)"                  data-hover="View Personnel"                  class="flex w-6 hovertext items-center"                >                  <hero-icon                    name="user-circle"                    class="h-4 w-4 cursor-pointer text-tms-neutral-400 duration-100 hover:text-tms-green-400 hover:h-[17px] hover:w-[17px]"                  ></hero-icon>                </div>              </div>              <app-input              class="pb-1 duration-300"              [control]="formGroup.controls.inTransitBorrower"              size="p-1 pr-6"              *ngIf="editTransitIndex === i"              label="Personnel Number"              inputType="number"              (keydown.enter)="openPasswordModal()"              ></app-input>              <div                *ngIf="editTransitIndex === i"                (click)="showEditTransit(i, item)"                data-hover="Close Transit"                class=" absolute z-20 top-[25px] -left-6 hovertext duration-300"              >                <hero-icon                  name="x-circle"                  class="mb-1 h-5 w-5 cursor-pointer fill-tms-neutral-50 text-tms-neutral-400 duration-300 hover:text-tms-error-500 hover:h-5 hover:w-5"                ></hero-icon>              </div>              <!-- <app-dropdown [control]="formGroup.controls.inTransitStore" [dropdowns]="storeDropdown" size="p-1" *ngIf="editTransitIndex == i"></app-dropdown> -->            </div>            <!-- end of tool transit -->          </div>          <div class="flex col-start-8 col-end-9 justify-center items-center">            <span               *ngIf="editTransitIndex !== i"              class="text-tms-neutral-700 text-sm w-full p-2">{{              item.location            }}</span>          </div>          <div class="flex col-start-9 col-end-10 items-center">            <span class="text-tms-neutral-700 text-sm p-2">20-01-2022</span>          </div>          <div            class="flex flex-row col-start-10 col-end-12 justify-end items-center"          >            <!-- start of tool main button -->            <div class="w-28 justify-end h-8 items-center flex gap-2">              <div                *ngIf="                  item.status == \'available\' &&                  isOnBorrowingList(item, _toolsDataState.borrowingCartList) ==                    null                "                (click)="onAddCart(item)"                data-hover="Add to Cart"                class="flex w-6 hovertext items-center p-1"              >                <hero-icon                  name="shopping-cart"                  class="h-4 w-4 text-tms-neutral-400 duration-300 cursor-pointer hover:text-tms-green-400 hover:h-5 hover:w-5"                ></hero-icon>              </div>              <div                *ngIf="                  item.status == \'available\' &&                  isOnBorrowingList(item, _toolsDataState.borrowingCartList)                "                (click)="onRemoveCart(item)"                data-hover="Remove"                class="add-cart flex w-6 hovertext items-center p-1"              >                <hero-icon                  name="x-circle"                  class="h-4 w-4 text-tms-neutral-400 duration-300 cursor-pointer hover:text-tms-error-400 hover:h-5 hover:w-5"                ></hero-icon>              </div>              <div                *ngIf="item.status == \'available\'"                (click)="isInBorrowingCart(item) ? onAddCart(item) : null"                data-hover="Add to Cart"                class="hidden w-6 hovertext items-center p-1"              >                <!-- class="flex w-6 hovertext items-center p-1" -->                <hero-icon                  name="inbox-in"                  class="h-4 w-4 cursor-pointer text-tms-neutral-400 duration-300 hover:text-tms-blue-500 hover:h-5 hover:w-5"                ></hero-icon>              </div>              <div                (click)="showDetail(i)"                data-hover="Detail"                class="flex w-6 hovertext h-6 items-center hover:bg-tms-neutral-800 duration-300 bg-tms-neutral-900 rounded-full border-0 p-1 font-bold text-grey-100"              >                <hero-icon                  [name]="isDetailIndex == i ? \'chevron-up\' : \'chevron-down\'"                  class="h-4 w-4 cursor-pointer text-white duration-400"                ></hero-icon>              </div>            </div>            <!-- end of tool main button -->          </div>        </div>        <!-- end of tool main card -->        <!-- start of tool detail card -->        <div          [ngClass]="isDetailIndex == i ? \'pt-2 pb-2\' : \'opacity-0\'"          class="w-full duration-300 flex justify-between flex-col"        >          <div            *ngIf="isDetailIndex == i"            class="grid grid-cols-10 px-8 gap-4 items-center w-full"          >            <!-- <div data-hover="Print Barcode" class="hovertext cursor-pointer">                      <ngx-barcode                          [bc-height]="30"                           [bc-margin]="0"                           [bc-margin-right]="0"                           [bc-margin-left]="0"                           [bc-margin-top]="0"                           [bc-margin-bottom]="0"                           bc-value="HGRH412938"                           [bc-width]="1">                      </ngx-barcode>                  </div> -->            <div *ngIf="!toggleHistory" class="flex flex-row col-start-2 col-end-3">              <span                class="text-sm font-bold max-sm:text-xs text-tms-neutral-900"                >Model:</span              >              <span class="text-tms-neutral-700 pl-2 text-sm">{{                item.model              }}</span>            </div>            <div *ngIf="!toggleHistory" class="flex flex-row col-start-3 col-end-4">              <span                class="text-sm font-bold max-sm:text-xs text-tms-neutral-900"                >SN:</span              >              <span class="text-tms-neutral-700 pl-2 text-sm">{{                item.serialNumber              }}</span>            </div>            <div *ngIf="!toggleHistory" class="flex flex-row col-start-4 col-end-6">              <span                class="text-sm font-bold max-sm:text-xs text-tms-neutral-900"                >Manufacture:</span              >              <span class="text-tms-neutral-700 pl-2 text-sm">{{                item.manufacture              }}</span>            </div>            <div              class="flex flex-row col-start-6 col-end-11 w-full justify-end items-center gap-2"            >              <!-- start of barcode -->              <div                data-hover="Toggle Scale"                [ngClass]="largeScale ? \'\' : \'items-center\'"                class="hovertext flex flex-row gap-2 cursor-pointer"                (click)="toggleScale()"              >                <ngx-barcode                  [bc-height]="largeScale ? 50 : 20"                  [bc-margin]="0"                  [bc-margin-right]="0"                  [bc-margin-left]="0"                  [bc-margin-top]="0"                  [bc-margin-bottom]="0"                  [bc-value]="item.toolNumber"                  bc-element-type="img"                  [bc-display-value]="largeScale ? true : false"                  [bc-width]="largeScale ? 2 : 1"                >                </ngx-barcode>                <qrcode                  [qrdata]="item.toolNumber"                  [ariaLabel]="\'QR Code image with the following content...\'"                  [cssClass]="\'center\'"                  [colorDark]="\'#000000ff\'"                  [colorLight]="\'#ffffffff\'"                  [elementType]="\'canvas\'"                  [errorCorrectionLevel]="\'M\'"                  [imageSrc]="\'./assets/images/tms-mini-logo.png\'"                  [imageHeight]="largeScale ? 16 : 6"                  [imageWidth]="largeScale ? 16 : 6"                  [margin]="0"                  [scale]="1"                  [title]="\'Tool Number\'"                  [width]="largeScale ? 50 : 10"                  [allowEmptyString]="true"                ></qrcode>              </div>              <!-- end of barcode -->              <a [href]="" target="_blank">                <a                  [href]="item.linkImage"                  target="_blank"                  *ngIf="item.linkImage"                  class="px-2 w-22 items-center flex flex-row py-[2px] text-xs bg-tms-neutral-50 hover:bg-tms-blue-100 border-2 border-tms-neutral-800 rounded-md"                >                  <hero-icon                    name="photograph"                    class="h-4 w-4 mr-2 cursor-pointer text-tms-neutral-700 duration-200"                  ></hero-icon>                  <span class="text-center">Image</span>                </a>              </a>              <a                [href]="item.linkFile"                target="_blank"                *ngIf="item.linkFile"                class="px-2 w-22 items-center flex flex-row py-[2px] text-xs bg-tms-neutral-50 hover:bg-tms-blue-100 border-2 border-tms-neutral-800 rounded-md"              >                <hero-icon                  name="document-text"                  class="h-4 w-4 mr-2 cursor-pointer text-tms-neutral-700 duration-200"                ></hero-icon>                <span class="text-center">Pdf</span>              </a>              <a              [href]="item.linkMissingBroken"              target="_blank"              *ngIf="item.linkMissingBroken"              class="px-2 w-32 items-center flex flex-row py-[2px] text-xs bg-tms-neutral-50 hover:bg-tms-blue-100 border-2 border-tms-neutral-800 rounded-md"              >              <hero-icon              name="paper-clip"              class="h-4 w-4 mr-2 cursor-pointer text-tms-neutral-700 duration-200"              ></hero-icon>              <span class="text-center">Missing/Broken</span>            </a>            <button (click)="onToggleHistory(item.toolNumber, _toolsDataState.historyTransaction!)" class="px-2 w-22  items-center flex flex-row py-[2px] text-xs bg-tms-neutral-50 hover:bg-tms-blue-100 border-2 border-tms-neutral-800 rounded-md ">                 <hero-icon                name="library"                class="h-4 w-4 mr-2 cursor-pointer text-tms-neutral-700 duration-200"                ></hero-icon>                <span class="text-center">History</span>            </button>            </div>          </div>          <table             [ngClass]="toggleHistory && isDetailIndex == i?\'mx-8 mt-2\':\'h-0 opacity-0\'"            class="  shadow-right-dark duration-200">            <thead              *ngIf="toggleHistory && isDetailIndex == i"            >              <tr               class="bg-tms-blue-500">              <th                 class="text-tms-neutral-50 rounded-tl-md font-semibold text-sm p-2">                  No                </th>                <th class="text-tms-neutral-50 text-left font-semibold text-sm p-2">                  Status                </th>                <th class="text-tms-neutral-50 text-center font-semibold text-sm p-2">                  Personal Number                </th>                <th class="text-tms-neutral-50 text-left font-semibold text-sm p-2">                  Unit                </th>                <th class="text-tms-neutral-50 text-left font-semibold text-sm p-2">                  Name                </th>                <th class="text-tms-neutral-50 text-left font-semibold text-sm p-2">                  A/C Reg                </th>                <th class="text-tms-neutral-50 text-left font-semibold text-sm p-2">                  BPP Number                </th>                <th class="text-tms-neutral-50 text-left font-semibold text-sm p-2">                  Store                </th>                <th class="text-tms-neutral-50 text-left font-semibold text-sm p-2">                  Borrow Date                </th>                <th class="text-tms-neutral-50 text-left rounded-tr-md font-semibold text-sm p-2">                  Act Return                </th>              </tr>            </thead>            <tbody              *ngIf="toggleHistory && isDetailIndex == i">              <tr                  [ngClass]="_toolsDataState.historyTransaction?.length === historyIndex + 1?\'rounded-b-md \':\'border-b-[1px] border-tms-neutral-200\'"                class="bg-white hover:bg-tms-neutral-50"                *ngFor="let history of _toolsDataState.historyTransaction!; index as historyIndex">                <td                   [ngClass]="_toolsDataState.historyTransaction?.length === historyIndex + 1?\'rounded-bl-md\':\'\'"                  class="text-tms-neutral-700 text-sm text-center p-2">                  {{historyIndex + 1}}                </td>                <td class="text-tms-neutral-700 text-center text-sm p-2">                  {{history?.status | uppercase }}                </td>                <td class="text-tms-neutral-700 text-sm p-2">                  {{history?.personalNumber}}                </td>                <td class="text-tms-neutral-700 text-sm p-2">                  {{history?.personalUnit}}                </td>                <td class="text-tms-neutral-700 text-sm p-2">                  {{history?.personalName}}                </td>                <td class="text-tms-neutral-700 text-sm p-2">                  {{history?.acReg}}                </td>                <td class="text-tms-neutral-700 text-sm p-2">                  {{history?.bppNumber}}                </td>                <td class="text-tms-neutral-700 text-sm p-2">                  {{history?.transactionStore}}                </td>                <td class="text-tms-neutral-700 text-sm p-2">                  {{history?.borrowDate! | date : "d LLL yyyy" }}                </td>                <td                   [ngClass]="_toolsDataState.historyTransaction!.length === historyIndex + 1?\'rounded-br-md\':\'\'"                  class="text-tms-neutral-700 text-sm p-2">                  {{history?.actReturn! | date : "d LLL yyyy" }}                </td>              </tr>            </tbody>          </table>          <div             *ngIf="_toolsDataState.historyTransaction?.length == 0 && toggleHistory && isDetailIndex == i"             class="text-tms-neutral-700 bg-white rounded-b-md mx-8 text-sm p-2 font-semibold text-center align-middle border-[1px] border-t-0 border-tms-neutral-200" >            No Transaction Yet          </div>        </div>      </div>      <!-- end of tool detail card -->    </div>    <!-- start of empty template -->    <ng-template #noData>      <app-no-data        picSize="h-[20rem] w-[20rem] mt-28"        class=""        desc="please change the keyword to find other tools"      ></app-no-data      >.    </ng-template>    <!-- end of empty template -->    <!-- start of empty footer -->    <div class="h-[52px]"></div>    <!-- end of empty footer -->    <!-- start of checkout modal -->    <app-checkout-modal      (transitApproved)="        onTransitApproved(          _toolsDataState.selectedTransitPersonal,          _toolsDataState.selectedTool,          $event        )      "    ></app-checkout-modal>    <!-- end of checkout modal -->  </ng-container></ng-container><!-- start of personal modal --><app-personnel-modal></app-personnel-modal><!-- end of personal modal --></div>'
+    var COMPONENTS = [{'name': 'AccordionComponent', 'selector': 'app-accordion'},{'name': 'AccordionItemComponent', 'selector': 'app-accordion-item'},{'name': 'AddEffectivityModalComponent', 'selector': 'app-add-effectivity-modal'},{'name': 'AddEquipmentModalComponent', 'selector': 'app-add-equipment-modal'},{'name': 'AddStoreModalComponent', 'selector': 'app-add-store-modal'},{'name': 'AddToolMasterModalComponent', 'selector': 'app-add-tool-master-modal'},{'name': 'AddToolsByPnModalComponent', 'selector': 'app-add-tools-by-pn-modal'},{'name': 'AlertComponent', 'selector': 'app-alert'},{'name': 'AppComponent', 'selector': 'app-root'},{'name': 'BookingConfirmModalComponent', 'selector': 'app-booking-confirm-modal'},{'name': 'BookingListComponent', 'selector': 'app-booking-list'},{'name': 'BorrowingListComponent', 'selector': 'app-borrowing-list'},{'name': 'ButtonComponent', 'selector': 'app-button'},{'name': 'ButtonToggleComponent', 'selector': 'app-button-toggle'},{'name': 'CheckoutModalComponent', 'selector': 'app-checkout-modal'},{'name': 'ChipComponent', 'selector': 'app-chip[text]'},{'name': 'ConfirmationModalComponent', 'selector': 'app-confirmation-modal'},{'name': 'DashboardComponent', 'selector': 'app-dashboard'},{'name': 'DetailPmiModalComponent', 'selector': 'app-detail-pmi-modal'},{'name': 'DetailToolsSearchComponent', 'selector': 'app-detail-tools-search'},{'name': 'DropdownComponent', 'selector': 'app-dropdown'},{'name': 'EditEquipmentModalComponent', 'selector': 'app-edit-equipment-modal'},{'name': 'EditPmiModalComponent', 'selector': 'app-edit-pmi-modal'},{'name': 'EditStoreModalComponent', 'selector': 'app-edit-store-modal'},{'name': 'EditToolMasterModalComponent', 'selector': 'app-edit-tool-master-modal'},{'name': 'FooterPaginationComponent', 'selector': 'app-footer-pagination'},{'name': 'HeaderbarComponent', 'selector': 'app-headerbar'},{'name': 'HomeComponent', 'selector': 'app-home'},{'name': 'ImteComponent', 'selector': 'app-imte'},{'name': 'ImteDashboardComponent', 'selector': 'app-imte-dashboard'},{'name': 'ImteDataComponent', 'selector': 'app-imte-data'},{'name': 'ImteToolsSearchResultComponent', 'selector': 'app-imte-tools-search-result[tool]'},{'name': 'InputComponent', 'selector': 'app-input'},{'name': 'InputPasswordModalComponent', 'selector': 'app-input-password-modal'},{'name': 'InputTransitPasswordModalComponent', 'selector': 'app-input-transit-password-modal'},{'name': 'LoadingComponent', 'selector': 'app-loading'},{'name': 'MainComponent', 'selector': 'app-main'},{'name': 'MasterDataComponent', 'selector': 'app-master-data'},{'name': 'MasterDataManagementComponent', 'selector': 'app-master-data-management'},{'name': 'MasterDataManagementDashboardComponent', 'selector': 'app-master-data-management-dashboard'},{'name': 'MasterToolCardComponent', 'selector': 'app-master-tool-card'},{'name': 'ModalComponent', 'selector': 'app-modal[title][idSelector]'},{'name': 'NoDataComponent', 'selector': 'app-no-data'},{'name': 'NotAuthorizedTemplateGuard', 'selector': 'app-not-authorized'},{'name': 'PersonnelModalComponent', 'selector': 'app-personnel-modal'},{'name': 'PmiComponent', 'selector': 'app-pmi'},{'name': 'PmiDashboardComponent', 'selector': 'app-pmi-dashboard'},{'name': 'PmiDataComponent', 'selector': 'app-pmi-data'},{'name': 'PrintTransactionComponent', 'selector': 'app-print-transaction'},{'name': 'RadioButtonComponent', 'selector': 'app-radio-button'},{'name': 'SelectComponent', 'selector': 'app-select'},{'name': 'SidebarComponent', 'selector': 'app-sidebar'},{'name': 'StepperComponent', 'selector': 'app-stepper'},{'name': 'StepperContentComponent', 'selector': 'app-stepper-content[title][id][icon]'},{'name': 'TabComponent', 'selector': 'app-tab'},{'name': 'TabItemComponent', 'selector': 'app-tab-item'},{'name': 'TableComponent', 'selector': 'app-table'},{'name': 'ToolCardComponent', 'selector': 'app-tool-card'},{'name': 'ToolsCardBookingComponent', 'selector': 'app-tools-card-booking'},{'name': 'ToolsCardBorrowingComponent', 'selector': 'app-tools-card-borrowing'},{'name': 'ToolsDataComponent', 'selector': 'app-tools-data'},{'name': 'ToolsHangarSearchResultComponent', 'selector': 'app-tools-hangar-search-result[tool]'},{'name': 'TooltipComponent', 'selector': 'tooltip'},{'name': 'TzEquipmentSearchResultComponent', 'selector': 'app-tz-equipment-search-result[equipment]'},{'name': 'UploadDocumentModalComponent', 'selector': 'app-upload-document-modal'},{'name': 'WelcomeComponent', 'selector': 'app-welcome'}];
+    var DIRECTIVES = [{'name': 'DynamicAccordionsDirective', 'selector': '[dynamic-accordions]'},{'name': 'DynamicTabsDirective', 'selector': '[dynamic-tabs]'},{'name': 'StepperDirective', 'selector': '[dynamic-steppers]'},{'name': 'TooltipDirective', 'selector': '[tooltip]'}];
+    var ACTUAL_COMPONENT = {'name': 'ToolCardComponent'};
+</script>
+<script src="../js/tree.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                   </div><div class="search-results">
+    <div class="has-results">
+        <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+        <ul class="search-results-list"></ul>
+    </div>
+    <div class="no-results">
+        <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+    </div>
+</div>
+</div>
+               <!-- END CONTENT -->
+           </div>
+       </div>
+
+          <label class="dark-mode-switch">
+               <input type="checkbox">
+               <span class="slider">
+                    <svg class="slider-icon" viewBox="0 0 24 24" fill="none" height="20" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="20" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+                    </svg>
+               </span>
+          </label>
+
+       <script>
+            var COMPODOC_CURRENT_PAGE_DEPTH = 1;
+            var COMPODOC_CURRENT_PAGE_CONTEXT = 'component';
+            var COMPODOC_CURRENT_PAGE_URL = 'ToolCardComponent.html';
+            var MAX_SEARCH_RESULTS = 15;
+       </script>
+
+       <script src="../js/libs/custom-elements.min.js"></script>
+       <script src="../js/libs/lit-html.js"></script>
+
+       <script src="../js/menu-wc.js" defer></script>
+       <script nomodule src="../js/menu-wc_es5.js" defer></script>
+
+       <script src="../js/libs/bootstrap-native.js"></script>
+
+       <script src="../js/libs/es6-shim.min.js"></script>
+       <script src="../js/libs/EventDispatcher.js"></script>
+       <script src="../js/libs/promise.min.js"></script>
+       <script src="../js/libs/zepto.min.js"></script>
+
+       <script src="../js/compodoc.js"></script>
+
+       <script src="../js/tabs.js"></script>
+       <script src="../js/menu.js"></script>
+       <script src="../js/libs/clipboard.min.js"></script>
+       <script src="../js/libs/prism.js"></script>
+       <script src="../js/sourceCode.js"></script>
+          <script src="../js/search/search.js"></script>
+          <script src="../js/search/lunr.min.js"></script>
+          <script src="../js/search/search-lunr.js"></script>
+          <script src="../js/search/search_index.js"></script>
+       <script src="../js/lazy-load-graphs.js"></script>
+
+
+    </body>
+</html>

@@ -1,0 +1,19 @@
+<div class="p-2 bg-white border rounded-xl border-tms-blue-200">
+  <div class="flex justify-center">
+    <span>HIL Open by Aircraft Type per Week</span>
+  </div>
+  <div class="max-w-full overflow-x-auto">
+    <apx-chart
+      [series]="chartOptions.series"
+      [chart]="chartOptions.chart"
+      [colors]="chartOptions.color"
+      [dataLabels]="chartOptions.dataLabels"
+      [plotOptions]="chartOptions.plotOptions"
+      [responsive]="chartOptions.responsive"
+      [xaxis]="chartOptions.xaxis"
+      [legend]="chartOptions.legend"
+      [fill]="chartOptions.fill"
+      [dataLabels]="chartOptions.dataLabels"
+    ></apx-chart>
+  </div>
+</div>

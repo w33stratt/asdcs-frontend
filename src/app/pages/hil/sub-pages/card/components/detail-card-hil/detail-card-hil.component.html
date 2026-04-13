@@ -1,0 +1,378 @@
+<div
+  class="flex-1 max-sm:min-w-full max-sm:max-w-[81vw] w-full h-screen col-span-2 p-3 bg-white mt-2 border border-tms-blue-300 rounded-3xl sticky top-0 overflow-y-auto no-scrollbar"
+>
+  <!-- header card -->
+  <div class="flex justify-between max-md:gap-2 max-sm:text-sm">
+    <div class="text-white">-</div>
+    <ng-container *ngIf="detailData.hilItemId && detailData.hilItemId !== ''">
+      <div
+        class="flex flex-col max-md:text-left max-md:flex-1 max-md:justify-start"
+      >
+        <span class="max-sm:text-xs text-lg font-medium">{{
+          detailData.hilItemId
+        }}</span>
+        <span class="text-xs text-neutral-400">Item ID</span>
+      </div>
+    </ng-container>
+
+    <div
+      class="flex flex-row items-center max-md:gap-2 gap-4 max-md:justify-end"
+    >
+      <ng-container *ngIf="userRole === 'ADMIN'">
+        <app-tooltip [tooltipText]="'Change Option'">
+          <button
+            (click)="onShowModalChange()"
+            class="max-md:text-xs px-2 py-1.5 inline-flex rounded-xl border-2 border-black hover:bg-slate-300 hover:scale-105 transition-all duration-200 ease-in-out"
+          >
+            <fa-icon class="max-sm:mr-1 mr-2" [icon]="faPensquer"></fa-icon>
+            <span class="hidden sm:inline">Change Option</span>
+            <span class="sm:hidden">
+              {{ "Change Option" | slice : 0 : 3 }}...
+            </span>
+          </button>
+        </app-tooltip>
+      </ng-container>
+
+      <button
+        (click)="printDetail()"
+        class="max-md:text-xs px-2 py-1.5 inline-flex rounded-xl border-2 border-tms-green-550 text-tms-green-550 hover:bg-tms-green-100 hover:scale-105 transition-all duration-200 ease-in-out"
+      >
+        <fa-icon class="max-sm:mr-1 mr-2" [icon]="faPrint"></fa-icon>
+        Print
+      </button>
+      <app-tooltip [tooltipText]="'Close detail'">
+        <button
+          (click)="onCloseClick()"
+          class="max-md:text-xs px-2.5 py-1.5 rounded-2xl border-2 border-tms-error-750 text-tms-error-750 hover:scale-105 hover:bg-tms-error-100 transition-all duration-200 ease-in-out"
+        >
+          <fa-icon class="" [icon]="faCircleX"></fa-icon>
+        </button>
+      </app-tooltip>
+    </div>
+  </div>
+  <!-- body card -->
+  <!-- header detail 1 -->
+  <div
+    class="max-md:text-xs grid max-sm:px-2 items-center gap-4 mt-5 text-left xl:grid-cols-5 md:grid-cols-3 sm:grid-cols-2 max-sm:grid-cols-2"
+  >
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Priority</span>
+      <span
+        class="w-fit px-2 py-1.5 rounded-xl text-white text-center"
+        [ngClass]="{
+          'bg-tms-error-750': detailData.priority === 'HIGH',
+          'bg-tms-warning-650': detailData.priority === 'MEDIUM',
+          'bg-tms-blue-550': detailData.priority === 'LOW',
+          'bg-tms-neutral-650': detailData.priority === 'NON',
+          'bg-slate-300 text-black':
+            detailData.priority === '' || !detailData.priority
+        }"
+        >{{
+          detailData.priority && detailData.priority !== ""
+            ? detailData.priority
+            : "-"
+        }}</span
+      >
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Status</span>
+      <span
+        class="w-fit px-2 py-1.5 rounded-xl text-white text-center"
+        [ngClass]="{
+          'bg-tms-error-750': detailData.statusDescription.toUpperCase() === 'OPEN',
+          'bg-tms-green-600': detailData.statusDescription.toUpperCase() === 'CLOSE',
+        }"
+        >{{
+          detailData.statusDescription && detailData.statusDescription !== ""
+            ? detailData.statusDescription
+            : "-"
+        }}</span
+      >
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Notice of Status</span>
+      <span class="">{{
+        detailData.noticeStatus && detailData.noticeStatus !== ""
+          ? detailData.noticeStatus
+          : "-"
+      }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Category</span>
+      <span class="">{{
+        detailData.category && detailData.category !== ""
+          ? detailData.category
+          : "-"
+      }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Option</span>
+      <span class="capitalize">
+        {{
+          detailData.option && detailData.option !== ""
+            ? detailData.option
+            : "-"
+        }}</span
+      >
+    </div>
+    <div class="xl:col-span-5 md:col-span-3 sm:col-span-2 max-sm:col-span-1">
+      <div class="flex flex-col">
+        <span class="mb-2 text-gray-400">Subject</span>
+        <span class="">{{
+          detailData.hilSubject && detailData.hilSubject !== ""
+            ? detailData.hilSubject
+            : "-"
+        }}</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- header detail 1 -->
+
+  <!-- header detail 2 -->
+  <div
+    class="max-md:text-xs grid max-sm:px-2 items-center gap-4 mt-3 text-left xl:grid-cols-5 md:grid-cols-3 sm:grid-cols-2 max-sm:grid-cols-2"
+  >
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Date Occur</span>
+      <span class="">{{
+        detailData.dateOccur ? (detailData.dateOccur | dateFormattedCard) : "-"
+      }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Date Insert</span>
+      <span class="">{{
+        detailData.dateInsert
+          ? (detailData.dateInsert | dateFormattedCard)
+          : "-"
+      }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Date Closed</span>
+      <span class="">{{
+        detailData.dateClose ? (detailData.dateClose | dateFormattedCard) : "-"
+      }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Station Occur</span>
+      <span class="">{{
+        detailData.station !== null ? detailData.station : "-"
+      }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Station Closed</span>
+      <span class="">{{
+        detailData.stationClose !== null ? detailData.stationClose : "-"
+      }}</span>
+    </div>
+  </div>
+  <!-- header detail 2 -->
+
+  <!-- header detail 3 -->
+  <div
+    class="max-md:text-xs grid max-sm:px-2 items-center gap-4 mt-3 text-left xl:grid-cols-5 md:grid-cols-3 sm:grid-cols-2 max-sm:grid-cols-2"
+  >
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Customer</span>
+      <span class="">{{ detailData.customerCode ?? "-" }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Flight No.</span>
+      <span class="">{{ detailData.flightNumber ?? "-" }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">A/C Type</span>
+      <span class="">{{ detailData.aircraftType ?? "-" }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">A/C Reg</span>
+      <span class="">{{ detailData.aircraftRegistration ?? "-" }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">ATA Chapter</span>
+      <span class="">{{ detailData.ataNumber ?? "-" }}</span>
+    </div>
+  </div>
+  <!-- header detail 3 -->
+
+  <!-- header detail 4 -->
+  <div
+    class="max-md:text-xs grid max-sm:px-2 items-center gap-4 mt-3 text-left xl:grid-cols-5 md:grid-cols-3 sm:grid-cols-2 max-sm:grid-cols-2"
+  >
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Sub ATA</span>
+      <span class="">{{ detailData.subAtaNumber ?? "-" }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Seq. No</span>
+      <span class="">{{ detailData.seqNumber ?? "-" }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Techlog</span>
+      <span class="">{{ detailData.sapTechlog ?? "-" }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Ref</span>
+      <span class="">{{ detailData.reference ?? "-" }}</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Ref DDG</span>
+      <span class="">{{ detailData.ddgReference ?? "-" }}</span>
+    </div>
+  </div>
+  <!-- header detail 4 -->
+
+  <!-- header detail 5 -->
+  <div
+    class="max-md:text-xs grid max-sm:px-2 items-center gap-4 mt-3 text-left xl:grid-cols-5 md:grid-cols-3 sm:grid-cols-2 max-sm:grid-cols-2"
+  >
+    <div
+      class="flex flex-col xl:col-span-5 md:col-span-3 sm:col-span-2 max-sm:col-span-2"
+    >
+      <div class="flex flex-col">
+        <span class="mb-2 text-gray-400">Description</span>
+        <span>{{
+          detailData.description && detailData.description !== ""
+            ? detailData.description
+            : "-"
+        }}</span>
+      </div>
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Part No.</span>
+      <span class="">
+        {{
+          listFollowOnData && listFollowOnData.length > 0
+            ? listFollowOnData[0].partNumber || "-"
+            : "-"
+        }}</span
+      >
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Part Name</span>
+      <span class="">
+        {{
+          listFollowOnData && listFollowOnData.length > 0
+            ? listFollowOnData[0].partName || "-"
+            : "-"
+        }}</span
+      >
+    </div>
+    <div class="flex flex-col">
+      <span class="mb-2 text-gray-400">Reason</span>
+      <span class="">
+        {{
+          listFollowOnData && listFollowOnData.length > 0
+            ? listFollowOnData[0].reasonDescription || "-"
+            : "-"
+        }}</span
+      >
+    </div>
+  </div>
+  <!-- header detail 5 -->
+
+  <div class="flex items-center justify-between">
+    <div class="max-md:text-sm mt-4 mb-4 text-lg">List of Follow On</div>
+    <button
+      (click)="onShowModalAdd()"
+      class="max-md:text-xs border border-tms-blue-500 hover:bg-tms-blue-50 transition-all ease-in-out text-sm rounded-xl items-center text-tms-blue-500 px-2 py-1.5"
+    >
+      <fa-icon class="mr-1" [icon]="faCirclePlus"></fa-icon>
+      Add New Follow On
+    </button>
+  </div>
+  <!-- end of detail header -->
+  <!-- Detail Follow On -->
+
+  <div class="relative overflow-x-auto">
+    <table
+      class="max-md:text-xs w-full text-sm text-left border-t-tms-blue-200 dark:text-gray-400 max-sm:whitespace-nowrap"
+    >
+      <thead class="text-xs uppercase">
+        <tr
+          class="font-semibold text-center text-black border-t border-b-2 border-tms-blue-400 border-t-tms-blue-300"
+        >
+          <th scope="col" class="px-2 py-4">No.</th>
+          <th scope="col" class="px-2 py-4">Date FO</th>
+          <th scope="col" class="px-2 py-4">Unit</th>
+          <th scope="col" class="px-2 py-4">By</th>
+          <th scope="col" class="px-2 py-4">Next Unit</th>
+          <th scope="col" class="px-2 py-4 max-sm:text-left">Follow On</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr
+          *ngIf="!listFollowOnData || listFollowOnData.length === 0"
+          class="text-center text-gray-700 bg-white border-b border-tms-blue-200"
+        >
+          <td class="px-2 py-4" colspan="6">No Data</td>
+        </tr>
+        <ng-container *ngIf="listFollowOnData && listFollowOnData.length > 0">
+          <tr
+            class="text-center text-gray-700 bg-white border-b border-tms-blue-200"
+            *ngFor="let followOn of listFollowOnData; let i = index"
+          >
+            <td class="px-2 py-4">{{ i + 1 }}</td>
+            <td class="px-2 py-4">
+              <span>{{
+                followOn.createdAt && followOn.createdAt !== ""
+                  ? (followOn.createdAt | dateFormattedCard)
+                  : "-"
+              }}</span>
+            </td>
+            <td class="px-2 py-4">
+              {{
+                followOn.authorUnit && followOn.authorUnit
+                  ? followOn.authorUnit
+                  : "-"
+              }}
+            </td>
+            <td class="px-2 py-4">
+              {{
+                followOn.authorName && followOn.authorName
+                  ? followOn.authorName
+                  : "-"
+              }}
+            </td>
+            <td class="px-2 py-4">
+              {{
+                followOn.nextHandlingUnit && followOn.nextHandlingUnit
+                  ? followOn.nextHandlingUnit
+                  : "-"
+              }}
+            </td>
+            <td class="flex flex-col px-2 py-4 max-sm:text-left">
+              <span>
+                {{
+                  followOn.followOnDescription && followOn.followOnDescription
+                    ? followOn.followOnDescription
+                    : "-"
+                }}</span
+              >
+              <span class="text-tms-error-600"
+                >Reason:
+                {{
+                  followOn.reasonDescription && followOn.reasonDescription
+                    ? followOn.reasonDescription
+                    : "-"
+                }}</span
+              >
+            </td>
+          </tr>
+        </ng-container>
+      </tbody>
+    </table>
+  </div>
+  <!--  -->
+</div>
+
+<app-add-follow-on-modal
+  [(modalOpen)]="modalAddNewOpen"
+  [user]="personalInformation"
+  (formResult)="getAddFollowOnForm($event)"
+></app-add-follow-on-modal>
+
+<app-modal-change-option
+  [(modalOpen)]="modalChangeOptionOpen"
+  [hilDetail]="detailData"
+></app-modal-change-option>

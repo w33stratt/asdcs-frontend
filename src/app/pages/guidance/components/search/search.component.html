@@ -1,0 +1,84 @@
+<div class="flex gap-2">
+  <form>
+    <div class="relative">
+      <input
+        #searchInput
+        (keydown.enter)="onSearch(searchInput.value)"
+        (keyup)="onChange(searchInput.value)"
+        type="search"
+        id="search"
+        class="block h-8 text-gray-900 border border-gray-300 rounded-lg w-fulltext-sm bg-gray-50 focus:ring-primary-main focus:border-primary-main dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white"
+        placeholder="Search here..."
+        required
+      />
+      <div class="absolute inset-y-0 right-0 flex items-center pr-1">
+        <div
+          (click)="onSearch(searchInput.value)"
+          class="w-6 h-6 my-2 text-center rounded-md cursor-pointer bg-primary-main text-neutral-10 hover:bg-primary-hover"
+        >
+          <hero-icon name="search" class="w-3"></hero-icon>
+        </div>
+      </div>
+    </div>
+  </form>
+  <div *ngIf="isWithFilter" class="relative">
+    <button
+      (blur)="closeFilter()"
+      (click)="toggleFilter()"
+      type="button"
+      class="inline-flex items-center gap-2 px-3 py-1 mb-2 text-sm text-center border-2 border-solid rounded-lg text-primary-main bg-dbx-neutral-50 hover:bg-btn-primary-main border-primary-main"
+    >
+      <hero-icon name="plus-circle" class="w-4"></hero-icon>
+      {{
+        selectedValue
+          ? "Filtered by " +
+            (selectedValue.includes("Sme")
+              ? "SME"
+              : selectedValue.includes("PIC")
+              ? "PIC Username"
+              : (selectedValue | transformTitleCase))
+          : "Filter"
+      }}
+    </button>
+    <div
+      *ngIf="isFilterActive"
+      class="absolute text-primary-main bg-dbx-neutral-50 rounded-lg border py-4 w-[200px] shadow space-y-1 z-10"
+    >
+      <p
+        *ngFor="let filterItem of filterList; let i = index"
+        (click)="onSelectFilter(filterItem.key, filterItem.value)"
+        [class]="
+          selectedFilter === filterItem.key
+            ? 'bg-primary-main text-neutral-10'
+            : ''
+        "
+        class="px-4 py-1 cursor-pointer hover:bg-primary-main hover:text-neutral-10"
+      >
+        {{
+          filterItem.value.includes("Sme")
+            ? "SME"
+            : filterItem.value.includes("PIC")
+            ? "PIC Username"
+            : (filterItem.value | transformTitleCase)
+        }}
+      </p>
+    </div>
+  </div>
+  <div *ngIf="enableYear">
+    <select
+      [formControl]="selectedYear"
+      class="inline-flex items-center gap-2 px-3 py-1 mb-2 text-sm text-center border-2 border-solid rounded-lg text-primary-main bg-dbx-neutral-50 hover:bg-btn-primary-main border-primary-main"
+    >
+      <option class="bg-dbx-neutral-50" [ngValue]="null" selected>
+        All Year
+      </option>
+      <option
+        class="bg-dbx-neutral-50"
+        *ngFor="let year of years"
+        [ngValue]="year"
+      >
+        {{ year }}
+      </option>
+    </select>
+  </div>
+</div>

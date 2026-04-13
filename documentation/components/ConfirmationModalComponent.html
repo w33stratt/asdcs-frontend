@@ -1,0 +1,1750 @@
+<!doctype html>
+<html class="no-js" lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>tms-frontend</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+	   <link rel="stylesheet" href="../styles/style.css">
+        <link rel="stylesheet" href="../styles/dark.css">
+    </head>
+    <body>
+
+        <div class="navbar navbar-default navbar-fixed-top d-block d-sm-none">
+            <a href="../" class="navbar-brand">tms-frontend</a>
+            <button type="button" class="btn btn-default btn-menu ion-ios-menu" id="btn-menu"></button>
+        </div>
+
+        <div class="xs-menu menu" id="mobile-menu">
+                <div id="book-search-input" role="search"><input type="text" placeholder="Type to search"></div>            <compodoc-menu></compodoc-menu>
+        </div>
+
+        <div class="container-fluid main">
+           <div class="row main">
+               <div class="hidden-xs menu">
+                   <compodoc-menu mode="normal"></compodoc-menu>
+               </div>
+               <!-- START CONTENT -->
+               <div class="content component">
+                   <div class="content-data">
+
+
+
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item">Components</li>
+  <li class="breadcrumb-item"
+  >
+  ConfirmationModalComponent</li>
+</ol>
+
+<ul class="nav nav-tabs" role="tablist">
+        <li class="nav-item">
+            <a href="#info" class="nav-link active"
+                role="tab" id="info-tab" data-bs-toggle="tab" data-link="info">Info</a>
+        </li>
+        <li class="nav-item">
+            <a href="#source" class="nav-link"
+                role="tab" id="source-tab" data-bs-toggle="tab" data-link="source">Source</a>
+        </li>
+        <li class="nav-item">
+            <a href="#templateData" class="nav-link"
+                role="tab" id="templateData-tab" data-bs-toggle="tab" data-link="template">Template</a>
+        </li>
+        <li class="nav-item">
+            <a href="#styleData" class="nav-link"
+                role="tab" id="styleData-tab" data-bs-toggle="tab" data-link="style">Styles</a>
+        </li>
+        <li class="nav-item">
+            <a href="#tree" class="nav-link"
+                role="tab" id="tree-tab" data-bs-toggle="tab" data-link="dom-tree">DOM Tree</a>
+        </li>
+</ul>
+
+<div class="tab-content">
+    <div class="tab-pane fade active in" id="info"><p class="comment">
+    <h3>File</h3>
+</p>
+<p class="comment">
+    <code>src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts</code>
+</p>
+
+
+
+
+    <p class="comment">
+        <h3>Implements</h3>
+    </p>
+    <p class="comment">
+                <code>OnInit</code>
+                <code>OnChanges</code>
+                <code>AfterViewInit</code>
+    </p>
+
+
+<section data-compodoc="block-metadata">
+    <h3>Metadata</h3>
+    <table class="table table-sm table-hover metadata">
+        <tbody>
+
+
+
+
+
+
+
+
+
+
+
+
+            <tr>
+                <td class="col-md-3">selector</td>
+                <td class="col-md-9"><code>app-confirmation-modal</code></td>
+            </tr>
+
+
+
+            <tr>
+                <td class="col-md-3">styleUrls</td>
+                <td class="col-md-9"><code>./confirmation-modal.component.css</code></td>
+            </tr>
+
+
+
+            <tr>
+                <td class="col-md-3">templateUrl</td>
+                <td class="col-md-9"><code>./confirmation-modal.component.html</code></td>
+            </tr>
+
+
+
+
+
+
+
+
+        </tbody>
+    </table>
+</section>
+
+    <section data-compodoc="block-index">
+    <h3 id="index">Index</h3>
+    <table class="table table-sm table-bordered index-table">
+        <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Properties</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                    <span class="modifier">Optional</span>
+                                <a href="#confirmationModal" >confirmationModal</a>
+                            </li>
+                            <li>
+                                <a href="#localService" >localService</a>
+                            </li>
+                            <li>
+                                <a href="#logger" >logger</a>
+                            </li>
+                            <li>
+                                <a href="#masterDataManagementState$" >masterDataManagementState$</a>
+                            </li>
+                            <li>
+                                <a href="#passwordInput" >passwordInput</a>
+                            </li>
+                            <li>
+                                <a href="#personalInformation" >personalInformation</a>
+                            </li>
+                            <li>
+                                <a href="#storeOption" >storeOption</a>
+                            </li>
+                            <li>
+                                <a href="#toolKeeperPersonalInformation" >toolKeeperPersonalInformation</a>
+                            </li>
+                            <li>
+                                <a href="#toolKeeperPersonalNumber" >toolKeeperPersonalNumber</a>
+                            </li>
+                            <li>
+                                <a href="#toolsDataState$" >toolsDataState$</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Methods</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                    <span class="modifier">Async</span>
+                                <a href="#checkToolKeeperUnit" >checkToolKeeperUnit</a>
+                            </li>
+                            <li>
+                                    <span class="modifier">Async</span>
+                                <a href="#fetchPersonalInformation" >fetchPersonalInformation</a>
+                            </li>
+                            <li>
+                                <a href="#formtoolKeeperPersonalNumberUpdate" >formtoolKeeperPersonalNumberUpdate</a>
+                            </li>
+                            <li>
+                                <a href="#ngAfterViewInit" >ngAfterViewInit</a>
+                            </li>
+                            <li>
+                                <a href="#ngOnChanges" >ngOnChanges</a>
+                            </li>
+                            <li>
+                                <a href="#ngOnInit" >ngOnInit</a>
+                            </li>
+                            <li>
+                                <a href="#onSubmit" >onSubmit</a>
+                            </li>
+                            <li>
+                                <a href="#resetForm" >resetForm</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Inputs</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                <a href="#borrowingDate" >borrowingDate</a>
+                            </li>
+                            <li>
+                                <a href="#estReturnDate" >estReturnDate</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Outputs</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                <a href="#confirmationApproved" >confirmationApproved</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
+
+
+
+        </tbody>
+    </table>
+</section>
+
+    <section data-compodoc="block-constructor">
+    <h3 id="constructor">Constructor</h3>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+<code>constructor(router: Router, store: Store, soeService: <a href="../injectables/UserSoeService.html" target="_self">UserSoeService</a>, authService: <a href="../injectables/AuthService.html" target="_self">AuthService</a>, masterDataManagementService: <a href="../injectables/MasterDataManagementService.html" target="_self">MasterDataManagementService</a>)</code>
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="55" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:55</a></div>
+                            </td>
+                        </tr>
+
+                <tr>
+                    <td class="col-md-4">
+                            <div>
+                                    <b>Parameters :</b>
+                                    <table class="params">
+                                        <thead>
+                                            <tr>
+                                                <td>Name</td>
+                                                    <td>Type</td>
+                                                <td>Optional</td>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                        <td>router</td>
+                                                  
+                                                        <td>
+                                                                    <code>Router</code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>store</td>
+                                                  
+                                                        <td>
+                                                                    <code>Store</code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>soeService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/UserSoeService.html" target="_self" >UserSoeService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>authService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/AuthService.html" target="_self" >AuthService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                        <td>masterDataManagementService</td>
+                                                  
+                                                        <td>
+                                                                        <code><a href="../injectables/MasterDataManagementService.html" target="_self" >MasterDataManagementService</a></code>
+                                                        </td>
+                                                  
+                                                    <td>
+                                                            No
+                                                    </td>
+                                                    
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                            </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+</section>
+
+    <section data-compodoc="block-inputs">
+    <h3 id="inputs">Inputs</h3>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <a name="borrowingDate"></a>
+                        <b>borrowingDate</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>&#x27;&#x27;</code>
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-2" colspan="2">
+                                    <div class="io-line">Defined in <a href="" data-line="32" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:32</a></div>
+                            </td>
+                        </tr>
+            </tbody>
+        </table>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <a name="estReturnDate"></a>
+                        <b>estReturnDate</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>&#x27;&#x27;</code>
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-2" colspan="2">
+                                    <div class="io-line">Defined in <a href="" data-line="33" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:33</a></div>
+                            </td>
+                        </tr>
+            </tbody>
+        </table>
+</section>
+    <section data-compodoc="block-outputs">
+    <h3 id="outputs">Outputs</h3>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <a name="confirmationApproved"></a>
+                        <b>confirmationApproved</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>EventEmitter&lt;PersonalInformation&gt;</code>
+
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-2" colspan="2">
+                                    <div class="io-line">Defined in <a href="" data-line="34" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:34</a></div>
+                            </td>
+                        </tr>
+            </tbody>
+        </table>
+</section>
+
+
+    <section data-compodoc="block-methods">
+    
+    <h3 id="methods">
+        Methods
+    </h3>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="checkToolKeeperUnit"></a>
+                    <span class="name">
+                        <span class="modifier">Async</span>
+                        <span ><b>checkToolKeeperUnit</b></span>
+                        <a href="#checkToolKeeperUnit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+                    <span class="modifier-icon icon ion-ios-reset"></span>
+                    <code>checkToolKeeperUnit(personalUnit: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank">string</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="130"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:130</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>fetch store data</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>personalUnit</td>
+                                    <td>
+                                                <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>    <code>Promise&lt;void&gt;</code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="fetchPersonalInformation"></a>
+                    <span class="name">
+                        <span class="modifier">Async</span>
+                        <span ><b>fetchPersonalInformation</b></span>
+                        <a href="#fetchPersonalInformation"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+                    <span class="modifier-icon icon ion-ios-reset"></span>
+                    <code>fetchPersonalInformation(personalNumber: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank">string</a>)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="105"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:105</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>fetch personal info</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>personalNumber</td>
+                                    <td>
+                                                <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>    <code>Promise&lt;void&gt;</code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="formtoolKeeperPersonalNumberUpdate"></a>
+                    <span class="name">
+                        <span ><b>formtoolKeeperPersonalNumberUpdate</b></span>
+                        <a href="#formtoolKeeperPersonalNumberUpdate"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>formtoolKeeperPersonalNumberUpdate($event)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="97"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:97</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Optional</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>$event</td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngAfterViewInit"></a>
+                    <span class="name">
+                        <span ><b>ngAfterViewInit</b></span>
+                        <a href="#ngAfterViewInit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngAfterViewInit()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="90"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:90</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>modals settings</p>
+</div>
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngOnChanges"></a>
+                    <span class="name">
+                        <span ><b>ngOnChanges</b></span>
+                        <a href="#ngOnChanges"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngOnChanges(changes: SimpleChanges)</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="78"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:78</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Parameters :</b>
+                        
+                        <table class="params">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Type</td>
+                                    <td>Optional</td>
+                                    <td>Description</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>changes</td>
+                                    <td>
+                                            <code>SimpleChanges</code>
+                                    </td>
+
+                                    <td>
+                                        No
+                                    </td>
+
+
+                                    <td>
+                                        <p>detect changes on input tool</p>
+
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                    </div>
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                    <div class="io-description">
+                        
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="ngOnInit"></a>
+                    <span class="name">
+                        <span ><b>ngOnInit</b></span>
+                        <a href="#ngOnInit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>ngOnInit()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="124"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:124</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="onSubmit"></a>
+                    <span class="name">
+                        <span ><b>onSubmit</b></span>
+                        <a href="#onSubmit"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>onSubmit()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="165"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:165</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="resetForm"></a>
+                    <span class="name">
+                        <span ><b>resetForm</b></span>
+                        <a href="#resetForm"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>resetForm()</code>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-line">Defined in <a href="" data-line="72"
+                            class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:72</a></div>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="col-md-4">
+
+                    <div class="io-description">
+                        <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+    <section data-compodoc="block-properties">
+    
+    <h3 id="inputs">
+        Properties
+    </h3>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="confirmationModal"></a>
+                    <span class="name">
+                            <span class="modifier">Optional</span>
+                        <span ><b>confirmationModal</b></span>
+                        <a href="#confirmationModal"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>Modal</code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="45" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:45</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="localService"></a>
+                    <span class="name">
+                        <span ><b>localService</b></span>
+                        <a href="#localService"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/LocalStorageServiceInterface.html" target="_self" >LocalStorageServiceInterface</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="40" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:40</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="logger"></a>
+                    <span class="name">
+                        <span ><b>logger</b></span>
+                        <a href="#logger"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../classes/LoggerService.html" target="_self" >LoggerService</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="39" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:39</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="masterDataManagementState$"></a>
+                    <span class="name">
+                        <span ><b>masterDataManagementState$</b></span>
+                        <a href="#masterDataManagementState$"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/MasterDataManagementFeatureState.html" target="_self" >Observable&lt;MasterDataManagementFeatureState&gt;</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="47" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:47</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="passwordInput"></a>
+                    <span class="name">
+                        <span ><b>passwordInput</b></span>
+                        <a href="#passwordInput"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>FormControl&lt;string&gt;</code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>new FormControl&lt;string&gt;(&#x27;&#x27;, [
+    Validators.required,
+  ])</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="53" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:53</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="personalInformation"></a>
+                    <span class="name">
+                        <span ><b>personalInformation</b></span>
+                        <a href="#personalInformation"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/PersonalInformation.html" target="_self" >PersonalInformation</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="42" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:42</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="storeOption"></a>
+                    <span class="name">
+                        <span ><b>storeOption</b></span>
+                        <a href="#storeOption"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/SelectionDTO.html" target="_self" >SelectionDTO[]</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>[]</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="37" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:37</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="toolKeeperPersonalInformation"></a>
+                    <span class="name">
+                        <span ><b>toolKeeperPersonalInformation</b></span>
+                        <a href="#toolKeeperPersonalInformation"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>new FormControl&lt;PersonalInformation&gt;(undefined, [
+    Validators.required,
+  ])</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="50" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:50</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="toolKeeperPersonalNumber"></a>
+                    <span class="name">
+                        <span ><b>toolKeeperPersonalNumber</b></span>
+                        <a href="#toolKeeperPersonalNumber"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>new FormControl (&#x27;&#x27;, Validators.required)</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="49" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:49</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="toolsDataState$"></a>
+                    <span class="name">
+                        <span ><b>toolsDataState$</b></span>
+                        <a href="#toolsDataState$"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="../interfaces/ToolsDataFeatureState.html" target="_self" >Observable&lt;ToolsDataFeatureState&gt;</a></code>
+
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="41" class="link-to-prism">src/app/pages/home/sub-pages/tools-data/components/confirmation-modal/confirmation-modal.component.ts:41</a></div>
+                        </td>
+                    </tr>
+
+
+        </tbody>
+    </table>
+</section>
+
+</div>
+
+
+    <div class="tab-pane fade  tab-source-code" id="source">
+        <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import { AfterViewInit, Component, EventEmitter, Input, OnChanges, OnInit, Output, SimpleChanges } from &#x27;@angular/core&#x27;;
+import { Observable, firstValueFrom, lastValueFrom } from &#x27;rxjs&#x27;;
+import { ToolsDataFeatureState } from &#x27;../../states/tools-data.feature&#x27;;
+import { Router } from &#x27;@angular/router&#x27;;
+import { Store } from &#x27;@ngrx/store&#x27;;
+import { BorrowingListCartService } from &#x27;src/app/core/services/borrowing-list-cart.service&#x27;;
+import { LocalstorageService } from &#x27;src/app/core/services/localstorage.service&#x27;;
+import { LoggerService } from &#x27;src/app/core/services/logger.service&#x27;;
+import { SAPService } from &#x27;src/app/core/services/sap.service&#x27;;
+import { UserSoeService } from &#x27;src/app/core/services/user.soe.service&#x27;;
+import { MasterDataManagementService } from &#x27;src/app/pages/master-data-management/master-data-management.service&#x27;;
+import { BorrowingListService } from &#x27;../../../borrowing-list/borrowing-list.service&#x27;;
+import { ToolsDataState } from &#x27;../../states/tools-data.selector&#x27;;
+import { ToolDataService } from &#x27;../../tool-data.service&#x27;;
+import { PersonalInformation } from &#x27;src/app/shared/layout/sidebar/interfaces/sidebar.interface&#x27;;
+import { LocalStorageServiceInterface } from &#x27;src/app/core/interfaces/localstorage.service.interface&#x27;;
+import { FormControl, Validators } from &#x27;@angular/forms&#x27;;
+import Swal from &#x27;sweetalert2&#x27;;
+import { MasterDataManagementFeatureState } from &#x27;src/app/pages/master-data-management/states/master-data-management.feature&#x27;;
+import { SelectionDTO } from &#x27;src/app/shared/reuseable-ui-components/dropdown/interface/selection.dto&#x27;;
+import { AuthService } from &#x27;src/app/core/services/auth.service&#x27;;
+import { Modal } from &#x27;flowbite&#x27;;
+import { MasterDataManagementState } from &#x27;src/app/pages/master-data-management/states/master-data-management.selector&#x27;;
+
+@Component({
+  selector: &#x27;app-confirmation-modal&#x27;,
+  templateUrl: &#x27;./confirmation-modal.component.html&#x27;,
+  styleUrls: [&#x27;./confirmation-modal.component.css&#x27;]
+})
+export class ConfirmationModalComponent implements OnInit, OnChanges, AfterViewInit {
+
+  @Input() borrowingDate: string &#x3D; &#x27;&#x27;
+  @Input() estReturnDate: string &#x3D; &#x27;&#x27;
+  @Output() confirmationApproved: EventEmitter&lt;PersonalInformation&gt; &#x3D;
+    new EventEmitter&lt;PersonalInformation&gt;();
+
+  storeOption: SelectionDTO[] &#x3D; [];
+
+  logger: LoggerService;
+  localService: LocalStorageServiceInterface;
+  toolsDataState$: Observable&lt;ToolsDataFeatureState&gt;;
+  personalInformation: PersonalInformation;
+
+  //Modal Setting
+  confirmationModal?: Modal;
+
+  masterDataManagementState$: Observable&lt;MasterDataManagementFeatureState&gt;;
+
+  toolKeeperPersonalNumber &#x3D; new FormControl (&#x27;&#x27;, Validators.required)
+  toolKeeperPersonalInformation &#x3D; new FormControl&lt;PersonalInformation&gt;(undefined, [
+    Validators.required,
+  ])
+  passwordInput: FormControl&lt;string&gt; &#x3D; new FormControl&lt;string&gt;(&#x27;&#x27;, [
+    Validators.required,
+  ]);
+
+  constructor(
+    private router: Router,
+    private readonly store: Store,
+    private readonly soeService: UserSoeService,
+    private readonly authService: AuthService,
+    private readonly masterDataManagementService: MasterDataManagementService,
+  ) {
+    this.logger &#x3D; new LoggerService(ConfirmationModalComponent.name);
+    this.masterDataManagementState$ &#x3D; this.store.select(MasterDataManagementState);
+    this.localService &#x3D; new LocalstorageService();
+    this.toolsDataState$ &#x3D; this.store.select(ToolsDataState);
+    this.personalInformation &#x3D;
+      this.soeService.getPersonalInformationFromCache();
+  }
+
+  resetForm(){}
+
+  /**
+   * 
+   * @param changes detect changes on input tool
+   */
+  ngOnChanges(changes: SimpleChanges) {
+    if (changes[&#x27;borrowingDate&#x27;] &amp;&amp; changes[&#x27;borrowingDate&#x27;]?.previousValue !&#x3D; changes[&#x27;borrowingDate&#x27;]?.currentValue) {
+      this.logger.log(&quot;borrowingDate change &#x3D;&gt;&quot;, this.borrowingDate)
+    }
+    if (changes[&#x27;estReturnDate&#x27;] &amp;&amp; changes[&#x27;estReturnDate&#x27;]?.previousValue !&#x3D; changes[&#x27;estReturnDate&#x27;]?.currentValue) {
+      this.logger.log(&quot;estReturnDate change &#x3D;&gt;&quot;, this.estReturnDate)
+    }
+  }
+
+  /**
+   * modals settings
+   */
+  ngAfterViewInit(): void {
+    this.confirmationModal &#x3D; new Modal(
+      document.getElementById(&#x27;confirmation&#x27;),
+      {}
+    );
+  }
+
+  formtoolKeeperPersonalNumberUpdate($event){
+    this.fetchPersonalInformation(this.toolKeeperPersonalNumber.value);
+  }
+
+  /**
+   * fetch personal info
+   * @param personalNumber 
+   */
+  async fetchPersonalInformation(personalNumber: string): Promise&lt;void&gt; {
+
+    this.soeService
+      .getUserInfo(personalNumber)
+      .then((res) &#x3D;&gt; {
+        this.toolKeeperPersonalInformation.patchValue(res);
+        this.checkToolKeeperUnit(res.personalUnit)
+      })
+      .catch((err) &#x3D;&gt; {
+        Swal.fire(
+          {
+            title: &#x27;Employee Not Found&#x27;,
+            html: &quot;Please try another Personal Number&quot;,
+            // icon: &#x27;error&#x27;,
+            confirmButtonColor: &quot;#1F569D&quot;,
+          })
+      });
+  }
+
+  ngOnInit(): void {
+  }
+
+  /**
+   * fetch store data
+   */
+  async checkToolKeeperUnit(personalUnit : string): Promise&lt;void&gt; {
+    const storeData: MasterDataManagementFeatureState &#x3D; await firstValueFrom(
+      this.masterDataManagementState$
+    )
+    this.storeOption &#x3D; [];
+    console.log(&#x27;store data&#x27;, storeData)
+    storeData.stores?.filter((f) &#x3D;&gt;
+      f.unit.includes(personalUnit))
+      .map((store, i) &#x3D;&gt; {
+        const option: SelectionDTO &#x3D; {
+          id: i,
+          name: store.store
+        }
+        this.storeOption?.push(option!)
+        console.log(&quot;tools keeper verified at store &#x3D;&gt;&quot;, store.store)
+        const focusPassword &#x3D; document.getElementById(&#x27;inputPasswordToolKeeper&#x27;);
+        focusPassword.focus();
+      })
+    if (this.storeOption?.length &#x3D;&#x3D;&#x3D; 0){
+      Swal.fire(
+        {
+          title: &#x27;Employee Unauthorized&#x27;,
+          html: &quot;Employee is not from toolstore, Please try another Personal Number&quot;,
+          confirmButtonColor: &quot;#1F569D&quot;,
+        }).then((result) &#x3D;&gt; {
+          /* Read more about isConfirmed, isDenied below */
+          if (result.isConfirmed) {
+            const focusPersonalNumber &#x3D; document.getElementById(&#x27;toolKeeperPersonalNumber&#x27;);
+            focusPersonalNumber.focus();
+          }
+        })
+        this.toolKeeperPersonalInformation.patchValue(undefined)
+    }
+  }
+
+  onSubmit(){
+    this.authService
+      .checkUserInfo(this.toolKeeperPersonalInformation.value.personalNumber, this.passwordInput.value)
+      .then((res) &#x3D;&gt; {
+        console.log(res);
+        this.confirmationApproved.emit(this.toolKeeperPersonalInformation.value)
+        
+        this.passwordInput.patchValue(&#x27;&#x27;)
+        this.toolKeeperPersonalInformation.patchValue(undefined)
+        this.toolKeeperPersonalNumber.patchValue(&#x27;&#x27;)
+        
+        this.confirmationModal?.hide();
+      })
+      .catch((err) &#x3D;&gt; {
+        console.error(&#x27;Error &#x3D;&gt; &#x27;, err);
+        Swal.fire(
+          {
+            title: &#x27;Invalid Password&#x27;,
+            html: &quot;Please Insert Correct Password&quot;,
+            // icon: &#x27;error&#x27;,
+            confirmButtonColor: &quot;#1F569D&quot;,
+          })
+      });
+  }
+}
+</code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="templateData">
+        <pre class="line-numbers"><code class="language-html">&lt;ng-container *ngrxLet&#x3D;&quot;this.toolsDataState$ | ngrxPush as _toolsDataState&quot;&gt;
+        &lt;app-modal
+            (modaltoClose)&#x3D;&quot;resetForm()&quot;
+            size&#x3D;&quot;7xl&quot;
+            title&#x3D;&quot;Confirmation&quot;
+            idSelector&#x3D;&quot;confirmation&quot;
+        &gt;
+          &lt;div
+            class&#x3D;&quot;h-[332px] overflow-y-auto overflow-x-hidden&quot;
+          &gt;
+            &lt;div class&#x3D;&quot;grid grid-cols-10 mb-2 gap-2 items-center bg-tms-blue-50 py-2&quot;&gt;
+              &lt;div
+                class&#x3D;&quot;col-start-1 col-end-2 w-full justify-center items-center&quot;
+              &gt;
+                &lt;span
+                  class&#x3D;&quot;text-tms-neutral-700 whitespace-nowrap font-bold text-sm w-full p-2&quot;
+                  &gt;TOOLS NUMBER&lt;/span
+                &gt;
+              &lt;/div&gt;
+              &lt;div
+                class&#x3D;&quot;col-start-2 col-end-3 w-full justify-center items-center&quot;
+              &gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 font-bold text-sm w-full pl-2&quot;
+                  &gt;PART NUMBER&lt;/span
+                &gt;
+              &lt;/div&gt;
+              &lt;div
+                class&#x3D;&quot;col-start-3 col-end-4 w-full justify-center items-center&quot;
+              &gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 font-bold text-sm w-full p-2&quot;
+                  &gt;KEY NUMBER&lt;/span
+                &gt;
+              &lt;/div&gt;
+              &lt;div class&#x3D;&quot;col-start-4 col-end-7 justify-center items-center&quot;&gt;
+                &lt;span class&#x3D;&quot;w-full text-tms-neutral-700 font-bold text-sm p-2&quot;
+                  &gt;TOOLS DESCRIPTION&lt;/span
+                &gt;
+              &lt;/div&gt;
+              &lt;div class&#x3D;&quot;col-start-7 col-end-8 justify-center items-center&quot;&gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 font-bold text-sm w-full p-2&quot;
+                  &gt;STORE&lt;/span
+                &gt;
+              &lt;/div&gt;
+              &lt;div
+                class&#x3D;&quot;col-start-8 col-end-9 w-full justify-center items-center&quot;
+              &gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 font-bold text-sm w-full p-2&quot;
+                  &gt;DUE DATE&lt;/span
+                &gt;
+              &lt;/div&gt;
+              &lt;div class&#x3D;&quot;col-start-9 col-end-10 w-full items-center&quot;&gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 font-bold text-sm p-2&quot;
+                  &gt;BORROW DATE&lt;/span
+                &gt;
+              &lt;/div&gt;
+              &lt;div class&#x3D;&quot;col-start-10 col-end-11 flex flex-row items-center&quot;&gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 font-bold text-sm p-2&quot;
+                  &gt;EST RETURN&lt;/span
+                &gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div
+              *ngFor&#x3D;&quot;let item of _toolsDataState.borrowingCartList; index as i&quot;
+              class&#x3D;&quot;grid grid-cols-10 gap-2 items-center bg-white&quot;
+            &gt;
+              &lt;div
+                class&#x3D;&quot;col-start-1 col-end-2 w-full justify-center items-center&quot;
+              &gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 text-sm w-full p-2&quot;&gt;{{
+                  item.toolNumber
+                }}&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;div
+                class&#x3D;&quot;col-start-2 col-end-3 w-full justify-center items-center&quot;
+              &gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 text-sm w-full p-2&quot;&gt;{{
+                  item.partNumber
+                }}&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;div
+                class&#x3D;&quot;col-start-3 col-end-4 w-full justify-center items-center&quot;
+              &gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 text-sm w-full p-2&quot;&gt;{{
+                  item.keyNumber
+                }}&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;div class&#x3D;&quot;col-start-4 col-end-7 justify-center items-center&quot;&gt;
+                &lt;span class&#x3D;&quot;w-full text-tms-neutral-700 text-sm p-2&quot;&gt;{{
+                  item.toolDescription
+                }}&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;div class&#x3D;&quot;col-start-7 col-end-8 justify-center items-center&quot;&gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 text-sm w-full p-2&quot;&gt;{{
+                  item.store
+                }}&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;div
+                class&#x3D;&quot;col-start-8 col-end-9 w-full justify-center items-center&quot;
+              &gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 text-sm w-full p-2&quot;&gt;
+                  20-01-2022
+                &lt;/span&gt;
+              &lt;/div&gt;
+              &lt;div class&#x3D;&quot;col-start-9 col-end-10 w-full items-center&quot;&gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 text-sm p-2&quot;&gt;{{
+                  borrowingDate
+                }}&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;div class&#x3D;&quot;col-start-10 col-end-11 flex flex-row items-center&quot;&gt;
+                &lt;span class&#x3D;&quot;text-tms-neutral-700 text-sm p-2&quot;&gt;{{
+                  estReturnDate
+                }}&lt;/span&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div
+            class&#x3D;&quot;w-full p-2 mt-4 bg-tms-blue-50 pb-4 mb-4 border-[1px] border-dashed rounded-md grid grid-cols-3 gap-6 items-center&quot;&gt;
+            &lt;!-- &lt;label for&#x3D;&quot;&quot; class&#x3D;&quot;text-tms-neutral-800 pt-4 align-middle text-sm&quot;&gt;Scan Barcode&lt;/label&gt; --&gt;
+            &lt;div
+              class&#x3D;&quot;flex flex-row pl-4 pt-2 text-tms-neutral-700 font-semibold items-end&quot;
+            &gt;
+              Verified Borrower Data
+            &lt;/div&gt;
+            &lt;div
+              class&#x3D;&quot;flex-row flex h-full w-full items-center pt-2&quot;
+              &gt;
+              &lt;!-- *ngIf&#x3D;&quot;_toolsDataState.selectedBorrower !&#x3D; undefined&quot; --&gt;
+              &lt;img
+                [src]&#x3D;&quot;_toolsDataState.selectedBorrower !&#x3D; undefined?
+                  &#x27;https://talentlead.gmf-aeroasia.co.id/images/avatar/&#x27; +
+                  _toolsDataState.selectedBorrower?.personalNumber +
+                  &#x27;.jpg&#x27;: &#x27;assets/images/avatar.svg&#x27;
+                &quot;
+                alt&#x3D;&quot;lovely avatar&quot;
+                class&#x3D;&quot;object-cover object-center w-13 h-12 rounded-sm visible&quot;
+              /&gt;
+
+              &lt;div class&#x3D;&quot;flex flex-col pl-4 pt-2 w-full&quot;&gt;
+                &lt;span
+                  class&#x3D;&quot;text-sm font-semibold text-tms-neutral-600 &quot;
+                  &gt;Name&lt;/span
+                &gt;
+                &lt;span 
+                  [ngClass]&#x3D;&quot;_toolsDataState.selectedBorrower !&#x3D; undefined?&#x27;text-tms-neutral-800&#x27;:&#x27;text-tms-neutral-300 bg-tms-neutral-300 rounded-md&#x27;&quot;
+                  class&#x3D;&quot;text-sm &quot;&gt;{{
+                  _toolsDataState.selectedBorrower !&#x3D; undefined? (_toolsDataState.selectedBorrower?.personalName | titlecase): &quot;ie: Antonio Hilmy Fernandessss&quot;
+                }}&lt;/span&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div
+              class&#x3D;&quot;flex flex-row items-center gap-6 pt-4 h-full w-full&quot;
+              &gt;
+              &lt;!-- *ngIf&#x3D;&quot;_toolsDataState.selectedBorrower !&#x3D; undefined&quot; --&gt;
+              &lt;div class&#x3D;&quot;flex flex-col w-1/3&quot;&gt;
+                &lt;span
+                  class&#x3D;&quot;text-sm font-semibold text-tms-neutral-600 &quot;
+                  &gt;Unit&lt;/span
+                &gt;
+                &lt;span 
+                  [ngClass]&#x3D;&quot;_toolsDataState.selectedBorrower !&#x3D; undefined?&#x27;text-tms-neutral-800&#x27;:&#x27;text-tms-neutral-300 bg-tms-neutral-300 rounded-md&#x27;&quot;
+                  class&#x3D;&quot;text-sm  w-full&quot;&gt;{{
+                  _toolsDataState.selectedBorrower !&#x3D; undefined? _toolsDataState.selectedBorrower?.personalUnit : &quot;xxxxxx-xxxxx&quot;
+                }}&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;div class&#x3D;&quot;flex flex-row justify-between items-center gap-2 w-full pr-4&quot;&gt;
+                &lt;div class&#x3D;&quot;flex flex-col w-full mr-4&quot;&gt;
+                  &lt;span
+                    class&#x3D;&quot;text-sm font-semibold text-tms-neutral-600 &quot;
+                    &gt;Title&lt;/span
+                  &gt;
+                  &lt;span 
+                    [ngClass]&#x3D;&quot;_toolsDataState.selectedBorrower !&#x3D; undefined?&#x27;text-tms-neutral-800&#x27;:&#x27;text-tms-neutral-300 bg-tms-neutral-300 rounded-md&#x27;&quot;
+                    class&#x3D;&quot;text-sm  w-full&quot;&gt;{{
+                      _toolsDataState.selectedBorrower?.personalTitle &#x3D;&#x3D;&#x3D; undefined?&quot;ie: Aircraft Maintenance technician&quot;:_toolsDataState.selectedBorrower?.personalTitle 
+                      
+                  }}&lt;/span&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class&#x3D;&quot;w-full p-2 bg-tms-blue-50 pb-4 border-[1px] border-dashed rounded-md grid grid-cols-3 gap-6 items-center&quot;&gt;
+            &lt;!-- &lt;label for&#x3D;&quot;&quot; class&#x3D;&quot;text-tms-neutral-800 pt-4 align-middle text-sm&quot;&gt;Scan Barcode&lt;/label&gt; --&gt;
+            &lt;form
+              class&#x3D;&quot;flex flex-row items-end&quot;
+            &gt;
+              &lt;app-input
+                (keydown.enter)&#x3D;&quot;formtoolKeeperPersonalNumberUpdate($event)&quot;
+                label&#x3D;&quot;Tool Keeper&quot;
+                [control]&#x3D;&quot;toolKeeperPersonalNumber&quot;
+                [inputId]&#x3D;&quot;&#x27;toolKeeperPersonalNumber&#x27;&quot;
+                class&#x3D;&quot;personnel-number pl-4 w-full&quot;
+                inputType&#x3D;&quot;number&quot;
+                tooltip&#x3D;&quot;borrower personal number&quot;
+                placeholder&#x3D;&quot;ie: 582278&quot;
+              &gt;
+              &lt;/app-input&gt;
+            &lt;/form&gt;
+            &lt;div
+              class&#x3D;&quot;flex-row flex h-full w-full items-center pt-2&quot;
+              &gt;
+              &lt;!-- *ngIf&#x3D;&quot;_toolsDataState.selectedBorrower !&#x3D; undefined&quot; --&gt;
+              &lt;img
+                [src]&#x3D;&quot;toolKeeperPersonalInformation.value !&#x3D; undefined?
+                  &#x27;https://talentlead.gmf-aeroasia.co.id/images/avatar/&#x27; +
+                  toolKeeperPersonalInformation.value?.personalNumber +
+                  &#x27;.jpg&#x27;: &#x27;assets/images/avatar.svg&#x27;
+                &quot;
+                alt&#x3D;&quot;lovely avatar&quot;
+                class&#x3D;&quot;object-cover object-center w-13 h-12 rounded-sm visible&quot;
+              /&gt;
+
+              &lt;div class&#x3D;&quot;flex flex-col pl-4 pt-2 w-full&quot;&gt;
+                &lt;span
+                  class&#x3D;&quot;text-sm font-semibold text-tms-neutral-600 &quot;
+                  &gt;Name&lt;/span
+                &gt;
+                &lt;span 
+                  [ngClass]&#x3D;&quot;toolKeeperPersonalInformation.value !&#x3D; undefined?&#x27;text-tms-neutral-800&#x27;:&#x27;text-tms-neutral-300 bg-tms-neutral-300 rounded-md&#x27;&quot;
+                  class&#x3D;&quot;text-sm &quot;&gt;{{
+                  toolKeeperPersonalInformation.value !&#x3D; undefined? (toolKeeperPersonalInformation.value?.personalName | titlecase): &quot;ie: Antonio Hilmy Fernandessss&quot;
+                }}&lt;/span&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div
+              class&#x3D;&quot;flex flex-row items-center gap-6 pt-4 h-full w-full&quot;
+              &gt;
+              &lt;!-- *ngIf&#x3D;&quot;toolKeeperPersonalInformation.value !&#x3D; undefined&quot; --&gt;
+              &lt;div class&#x3D;&quot;flex flex-col w-1/3&quot;&gt;
+                &lt;span
+                  class&#x3D;&quot;text-sm font-semibold text-tms-neutral-600 &quot;
+                  &gt;Unit&lt;/span
+                &gt;
+                &lt;span 
+                  [ngClass]&#x3D;&quot;toolKeeperPersonalInformation.value !&#x3D; undefined?&#x27;text-tms-neutral-800&#x27;:&#x27;text-tms-neutral-300 bg-tms-neutral-300 rounded-md&#x27;&quot;
+                  class&#x3D;&quot;text-sm  w-full&quot;&gt;{{
+                  toolKeeperPersonalInformation.value !&#x3D; undefined? toolKeeperPersonalInformation.value?.personalUnit : &quot;xxxxxx-xxxxx&quot;
+                }}&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;div class&#x3D;&quot;flex flex-row justify-between items-center gap-2 w-full pr-4&quot;&gt;
+                &lt;div class&#x3D;&quot;flex flex-col w-full mr-4&quot;&gt;
+                  &lt;span
+                    class&#x3D;&quot;text-sm font-semibold text-tms-neutral-600 &quot;
+                    &gt;Title&lt;/span
+                  &gt;
+                  &lt;span 
+                    [ngClass]&#x3D;&quot;toolKeeperPersonalInformation.value !&#x3D; undefined?&#x27;text-tms-neutral-800&#x27;:&#x27;text-tms-neutral-300 bg-tms-neutral-300 rounded-md&#x27;&quot;
+                    class&#x3D;&quot;text-sm  w-full&quot;&gt;{{
+                      toolKeeperPersonalInformation.value?.personalTitle !&#x3D; undefined? toolKeeperPersonalInformation.value?.personalTitle :&quot;ie: Aircraft Maintenance technician&quot;
+                      
+                  }}&lt;/span&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div class&#x3D;&quot;flex w-full my-4 items-center justify-center&quot;&gt;
+            &lt;app-input
+              [control]&#x3D;&quot;passwordInput&quot;
+              *ngIf&#x3D;&quot;toolKeeperPersonalInformation.value !&#x3D; undefined&quot;
+              class&#x3D;&quot;w-[274px]&quot;
+              label&#x3D;&quot;Password&quot;
+              inputType&#x3D;&quot;password&quot;
+              inputId&#x3D;&quot;inputPasswordToolKeeper&quot;
+              placeholder&#x3D;&quot;input password&quot;
+              [isPassword]&#x3D;&quot;true&quot;
+              (keydown.enter)&#x3D;&quot;onSubmit()&quot;
+            &gt;&lt;/app-input&gt;
+          &lt;/div&gt;
+          &lt;div [ngClass]&#x3D;&quot;toolKeeperPersonalInformation.value !&#x3D; undefined?&#x27;&#x27;:&#x27;mt-4&#x27;&quot; class&#x3D;&quot;flex justify-center&quot;&gt;
+            &lt;app-button 
+              [disableTerm]&#x3D;&quot;passwordInput.invalid&quot; 
+              (click)&#x3D;&quot;onSubmit()&quot; 
+              icon&#x3D;&quot;check&quot; 
+              size&#x3D;&quot;large&quot;
+              color&#x3D;&quot;success&quot;
+              &gt;Submit Transaction&lt;/app-button
+            &gt;
+          &lt;/div&gt;
+        &lt;/app-modal&gt;
+&lt;/ng-container&gt;</code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="styleData">
+                <p class="comment">
+                    <code>./confirmation-modal.component.css</code>
+                </p>
+                <pre class="line-numbers"><code class="language-scss"></code></pre>
+    </div>
+
+    <div class="tab-pane fade " id="tree">
+        <div id="tree-container"></div>
+        <div class="tree-legend">
+            <div class="title">
+                <b>Legend</b>
+            </div>
+            <div>
+                <div class="color htmlelement"></div><span>Html element</span>
+            </div>
+            <div>
+                <div class="color component"></div><span>Component</span>
+            </div>
+            <div>
+                <div class="color directive"></div><span>Html element with directive</span>
+            </div>
+        </div>
+    </div>
+
+    
+</div>
+
+<script src="../js/libs/vis.min.js"></script>
+<script src="../js/libs/htmlparser.js"></script>
+<script src="../js/libs/deep-iterator.js"></script>
+<script>
+        var COMPONENT_TEMPLATE = '<div><ng-container *ngrxLet="this.toolsDataState$ | ngrxPush as _toolsDataState">        <app-modal            (modaltoClose)="resetForm()"            size="7xl"            title="Confirmation"            idSelector="confirmation"        >          <div            class="h-[332px] overflow-y-auto overflow-x-hidden"          >            <div class="grid grid-cols-10 mb-2 gap-2 items-center bg-tms-blue-50 py-2">              <div                class="col-start-1 col-end-2 w-full justify-center items-center"              >                <span                  class="text-tms-neutral-700 whitespace-nowrap font-bold text-sm w-full p-2"                  >TOOLS NUMBER</span                >              </div>              <div                class="col-start-2 col-end-3 w-full justify-center items-center"              >                <span class="text-tms-neutral-700 font-bold text-sm w-full pl-2"                  >PART NUMBER</span                >              </div>              <div                class="col-start-3 col-end-4 w-full justify-center items-center"              >                <span class="text-tms-neutral-700 font-bold text-sm w-full p-2"                  >KEY NUMBER</span                >              </div>              <div class="col-start-4 col-end-7 justify-center items-center">                <span class="w-full text-tms-neutral-700 font-bold text-sm p-2"                  >TOOLS DESCRIPTION</span                >              </div>              <div class="col-start-7 col-end-8 justify-center items-center">                <span class="text-tms-neutral-700 font-bold text-sm w-full p-2"                  >STORE</span                >              </div>              <div                class="col-start-8 col-end-9 w-full justify-center items-center"              >                <span class="text-tms-neutral-700 font-bold text-sm w-full p-2"                  >DUE DATE</span                >              </div>              <div class="col-start-9 col-end-10 w-full items-center">                <span class="text-tms-neutral-700 font-bold text-sm p-2"                  >BORROW DATE</span                >              </div>              <div class="col-start-10 col-end-11 flex flex-row items-center">                <span class="text-tms-neutral-700 font-bold text-sm p-2"                  >EST RETURN</span                >              </div>            </div>            <div              *ngFor="let item of _toolsDataState.borrowingCartList; index as i"              class="grid grid-cols-10 gap-2 items-center bg-white"            >              <div                class="col-start-1 col-end-2 w-full justify-center items-center"              >                <span class="text-tms-neutral-700 text-sm w-full p-2">{{                  item.toolNumber                }}</span>              </div>              <div                class="col-start-2 col-end-3 w-full justify-center items-center"              >                <span class="text-tms-neutral-700 text-sm w-full p-2">{{                  item.partNumber                }}</span>              </div>              <div                class="col-start-3 col-end-4 w-full justify-center items-center"              >                <span class="text-tms-neutral-700 text-sm w-full p-2">{{                  item.keyNumber                }}</span>              </div>              <div class="col-start-4 col-end-7 justify-center items-center">                <span class="w-full text-tms-neutral-700 text-sm p-2">{{                  item.toolDescription                }}</span>              </div>              <div class="col-start-7 col-end-8 justify-center items-center">                <span class="text-tms-neutral-700 text-sm w-full p-2">{{                  item.store                }}</span>              </div>              <div                class="col-start-8 col-end-9 w-full justify-center items-center"              >                <span class="text-tms-neutral-700 text-sm w-full p-2">                  20-01-2022                </span>              </div>              <div class="col-start-9 col-end-10 w-full items-center">                <span class="text-tms-neutral-700 text-sm p-2">{{                  borrowingDate                }}</span>              </div>              <div class="col-start-10 col-end-11 flex flex-row items-center">                <span class="text-tms-neutral-700 text-sm p-2">{{                  estReturnDate                }}</span>              </div>            </div>          </div>          <div            class="w-full p-2 mt-4 bg-tms-blue-50 pb-4 mb-4 border-[1px] border-dashed rounded-md grid grid-cols-3 gap-6 items-center">            <!-- <label for="" class="text-tms-neutral-800 pt-4 align-middle text-sm">Scan Barcode</label> -->            <div              class="flex flex-row pl-4 pt-2 text-tms-neutral-700 font-semibold items-end"            >              Verified Borrower Data            </div>            <div              class="flex-row flex h-full w-full items-center pt-2"              >              <!-- *ngIf="_toolsDataState.selectedBorrower != undefined" -->              <img                [src]="_toolsDataState.selectedBorrower != undefined?                  \'https://talentlead.gmf-aeroasia.co.id/images/avatar/\' +                  _toolsDataState.selectedBorrower?.personalNumber +                  \'.jpg\': \'assets/images/avatar.svg\'                "                alt="lovely avatar"                class="object-cover object-center w-13 h-12 rounded-sm visible"              />              <div class="flex flex-col pl-4 pt-2 w-full">                <span                  class="text-sm font-semibold text-tms-neutral-600 "                  >Name</span                >                <span                   [ngClass]="_toolsDataState.selectedBorrower != undefined?\'text-tms-neutral-800\':\'text-tms-neutral-300 bg-tms-neutral-300 rounded-md\'"                  class="text-sm ">{{                  _toolsDataState.selectedBorrower != undefined? (_toolsDataState.selectedBorrower?.personalName | titlecase): "ie: Antonio Hilmy Fernandessss"                }}</span>              </div>            </div>            <div              class="flex flex-row items-center gap-6 pt-4 h-full w-full"              >              <!-- *ngIf="_toolsDataState.selectedBorrower != undefined" -->              <div class="flex flex-col w-1/3">                <span                  class="text-sm font-semibold text-tms-neutral-600 "                  >Unit</span                >                <span                   [ngClass]="_toolsDataState.selectedBorrower != undefined?\'text-tms-neutral-800\':\'text-tms-neutral-300 bg-tms-neutral-300 rounded-md\'"                  class="text-sm  w-full">{{                  _toolsDataState.selectedBorrower != undefined? _toolsDataState.selectedBorrower?.personalUnit : "xxxxxx-xxxxx"                }}</span>              </div>              <div class="flex flex-row justify-between items-center gap-2 w-full pr-4">                <div class="flex flex-col w-full mr-4">                  <span                    class="text-sm font-semibold text-tms-neutral-600 "                    >Title</span                  >                  <span                     [ngClass]="_toolsDataState.selectedBorrower != undefined?\'text-tms-neutral-800\':\'text-tms-neutral-300 bg-tms-neutral-300 rounded-md\'"                    class="text-sm  w-full">{{                      _toolsDataState.selectedBorrower?.personalTitle === undefined?"ie: Aircraft Maintenance technician":_toolsDataState.selectedBorrower?.personalTitle                                         }}</span>                </div>              </div>            </div>          </div>          <div            class="w-full p-2 bg-tms-blue-50 pb-4 border-[1px] border-dashed rounded-md grid grid-cols-3 gap-6 items-center">            <!-- <label for="" class="text-tms-neutral-800 pt-4 align-middle text-sm">Scan Barcode</label> -->            <form              class="flex flex-row items-end"            >              <app-input                (keydown.enter)="formtoolKeeperPersonalNumberUpdate($event)"                label="Tool Keeper"                [control]="toolKeeperPersonalNumber"                [inputId]="\'toolKeeperPersonalNumber\'"                class="personnel-number pl-4 w-full"                inputType="number"                tooltip="borrower personal number"                placeholder="ie: 582278"              >              </app-input>            </form>            <div              class="flex-row flex h-full w-full items-center pt-2"              >              <!-- *ngIf="_toolsDataState.selectedBorrower != undefined" -->              <img                [src]="toolKeeperPersonalInformation.value != undefined?                  \'https://talentlead.gmf-aeroasia.co.id/images/avatar/\' +                  toolKeeperPersonalInformation.value?.personalNumber +                  \'.jpg\': \'assets/images/avatar.svg\'                "                alt="lovely avatar"                class="object-cover object-center w-13 h-12 rounded-sm visible"              />              <div class="flex flex-col pl-4 pt-2 w-full">                <span                  class="text-sm font-semibold text-tms-neutral-600 "                  >Name</span                >                <span                   [ngClass]="toolKeeperPersonalInformation.value != undefined?\'text-tms-neutral-800\':\'text-tms-neutral-300 bg-tms-neutral-300 rounded-md\'"                  class="text-sm ">{{                  toolKeeperPersonalInformation.value != undefined? (toolKeeperPersonalInformation.value?.personalName | titlecase): "ie: Antonio Hilmy Fernandessss"                }}</span>              </div>            </div>            <div              class="flex flex-row items-center gap-6 pt-4 h-full w-full"              >              <!-- *ngIf="toolKeeperPersonalInformation.value != undefined" -->              <div class="flex flex-col w-1/3">                <span                  class="text-sm font-semibold text-tms-neutral-600 "                  >Unit</span                >                <span                   [ngClass]="toolKeeperPersonalInformation.value != undefined?\'text-tms-neutral-800\':\'text-tms-neutral-300 bg-tms-neutral-300 rounded-md\'"                  class="text-sm  w-full">{{                  toolKeeperPersonalInformation.value != undefined? toolKeeperPersonalInformation.value?.personalUnit : "xxxxxx-xxxxx"                }}</span>              </div>              <div class="flex flex-row justify-between items-center gap-2 w-full pr-4">                <div class="flex flex-col w-full mr-4">                  <span                    class="text-sm font-semibold text-tms-neutral-600 "                    >Title</span                  >                  <span                     [ngClass]="toolKeeperPersonalInformation.value != undefined?\'text-tms-neutral-800\':\'text-tms-neutral-300 bg-tms-neutral-300 rounded-md\'"                    class="text-sm  w-full">{{                      toolKeeperPersonalInformation.value?.personalTitle != undefined? toolKeeperPersonalInformation.value?.personalTitle :"ie: Aircraft Maintenance technician"                                        }}</span>                </div>              </div>            </div>          </div>          <div class="flex w-full my-4 items-center justify-center">            <app-input              [control]="passwordInput"              *ngIf="toolKeeperPersonalInformation.value != undefined"              class="w-[274px]"              label="Password"              inputType="password"              inputId="inputPasswordToolKeeper"              placeholder="input password"              [isPassword]="true"              (keydown.enter)="onSubmit()"            ></app-input>          </div>          <div [ngClass]="toolKeeperPersonalInformation.value != undefined?\'\':\'mt-4\'" class="flex justify-center">            <app-button               [disableTerm]="passwordInput.invalid"               (click)="onSubmit()"               icon="check"               size="large"              color="success"              >Submit Transaction</app-button            >          </div>        </app-modal></ng-container></div>'
+    var COMPONENTS = [{'name': 'AccordionComponent', 'selector': 'app-accordion'},{'name': 'AccordionItemComponent', 'selector': 'app-accordion-item'},{'name': 'AddEffectivityModalComponent', 'selector': 'app-add-effectivity-modal'},{'name': 'AddEquipmentModalComponent', 'selector': 'app-add-equipment-modal'},{'name': 'AddStoreModalComponent', 'selector': 'app-add-store-modal'},{'name': 'AddToolMasterModalComponent', 'selector': 'app-add-tool-master-modal'},{'name': 'AddToolsByPnModalComponent', 'selector': 'app-add-tools-by-pn-modal'},{'name': 'AlertComponent', 'selector': 'app-alert'},{'name': 'AppComponent', 'selector': 'app-root'},{'name': 'BookingConfirmModalComponent', 'selector': 'app-booking-confirm-modal'},{'name': 'BookingListComponent', 'selector': 'app-booking-list'},{'name': 'BorrowingListComponent', 'selector': 'app-borrowing-list'},{'name': 'ButtonComponent', 'selector': 'app-button'},{'name': 'ButtonToggleComponent', 'selector': 'app-button-toggle'},{'name': 'CheckoutModalComponent', 'selector': 'app-checkout-modal'},{'name': 'ChipComponent', 'selector': 'app-chip[text]'},{'name': 'ConfirmationModalComponent', 'selector': 'app-confirmation-modal'},{'name': 'DashboardComponent', 'selector': 'app-dashboard'},{'name': 'DetailPmiModalComponent', 'selector': 'app-detail-pmi-modal'},{'name': 'DetailToolsSearchComponent', 'selector': 'app-detail-tools-search'},{'name': 'DropdownComponent', 'selector': 'app-dropdown'},{'name': 'EditEquipmentModalComponent', 'selector': 'app-edit-equipment-modal'},{'name': 'EditPmiModalComponent', 'selector': 'app-edit-pmi-modal'},{'name': 'EditStoreModalComponent', 'selector': 'app-edit-store-modal'},{'name': 'EditToolMasterModalComponent', 'selector': 'app-edit-tool-master-modal'},{'name': 'FooterPaginationComponent', 'selector': 'app-footer-pagination'},{'name': 'HeaderbarComponent', 'selector': 'app-headerbar'},{'name': 'HomeComponent', 'selector': 'app-home'},{'name': 'ImteComponent', 'selector': 'app-imte'},{'name': 'ImteDashboardComponent', 'selector': 'app-imte-dashboard'},{'name': 'ImteDataComponent', 'selector': 'app-imte-data'},{'name': 'ImteToolsSearchResultComponent', 'selector': 'app-imte-tools-search-result[tool]'},{'name': 'InputComponent', 'selector': 'app-input'},{'name': 'InputPasswordModalComponent', 'selector': 'app-input-password-modal'},{'name': 'InputTransitPasswordModalComponent', 'selector': 'app-input-transit-password-modal'},{'name': 'LoadingComponent', 'selector': 'app-loading'},{'name': 'MainComponent', 'selector': 'app-main'},{'name': 'MasterDataComponent', 'selector': 'app-master-data'},{'name': 'MasterDataManagementComponent', 'selector': 'app-master-data-management'},{'name': 'MasterDataManagementDashboardComponent', 'selector': 'app-master-data-management-dashboard'},{'name': 'MasterToolCardComponent', 'selector': 'app-master-tool-card'},{'name': 'ModalComponent', 'selector': 'app-modal[title][idSelector]'},{'name': 'NoDataComponent', 'selector': 'app-no-data'},{'name': 'NotAuthorizedTemplateGuard', 'selector': 'app-not-authorized'},{'name': 'PersonnelModalComponent', 'selector': 'app-personnel-modal'},{'name': 'PmiComponent', 'selector': 'app-pmi'},{'name': 'PmiDashboardComponent', 'selector': 'app-pmi-dashboard'},{'name': 'PmiDataComponent', 'selector': 'app-pmi-data'},{'name': 'PrintTransactionComponent', 'selector': 'app-print-transaction'},{'name': 'RadioButtonComponent', 'selector': 'app-radio-button'},{'name': 'SelectComponent', 'selector': 'app-select'},{'name': 'SidebarComponent', 'selector': 'app-sidebar'},{'name': 'StepperComponent', 'selector': 'app-stepper'},{'name': 'StepperContentComponent', 'selector': 'app-stepper-content[title][id][icon]'},{'name': 'TabComponent', 'selector': 'app-tab'},{'name': 'TabItemComponent', 'selector': 'app-tab-item'},{'name': 'TableComponent', 'selector': 'app-table'},{'name': 'ToolCardComponent', 'selector': 'app-tool-card'},{'name': 'ToolsCardBookingComponent', 'selector': 'app-tools-card-booking'},{'name': 'ToolsCardBorrowingComponent', 'selector': 'app-tools-card-borrowing'},{'name': 'ToolsDataComponent', 'selector': 'app-tools-data'},{'name': 'ToolsHangarSearchResultComponent', 'selector': 'app-tools-hangar-search-result[tool]'},{'name': 'TooltipComponent', 'selector': 'tooltip'},{'name': 'TzEquipmentSearchResultComponent', 'selector': 'app-tz-equipment-search-result[equipment]'},{'name': 'UploadDocumentModalComponent', 'selector': 'app-upload-document-modal'},{'name': 'WelcomeComponent', 'selector': 'app-welcome'}];
+    var DIRECTIVES = [{'name': 'DynamicAccordionsDirective', 'selector': '[dynamic-accordions]'},{'name': 'DynamicTabsDirective', 'selector': '[dynamic-tabs]'},{'name': 'StepperDirective', 'selector': '[dynamic-steppers]'},{'name': 'TooltipDirective', 'selector': '[tooltip]'}];
+    var ACTUAL_COMPONENT = {'name': 'ConfirmationModalComponent'};
+</script>
+<script src="../js/tree.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                   </div><div class="search-results">
+    <div class="has-results">
+        <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+        <ul class="search-results-list"></ul>
+    </div>
+    <div class="no-results">
+        <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+    </div>
+</div>
+</div>
+               <!-- END CONTENT -->
+           </div>
+       </div>
+
+          <label class="dark-mode-switch">
+               <input type="checkbox">
+               <span class="slider">
+                    <svg class="slider-icon" viewBox="0 0 24 24" fill="none" height="20" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="20" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+                    </svg>
+               </span>
+          </label>
+
+       <script>
+            var COMPODOC_CURRENT_PAGE_DEPTH = 1;
+            var COMPODOC_CURRENT_PAGE_CONTEXT = 'component';
+            var COMPODOC_CURRENT_PAGE_URL = 'ConfirmationModalComponent.html';
+            var MAX_SEARCH_RESULTS = 15;
+       </script>
+
+       <script src="../js/libs/custom-elements.min.js"></script>
+       <script src="../js/libs/lit-html.js"></script>
+
+       <script src="../js/menu-wc.js" defer></script>
+       <script nomodule src="../js/menu-wc_es5.js" defer></script>
+
+       <script src="../js/libs/bootstrap-native.js"></script>
+
+       <script src="../js/libs/es6-shim.min.js"></script>
+       <script src="../js/libs/EventDispatcher.js"></script>
+       <script src="../js/libs/promise.min.js"></script>
+       <script src="../js/libs/zepto.min.js"></script>
+
+       <script src="../js/compodoc.js"></script>
+
+       <script src="../js/tabs.js"></script>
+       <script src="../js/menu.js"></script>
+       <script src="../js/libs/clipboard.min.js"></script>
+       <script src="../js/libs/prism.js"></script>
+       <script src="../js/sourceCode.js"></script>
+          <script src="../js/search/search.js"></script>
+          <script src="../js/search/lunr.min.js"></script>
+          <script src="../js/search/search-lunr.js"></script>
+          <script src="../js/search/search_index.js"></script>
+       <script src="../js/lazy-load-graphs.js"></script>
+
+
+    </body>
+</html>

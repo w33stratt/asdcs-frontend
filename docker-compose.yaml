@@ -1,0 +1,17 @@
+version: "3.6"
+services:
+  asdcs_angular_web:
+    image: asdcs/web:latest
+    container_name: asdcs_angular
+    restart: always
+    networks:
+      - asdcsnet
+    ports:
+      - "3018:80"
+    environment:
+      APPLICATION_PORT: 3018
+      NODE_ENV: prod
+networks:
+  asdcsnet:
+    name: microservice_global_network
+    driver: bridge
